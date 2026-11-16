@@ -23,6 +23,9 @@ jobs:
       TARGET_SHA: ${{ github.event.client_payload.targetCommitSha }}
       TARGET_BRANCH: ${{ github.event.client_payload.branch }}
       KINDS: ${{ github.event.client_payload.kinds || 'forms' }}
+      # A setup plan's send stamp, handed back with its receipt and its failure: what the platform
+      # matches them to, so a late report from an earlier send counts for nothing.
+      BCMS_DISPATCH: ${{ github.event.client_payload.dispatched }}
       ROOT_DIR: ${{ vars.BCMS_ROOT_DIR }}
 
     steps:
@@ -42,6 +45,19 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: ${{ vars.BCMS_NODE_VERSION || '22' }}
+
+      # The editor's spacing and style handles: every section root and field element the release
+      # measured with no data-bcms-style gets the marker. Adopt-only and idempotent; first, so if a
+      # class or style token changed, the whole upgrade is dropped and nothing else is lost with it.
+      - name: Turn on the editor's style handles
+        if: contains(env.KINDS, 'upgrade')
+        run: |
+          npx -y "@bettercms-ai/convert@>=0.43.0 <0.45.0" --upgrade-sections --root "${ROOT_DIR:-.}" || echo "upgrade-sections: not applied, see above"
+          npx -y "@bettercms-ai/convert@>=0.43.0 <0.45.0" --upgrade-element-styles --root "${ROOT_DIR:-.}" || echo "upgrade-element-styles: not applied, see above"
+          if ! npx -y "@bettercms-ai/convert@>=0.43.0 <0.45.0" --verify-styles --root "${ROOT_DIR:-.}"; then
+            echo "upgrade: a class or style token changed, so none of it is kept"
+            git checkout -- . && git clean -fdq
+          fi
 
       # The COMPLETE brief, every page: the codemod's receipt carries a digest over the whole path
       # list, and a partial brief would compute one the platform never issued.
@@ -158,6 +174,18 @@ jobs:
             esac || echo "sections: $LOCK not refreshed, see above (the build's install refreshes it)"
           fi
 
+      # The site keeps its media on the CDN (the default policy): every image, video, PDF or animation
+      # this repository ships AND its code names literally goes to the media library, and the code
+      # points at the CDN. A URL on another host (a YouTube embed, an external .mp4, a Rive runtime
+      # script) is never downloaded. Kept, and listed: files the code imports and front matter names.
+      # Our published CLI only, like the codemod; the commit below carries the change.
+      - name: Move the site's media to the CDN
+        if: contains(env.KINDS, 'media')
+        env:
+          BETTERCMS_API_KEY: ${{ github.event.client_payload.callbackToken }}
+        run: |
+          npx -y "@bettercms-ai/cli@>=0.18.0 <0.19.0" media cdn --project-id "$PROJECT_ID" --api "$API_URL" --dir "${ROOT_DIR:-.}" --no-commit --json || echo "media: not moved, see above"
+
       # A commit only when a file changed, as the Actions bot, [skip ci] for the repository's own
       # CI. A GITHUB_TOKEN push starts no workflow of ours either — the receipt step asks for the
       # rebuild instead.
@@ -171,6 +199,9 @@ jobs:
             case "$KINDS" in
               *sections*) git commit -m "chore(bettercms): let BetterCMS control section order [skip ci]" ;;
               *plan*) git commit -m "chore(bettercms): bind the setup plan's fields [skip ci]" ;;
+              *forms*) git commit -m "chore(bettercms): wire forms to the CMS [skip ci]" ;;
+              *upgrade*) git commit -m "chore(bettercms): turn on the editor's style handles [skip ci]" ;;
+              *media*) git commit -m "chore(bettercms): serve the site's media from the BetterCMS CDN [skip ci]" ;;
               *) git commit -m "chore(bettercms): wire forms to the CMS [skip ci]" ;;
             esac
             git push origin "HEAD:refs/heads/$TARGET_BRANCH"
@@ -193,7 +224,7 @@ jobs:
           const url = process.env.API_URL + "/api/v1/management/projects/current/conversion-receipt" + (process.env.PUSHED === "1" ? "?rebuild=1" : "");
           fetch(url, {
             method: "POST",
-            headers: { Authorization: "Bearer " + process.env.CALLBACK_TOKEN, "Content-Type": "application/json" },
+            headers: { Authorization: "Bearer " + process.env.CALLBACK_TOKEN, "Content-Type": "application/json", "X-Bcms-Dispatch": process.env.BCMS_DISPATCH || "" },
             body: JSON.stringify({ briefDigest: receipt.briefDigest, receipt }),
           }).then(async (res) => {
             const text = await res.text();
@@ -201,6 +232,16 @@ jobs:
             console.log(text);
           }).catch((err) => { console.error(err); process.exit(1); });
           BCMS_RECEIPT
+
+      # A setup plan's run that failed says so, with its page: the platform sends it again at once
+      # instead of waiting out the report window, and shows the page if it fails every time.
+      - name: Report a failed run
+        if: failure() && contains(env.KINDS, 'plan')
+        env:
+          CALLBACK_TOKEN: ${{ github.event.client_payload.callbackToken }}
+          RUN_URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          node -e 'fetch(process.env.API_URL + "/api/v1/management/projects/current/convert-failed", { method: "POST", headers: { Authorization: "Bearer " + process.env.CALLBACK_TOKEN, "Content-Type": "application/json" }, body: JSON.stringify({ runUrl: process.env.RUN_URL, dispatched: process.env.BCMS_DISPATCH }) }).then(async (res) => console.log(res.status + " " + (await res.text()).slice(0, 300)))'
 
       # Each extracted section becomes its component's recorded source, so Output can build it.
       # Best-effort: the order already ships from the commit above, whatever this answers.
