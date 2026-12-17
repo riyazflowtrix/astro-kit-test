@@ -1,26 +1,46 @@
 {
-  "id": "88a259a1-6b4c-4e98-800d-fc544ee771e3",
+  "id": "0be0adf0-ca43-4e32-bd4f-8cf9d30b2445",
   "model": "advanced-patterns",
   "slug": "advanced-patterns",
   "locale": null,
   "data": {
+    "faq-link": {
+      "html": "<p>Shop the kit →</p>",
+      "value": [
+        {
+          "_key": "MC8uqL1VSmg6",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "CzCTyIJiwHz8",
+              "text": "Shop the kit →",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
     "faq-text": 900,
     "faq-image": {
-      "id": "8f67d341-5524-431b-b00b-dd3ae5a658f0",
-      "url": "https://cdn.bettercms.ai/media/8f67d341-5524-431b-b00b-dd3ae5a658f0/1000.jpg?v=1",
-      "name": "1000.jpg",
-      "altText": "A chainmail scrubber working over a wet skillet"
+      "id": "47bd8d81-483a-4a41-abee-f245e110a0aa",
+      "url": "https://cdn.bettercms.ai/media/47bd8d81-483a-4a41-abee-f245e110a0aa/1100.jpg?v=1",
+      "name": "1100.jpg",
+      "altText": "Flaxseed oil, a cloth and a scrubber laid out on a wooden board"
     },
     "faq-intro": {
       "html": "Season it once over fire, cook in it every day, bring it back from anything. Everything we teach in the workshop, in three tabs.",
       "value": [
         {
-          "_key": "WV6C9CJFvCH2",
+          "_key": "7XMc0bf2SH0Y",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "92TZY9M4uQ26",
+              "_key": "iapyMkwi1q88",
               "text": "Season it once over fire, cook in it every day, bring it back from anything. Everything we teach in the workshop, in three tabs.",
               "_type": "span",
               "marks": []
@@ -36,54 +56,54 @@
       "html": "<p><a class=\"announce__link\" href=\"/products/cable-fold#accessories\">Cable Fold owners: free shipping on every grate accessory this week.</a><small class=\"announce__legal\" data-astro-cid-czkzyzuh=\"\">US orders only. Ends <time datetime=\"2026-10-12T23:59:00-07:00\" data-astro-cid-czkzyzuh=\"\">Oct 12, 11:59 pm PT</time>.</small></p>",
       "value": [
         {
-          "_key": "b28Qc91MLcJY",
+          "_key": "5Cp245Gwb2ir",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "pJIeCW92OaqG",
+              "_key": "DLQwyvkpnVyC",
               "text": "Cable Fold owners: free shipping on every grate accessory this week.",
               "_type": "span",
               "marks": [
-                "K7am62OM2i9m"
+                "Ra0BgAu1Byj0"
               ]
             },
             {
-              "_key": "3nj6DX2ap7ls",
+              "_key": "fAOPOo3gluzL",
               "text": "US orders only. Ends ",
               "_type": "span",
               "marks": [
-                "qXYBESCqMt5l"
+                "gPVxXm6aLHEJ"
               ]
             },
             {
-              "_key": "AOWBzuGPTQrB",
+              "_key": "zWRxfcnvuubw",
               "text": "Oct 12, 11:59 pm PT",
               "_type": "span",
               "marks": [
-                "qXYBESCqMt5l",
-                "LwmF3fevJn7p"
+                "gPVxXm6aLHEJ",
+                "dUbsMWQTavPK"
               ]
             },
             {
-              "_key": "0tIellUrWF9v",
+              "_key": "uK3L9RZHkYAw",
               "text": ".",
               "_type": "span",
               "marks": [
-                "qXYBESCqMt5l"
+                "gPVxXm6aLHEJ"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "K7am62OM2i9m",
+              "_key": "Ra0BgAu1Byj0",
               "href": "/products/cable-fold#accessories",
               "_type": "link",
               "className": "announce__link"
             },
             {
               "tag": "time",
-              "_key": "LwmF3fevJn7p",
+              "_key": "dUbsMWQTavPK",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-12T23:59:00-07:00",
@@ -92,7 +112,7 @@
             },
             {
               "tag": "small",
-              "_key": "qXYBESCqMt5l",
+              "_key": "gPVxXm6aLHEJ",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-czkzyzuh": ""
@@ -105,35 +125,11 @@
       "format": "portable-text-1"
     },
     "cards-text": "Jonah Reyes",
-    "faq-answer": "Step 1",
-    "faq-button": {
-      "href": "/journal/seasoning-cast-iron-open-fire#film",
-      "label": "Watch the full method"
-    },
-    "faq-link-4": {
-      "html": "<p>Shop the kit →</p>",
-      "value": [
-        {
-          "_key": "F0jCR3HKoG3I",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "huDqRD1ndaYQ",
-              "text": "Shop the kit →",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
+    "faq-answer": "Steel wool, then season",
     "faq-text-2": "Safe up to",
     "faq2-image": {
-      "id": "08c412bf-2aac-4d8e-b008-80157a4533a8",
-      "url": "https://cdn.bettercms.ai/media/08c412bf-2aac-4d8e-b008-80157a4533a8/1000.jpg?v=1",
+      "id": "5693178d-e7f2-4e9b-aab3-0edd3540c7ef",
+      "url": "https://cdn.bettercms.ai/media/5693178d-e7f2-4e9b-aab3-0edd3540c7ef/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "A weather map with a red high-pressure dome over Oregon and Washington"
     },
@@ -141,12 +137,12 @@
       "html": "Explainer: how a heat dome forms and why it stays put, 3 minutes",
       "value": [
         {
-          "_key": "EZr5D15Ej1kc",
+          "_key": "JdPc37i0VUEG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "h1VkVZ0i3LEJ",
+              "_key": "SzsicmivH9A7",
               "text": "Explainer: how a heat dome forms and why it stays put, 3 minutes",
               "_type": "span",
               "marks": []
@@ -162,12 +158,12 @@
       "html": "<p>Book a demo →</p>",
       "value": [
         {
-          "_key": "wNaZW55oAIl6",
+          "_key": "pSJebwICDFzg",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "anRiCrVPN2HT",
+              "_key": "uAC3ph9EP7GE",
               "text": "Book a demo →",
               "_type": "span",
               "marks": []
@@ -182,20 +178,20 @@
     "modal-link": "Compare plans",
     "aside-label": "Announcement",
     "cards-image": {
-      "id": "3a4952da-57e6-4a51-9c1a-dc802c3e74c5",
-      "url": "https://cdn.bettercms.ai/media/3a4952da-57e6-4a51-9c1a-dc802c3e74c5/160.jpg?v=1",
+      "id": "687d447b-e95b-4bb8-a8b7-fe5fe85ff5cc",
+      "url": "https://cdn.bettercms.ai/media/687d447b-e95b-4bb8-a8b7-fe5fe85ff5cc/160.jpg?v=1",
       "name": "160.jpg",
       "altText": "Jonah Reyes, Caldera's head of recipes"
     },
     "cards-items": {
       "repeatable": [
         {
-          "_id": "DBDwlrw6Dz",
-          "_key": "mso6m6kj8gk",
+          "_id": "9k1s8B81ey",
+          "_key": "m1i43k6pyl3p",
           "text": "Pinned",
           "image": {
-            "id": "d213db72-42ae-40cf-8a20-6bfb909d6483",
-            "url": "https://cdn.bettercms.ai/media/d213db72-42ae-40cf-8a20-6bfb909d6483/560.jpg?v=1",
+            "id": "ca26ec00-b85d-4a3e-9b13-ea7766fe14e9",
+            "url": "https://cdn.bettercms.ai/media/ca26ec00-b85d-4a3e-9b13-ea7766fe14e9/560.jpg?v=1",
             "name": "560.jpg",
             "altText": "A wide paella pan over a wood fire"
           },
@@ -206,12 +202,12 @@
             "html": "One pan, one fire, and the crust everybody fights over.",
             "value": [
               {
-                "_key": "L7n6LtSCDcl9",
+                "_key": "T7ORBODBZBzR",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "kbJG0rNkH5U9",
+                    "_key": "GJ4DOBReTBrR",
                     "text": "One pan, one fire, and the crust everybody fights over.",
                     "_type": "span",
                     "marks": []
@@ -224,12 +220,12 @@
           }
         },
         {
-          "_id": "7L01JAiUog",
-          "_key": "m1qtyqxedyw",
+          "_id": "PyT9wsLEIc",
+          "_key": "m27uu6whxhrv",
           "text": "Recipes",
           "image": {
-            "id": "081606fb-df95-42c7-ba6c-1d60006bc3b7",
-            "url": "https://cdn.bettercms.ai/media/081606fb-df95-42c7-ba6c-1d60006bc3b7/560.jpg?v=1",
+            "id": "94c9a847-e8d8-4a13-9cb2-a855a4d5c5e5",
+            "url": "https://cdn.bettercms.ai/media/94c9a847-e8d8-4a13-9cb2-a855a4d5c5e5/560.jpg?v=1",
             "name": "560.jpg",
             "altText": "Golden cornbread in a skillet set on a log"
           },
@@ -240,12 +236,12 @@
             "html": "Brown butter in the pan first, then pour the batter into the sizzle.",
             "value": [
               {
-                "_key": "xuJXoYAyGGFm",
+                "_key": "QrKgTqDXg7yh",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "1iJjYTQUKsdt",
+                    "_key": "MAohQVKEit7k",
                     "text": "Brown butter in the pan first, then pour the batter into the sizzle.",
                     "_type": "span",
                     "marks": []
@@ -258,12 +254,12 @@
           }
         },
         {
-          "_id": "z1bcz2xNkj",
-          "_key": "m23wuwbtfaiz",
+          "_id": "KXV1yrnMAz",
+          "_key": "m1qdxi7uigz9",
           "text": "Camp",
           "image": {
-            "id": "c8be09fb-06ff-4b92-8141-f18184b08b5f",
-            "url": "https://cdn.bettercms.ai/media/c8be09fb-06ff-4b92-8141-f18184b08b5f/560.jpg?v=1",
+            "id": "009159ac-afa1-4548-a640-8f51c5c34068",
+            "url": "https://cdn.bettercms.ai/media/009159ac-afa1-4548-a640-8f51c5c34068/560.jpg?v=1",
             "name": "560.jpg",
             "altText": "A Dutch oven of chili with coals heaped on the lid"
           },
@@ -274,12 +270,12 @@
             "html": "Low and slow with coals on top and below, ready by sundown.",
             "value": [
               {
-                "_key": "jh9Cj9R05GcJ",
+                "_key": "iqrJEbph10oB",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "qY4EXcvWlj6n",
+                    "_key": "SGKaAwauUtb9",
                     "text": "Low and slow with coals on top and below, ready by sundown.",
                     "_type": "span",
                     "marks": []
@@ -297,26 +293,8 @@
     "faq-eyebrow": "Care guide",
     "faq-heading": "Cast iron, start to finish.",
     "faq-image-2": {
-      "id": "8fd1f1cb-0f78-4181-89ed-43d85dc7e3d9",
-      "url": "https://cdn.bettercms.ai/media/8fd1f1cb-0f78-4181-89ed-43d85dc7e3d9/1000.jpg?v=1",
-      "name": "1000.jpg",
-      "altText": "A lint-free cloth wiping oil from a warm skillet"
-    },
-    "faq-image-3": {
-      "id": "e16e363c-7c38-4213-8a4b-295b543792e0",
-      "url": "https://cdn.bettercms.ai/media/e16e363c-7c38-4213-8a4b-295b543792e0/1000.jpg?v=1",
-      "name": "1000.jpg",
-      "altText": "A skillet upside down on the Cable Fold grate above glowing coals"
-    },
-    "faq-image-4": {
-      "id": "fc071022-ae02-4c21-8d6d-3d5bef214133",
-      "url": "https://cdn.bettercms.ai/media/fc071022-ae02-4c21-8d6d-3d5bef214133/1100.jpg?v=1",
-      "name": "1100.jpg",
-      "altText": "Flaxseed oil, a cloth and a scrubber laid out on a wooden board"
-    },
-    "faq-image-5": {
-      "id": "e5b7924d-c724-470e-98e3-4c483d90447f",
-      "url": "https://cdn.bettercms.ai/media/e5b7924d-c724-470e-98e3-4c483d90447f/1000.jpg?v=1",
+      "id": "9550dea5-1b88-47c7-ab0f-49e3120b3b71",
+      "url": "https://cdn.bettercms.ai/media/9550dea5-1b88-47c7-ab0f-49e3120b3b71/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "A rusted skillet beside the same skillet restored"
     },
@@ -326,12 +304,12 @@
       "html": "<p><strong>Ana Ruiz (climate reporter):</strong> In late June, a ridge of high pressure parked over the Northwest. [Wind sounds] Air sinking under that ridge heats up as it&#x27;s compressed, like a bicycle pump.</p>",
       "value": [
         {
-          "_key": "v4BeNP0V59JN",
+          "_key": "58KTJRMFf4aU",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "oz2qm1en3LQ1",
+              "_key": "4cuHaVcT51Cv",
               "text": "Ana Ruiz (climate reporter):",
               "_type": "span",
               "marks": [
@@ -339,7 +317,7 @@
               ]
             },
             {
-              "_key": "TRruZQ0lZfME",
+              "_key": "Z3I83WJenmqd",
               "text": " In late June, a ridge of high pressure parked over the Northwest. [Wind sounds] Air sinking under that ridge heats up as it's compressed, like a bicycle pump.",
               "_type": "span",
               "marks": []
@@ -358,12 +336,12 @@
       "html": "Deep nesting, mixed block lists, localization, personalization, responsive settings, overlays and theme tokens.",
       "value": [
         {
-          "_key": "tvV0XGaPXe67",
+          "_key": "2QXm0nU3na5y",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "AihzJUALQ0dF",
+              "_key": "l60lejqcr8dp",
               "text": "Deep nesting, mixed block lists, localization, personalization, responsive settings, overlays and theme tokens.",
               "_type": "span",
               "marks": []
@@ -375,8 +353,8 @@
       "format": "portable-text-1"
     },
     "media-image": {
-      "id": "d50e7767-a10a-45ef-9cfc-33a5cf3b0f37",
-      "url": "https://cdn.bettercms.ai/media/d50e7767-a10a-45ef-9cfc-33a5cf3b0f37/1000.jpg?v=1",
+      "id": "cfda3863-52a6-422d-8434-57eeb59dd07e",
+      "url": "https://cdn.bettercms.ai/media/cfda3863-52a6-422d-8434-57eeb59dd07e/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Betterwork's people dashboard showing headcount and upcoming payroll"
     },
@@ -384,12 +362,12 @@
       "html": "Hiring, payroll, benefits and reviews in one system your team will actually open.",
       "value": [
         {
-          "_key": "hUEIyJAw5w4Q",
+          "_key": "ktXHqWCC7RPw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "N91zNRvtoEgp",
+              "_key": "cBhThfosWcSW",
               "text": "Hiring, payroll, benefits and reviews in one system your team will actually open.",
               "_type": "span",
               "marks": []
@@ -404,12 +382,12 @@
       "html": "A product specialist walks through payroll, benefits and reviews for a company your size. No slides.",
       "value": [
         {
-          "_key": "eQ3BjjB4WQXv",
+          "_key": "oUyIsnRfp9fi",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "EMuQGPVZZXP6",
+              "_key": "bgwM0BswH9Ak",
               "text": "A product specialist walks through payroll, benefits and reviews for a company your size. No slides.",
               "_type": "span",
               "marks": []
@@ -424,12 +402,12 @@
       "html": "<p>Read the Cable Fold guide →</p>",
       "value": [
         {
-          "_key": "AvMhqdAysUeu",
+          "_key": "IjTGE2zbmiIE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "jonNqUZeZTqm",
+              "_key": "3mUqoRRANCSv",
               "text": "Read the Cable Fold guide →",
               "_type": "span",
               "marks": []
@@ -441,18 +419,37 @@
       "format": "portable-text-1"
     },
     "cards-text-2": "Head of recipes, Caldera",
-    "faq-answer-2": "Start with a bare, dry pan",
+    "faq-answer-2": {
+      "html": "Scrub to grey metal, rinse, dry over the fire and give it one coat.",
+      "value": [
+        {
+          "_key": "VVcybPe29MQy",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "aNfaTKSlRkOr",
+              "text": "Scrub to grey metal, rinse, dry over the fire and give it one coat.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
     "faq-answer-3": {
-      "html": "Scrub under hot water until the surface feels even, then dry it over the flame for two minutes so no water hides in the pores.",
+      "html": "<p>Care kit →</p>",
       "value": [
         {
-          "_key": "xYetLYRIZnHT",
+          "_key": "9vJCUI3aCOLL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZEp0MW2kewKR",
-              "text": "Scrub under hot water until the surface feels even, then dry it over the flame for two minutes so no water hides in the pores.",
+              "_key": "OlOd8XezTTuP",
+              "text": "Care kit →",
               "_type": "span",
               "marks": []
             }
@@ -462,17 +459,18 @@
       ],
       "format": "portable-text-1"
     },
-    "faq-answer-4": {
-      "html": "<p>Shop the scrubber →</p>",
+    "faq-answer-4": "Too much oil",
+    "faq-answer-5": {
+      "html": "Bake it off: 45 minutes upside down over high coals, then one thin coat.",
       "value": [
         {
-          "_key": "UmB6YwfX6qvZ",
+          "_key": "bKgeIEusrbPn",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "U9rJx58HK9rB",
-              "text": "Shop the scrubber →",
+              "_key": "xm5IBwWtoY7Y",
+              "text": "Bake it off: 45 minutes upside down over high coals, then one thin coat.",
               "_type": "span",
               "marks": []
             }
@@ -482,19 +480,18 @@
       ],
       "format": "portable-text-1"
     },
-    "faq-answer-5": "Step 2",
-    "faq-answer-6": "Thin coats, every time",
+    "faq-answer-6": "That's on us",
     "faq-answer-7": {
-      "html": "Rub in half a teaspoon, then wipe as if you made a mistake. Thick oil turns sticky instead of hard.",
+      "html": "Cracks are covered for life. Send a photo and we&#x27;ll ship a new one.",
       "value": [
         {
-          "_key": "VNIKI6OMxLH2",
+          "_key": "GhPdhsp9ht0N",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "eyDOJtLejCg6",
-              "text": "Rub in half a teaspoon, then wipe as if you made a mistake. Thick oil turns sticky instead of hard.",
+              "_key": "nOgTN4pIaLo9",
+              "text": "Cracks are covered for life. Send a photo and we'll ship a new one.",
               "_type": "span",
               "marks": []
             }
@@ -505,16 +502,16 @@
       "format": "portable-text-1"
     },
     "faq-answer-8": {
-      "html": "<p>Why flaxseed →</p>",
+      "html": "<p>Start a warranty claim →</p>",
       "value": [
         {
-          "_key": "lWnTsBkmsgxc",
+          "_key": "4Ni3pn4l6ul5",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ooCvaPLBUord",
-              "text": "Why flaxseed →",
+              "_key": "8Ozx2QbDbuFO",
+              "text": "Start a warranty claim →",
               "_type": "span",
               "marks": []
             }
@@ -524,67 +521,18 @@
       ],
       "format": "portable-text-1"
     },
-    "faq-answer-9": "Step 3",
-    "faq-question": {
-      "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Scrub it back</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">Hot water and a chainmail scrubber. No soap needed.</span>",
-      "value": [
-        {
-          "_key": "rj2OdYPF1oyu",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "X1aQ78EeO4fb",
-              "text": "Scrub it back",
-              "_type": "span",
-              "marks": [
-                "LV3nJ8reNsaZ"
-              ]
-            },
-            {
-              "_key": "L0iNDxRuv4LI",
-              "text": "Hot water and a chainmail scrubber. No soap needed.",
-              "_type": "span",
-              "marks": [
-                "vfErbw15e9AR"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "LV3nJ8reNsaZ",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__title"
-            },
-            {
-              "tag": "span",
-              "_key": "vfErbw15e9AR",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__summary"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
+    "faq-question": "Orange rust spots",
     "faq2-caption": "Portland's daily highs, June 20 – July 5.",
     "faq2-heading": "Why the heat dome stalled over the Pacific Northwest",
     "faq2-image-2": {
-      "id": "78831cf0-6169-4702-b3a3-9151a3074928",
-      "url": "https://cdn.bettercms.ai/media/78831cf0-6169-4702-b3a3-9151a3074928/1000.jpg?v=1",
+      "id": "66041ab9-065e-4c3f-a2df-2578934620f4",
+      "url": "https://cdn.bettercms.ai/media/66041ab9-065e-4c3f-a2df-2578934620f4/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Line chart of Portland daily highs, June 20 to July 5, peaking at 116°F on June 28"
     },
     "faq2-image-3": {
-      "id": "8017131c-bdcf-4b60-bceb-c8a1812634f0",
-      "url": "https://cdn.bettercms.ai/media/8017131c-bdcf-4b60-bceb-c8a1812634f0/400.jpg?v=1",
+      "id": "71d4198e-be16-4d62-99d0-78b85492aea1",
+      "url": "https://cdn.bettercms.ai/media/71d4198e-be16-4d62-99d0-78b85492aea1/400.jpg?v=1",
       "name": "400.jpg",
       "altText": ""
     },
@@ -592,12 +540,12 @@
       "html": "<p>Get the guide →</p>",
       "value": [
         {
-          "_key": "9h0defQvAF7Q",
+          "_key": "HFgnNOIru6xr",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "FkagWxMJwjrT",
+              "_key": "EEr4ZSihHBRp",
               "text": "Get the guide →",
               "_type": "span",
               "marks": []
@@ -612,12 +560,12 @@
     "cards-items-2": {
       "repeatable": [
         {
-          "_id": "Hz6KY7Sihs",
-          "_key": "m1k9zh4z78y5",
+          "_id": "RHrJ6ZP64L",
+          "_key": "m17wzj3rvr8e",
           "text": "Cable Fold Grill",
           "image": {
-            "id": "87aa76a5-1270-4e45-a883-27633ec3c3fa",
-            "url": "https://cdn.bettercms.ai/media/87aa76a5-1270-4e45-a883-27633ec3c3fa/160.jpg?v=1",
+            "id": "185d8211-2b10-4d66-aa36-fcbe7d9dc2d1",
+            "url": "https://cdn.bettercms.ai/media/185d8211-2b10-4d66-aa36-fcbe7d9dc2d1/160.jpg?v=1",
             "name": "160.jpg",
             "altText": "The Cable Fold Grill folded flat"
           },
@@ -625,12 +573,12 @@
           "link-href": "/products/cable-fold"
         },
         {
-          "_id": "Zgk3502cFi",
-          "_key": "m1wuu6vi938z",
+          "_id": "v5gSdBL8x3",
+          "_key": "m11feq3m4jee",
           "text": "Ridge Skillet, 10\"",
           "image": {
-            "id": "526b1975-9cc0-41c7-a39c-665182ecaee4",
-            "url": "https://cdn.bettercms.ai/media/526b1975-9cc0-41c7-a39c-665182ecaee4/160.jpg?v=1",
+            "id": "591c4f8c-7620-4614-a049-65cb02faf5c6",
+            "url": "https://cdn.bettercms.ai/media/591c4f8c-7620-4614-a049-65cb02faf5c6/160.jpg?v=1",
             "name": "160.jpg",
             "altText": "The 10-inch Ridge Skillet from above"
           },
@@ -643,179 +591,13 @@
       "html": "These patterns are full entries, so each has its own page.",
       "value": [
         {
-          "_key": "ra5L0dfM34WF",
+          "_key": "eDY6gzTqtgps",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "zLEoYX8vQSNP",
+              "_key": "dPAynJMgPELh",
               "text": "These patterns are full entries, so each has its own page.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-10": "Let the fire do the work",
-    "faq-answer-11": {
-      "html": "Set the pan face down on the grate over medium coals. Smoke means it&#x27;s working; keep going until it stops, about 45 minutes.",
-      "value": [
-        {
-          "_key": "YspkcNtglI4G",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "41KpWh09rs0B",
-              "text": "Set the pan face down on the grate over medium coals. Smoke means it's working; keep going until it stops, about 45 minutes.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-12": {
-      "html": "<p>Shop the Cable Fold →</p>",
-      "value": [
-        {
-          "_key": "Jh2R7ooxxTZv",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "P2to300ZZbYO",
-              "text": "Shop the Cable Fold →",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-13": "Step 4",
-    "faq-answer-14": "Three coats, then cook",
-    "faq-answer-15": {
-      "html": "Three rounds builds a surface that releases an egg on the first try. Daily cooking does the rest.",
-      "value": [
-        {
-          "_key": "qevUrFPc9G5A",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "oNTCsBGLdVn8",
-              "text": "Three rounds builds a surface that releases an egg on the first try. Daily cooking does the rest.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-16": "Steel wool, then season",
-    "faq-answer-17": {
-      "html": "Scrub to grey metal, rinse, dry over the fire and give it one coat.",
-      "value": [
-        {
-          "_key": "bfSQTCjBL8Kr",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "TlmkBa6lpKQo",
-              "text": "Scrub to grey metal, rinse, dry over the fire and give it one coat.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-18": {
-      "html": "<p>Care kit →</p>",
-      "value": [
-        {
-          "_key": "EKIdnCDfkBG2",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "3CR54mwaKuJO",
-              "text": "Care kit →",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-19": "Too much oil",
-    "faq-answer-20": {
-      "html": "Bake it off: 45 minutes upside down over high coals, then one thin coat.",
-      "value": [
-        {
-          "_key": "LsdQX1MliKCQ",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "MzojQ8V5AV0H",
-              "text": "Bake it off: 45 minutes upside down over high coals, then one thin coat.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-21": "That's on us",
-    "faq-answer-22": {
-      "html": "Cracks are covered for life. Send a photo and we&#x27;ll ship a new one.",
-      "value": [
-        {
-          "_key": "w2X7hYw1iL6s",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "8tiNC6dcTWsJ",
-              "text": "Cracks are covered for life. Send a photo and we'll ship a new one.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-answer-23": {
-      "html": "<p>Start a warranty claim →</p>",
-      "value": [
-        {
-          "_key": "ywY98evTttJW",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "0fNcewjFBphj",
-              "text": "Start a warranty claim →",
               "_type": "span",
               "marks": []
             }
@@ -829,12 +611,12 @@
       "html": "<strong>Maya Reyes</strong>Backcountry guide, Montana",
       "value": [
         {
-          "_key": "p7lshZe24YKC",
+          "_key": "JDaXCwurmcVC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "7Ktp5W1gIu6Z",
+              "_key": "VLFEyyqETh4h",
               "text": "Maya Reyes",
               "_type": "span",
               "marks": [
@@ -842,7 +624,7 @@
               ]
             },
             {
-              "_key": "RHTnwQaRgHBB",
+              "_key": "4CBb45OFC4mq",
               "text": "Backcountry guide, Montana",
               "_type": "span",
               "marks": []
@@ -853,17 +635,17 @@
       ],
       "format": "portable-text-1"
     },
-    "faq-link-href": "/products/chainmail-scrubber",
+    "faq-link-href": "/products/seasoning-kit",
     "faq-paragraph": {
       "html": "Oil, cloth and a scrubber in one tin.",
       "value": [
         {
-          "_key": "KiuxCYCNwkwn",
+          "_key": "vRDyMMxJnCFb",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "xIqiJfsxmLNq",
+              "_key": "C7dvWX80dPIN",
               "text": "Oil, cloth and a scrubber in one tin.",
               "_type": "span",
               "marks": []
@@ -877,40 +659,27 @@
     "faq-questions": {
       "repeatable": [
         {
-          "_id": "DE7z6xdUAi",
-          "_key": "m8p8gcopau6",
-          "answer": "Butter, medium heat, patience",
-          "answer-b": {
-            "html": "Preheat for five minutes. If the butter browns at once, it&#x27;s too hot.",
-            "value": [
-              {
-                "_key": "mSyneb73gitC",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "m2tVgenJthAZ",
-                    "text": "Preheat for five minutes. If the butter browns at once, it's too hot.",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": []
-              }
-            ],
-            "format": "portable-text-1"
+          "_id": "QC0jw1wkX2",
+          "_key": "m7a5v2byady",
+          "image": {
+            "id": "41f1bb9e-0d34-4531-998a-116a3f47381e",
+            "url": "https://cdn.bettercms.ai/media/41f1bb9e-0d34-4531-998a-116a3f47381e/1000.jpg?v=1",
+            "name": "1000.jpg",
+            "altText": "A chainmail scrubber working over a wet skillet"
           },
+          "answer": "Step 1",
+          "answer-b": "Start with a bare, dry pan",
           "answer-c": {
-            "html": "<p>Get the recipe →</p>",
+            "html": "Scrub under hot water until the surface feels even, then dry it over the flame for two minutes so no water hides in the pores.",
             "value": [
               {
-                "_key": "sRQfTg50lh0b",
+                "_key": "fdJKfD2yDn7V",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "0JgqEdLz3xpx",
-                    "text": "Get the recipe →",
+                    "_key": "jNVR6EZCnBbM",
+                    "text": "Scrub under hot water until the surface feels even, then dry it over the flame for two minutes so no water hides in the pores.",
                     "_type": "span",
                     "marks": []
                   }
@@ -920,44 +689,100 @@
             ],
             "format": "portable-text-1"
           },
-          "question": "Day 1: fried eggs",
-          "link-href": "/recipes/campfire-eggs"
+          "answer-d": {
+            "html": "<p>Shop the scrubber →</p>",
+            "value": [
+              {
+                "_key": "viEg7fLJsQ37",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "B59Zsx6xqWqp",
+                    "text": "Shop the scrubber →",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-e": "",
+          "question": {
+            "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Scrub it back</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">Hot water and a chainmail scrubber. No soap needed.</span>",
+            "value": [
+              {
+                "_key": "6o8tYCxJWlYM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "xUQon4t6P942",
+                    "text": "Scrub it back",
+                    "_type": "span",
+                    "marks": [
+                      "uxm6UXYsDzrW"
+                    ]
+                  },
+                  {
+                    "_key": "Hu8R7EBsk2Rq",
+                    "text": "Hot water and a chainmail scrubber. No soap needed.",
+                    "_type": "span",
+                    "marks": [
+                      "9HltELzFERYr"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "uxm6UXYsDzrW",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__title"
+                  },
+                  {
+                    "tag": "span",
+                    "_key": "9HltELzFERYr",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__summary"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "link-href": "/products/chainmail-scrubber"
         },
         {
-          "_id": "Lp9dqxexZ_",
-          "_key": "mibtug4pv1s",
-          "answer": "Ripping hot, no oil",
-          "answer-b": {
-            "html": "The fat renders and seasons the pan for you.",
-            "value": [
-              {
-                "_key": "n1BM0slTHFyw",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "TwelLLVASPhv",
-                    "text": "The fat renders and seasons the pan for you.",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": []
-              }
-            ],
-            "format": "portable-text-1"
+          "_id": "9tn2gHheQr",
+          "_key": "m2e50jj1t6da",
+          "image": {
+            "id": "e98b540c-4329-4fc8-85d9-00bd66a236ef",
+            "url": "https://cdn.bettercms.ai/media/e98b540c-4329-4fc8-85d9-00bd66a236ef/1000.jpg?v=1",
+            "name": "1000.jpg",
+            "altText": "A lint-free cloth wiping oil from a warm skillet"
           },
+          "answer": "Step 2",
+          "answer-b": "Thin coats, every time",
           "answer-c": {
-            "html": "<p>Get the recipe →</p>",
+            "html": "Rub in half a teaspoon, then wipe as if you made a mistake. Thick oil turns sticky instead of hard.",
             "value": [
               {
-                "_key": "3xkz2TmPTXGE",
+                "_key": "1dXsfJ8bkzrl",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "G5UQ1JioC6f8",
-                    "text": "Get the recipe →",
+                    "_key": "8bE2yzSSDpao",
+                    "text": "Rub in half a teaspoon, then wipe as if you made a mistake. Thick oil turns sticky instead of hard.",
                     "_type": "span",
                     "marks": []
                   }
@@ -967,8 +792,278 @@
             ],
             "format": "portable-text-1"
           },
-          "question": "Day 3: smash burgers",
-          "link-href": "/recipes/smash-burgers"
+          "answer-d": {
+            "html": "<p>Why flaxseed →</p>",
+            "value": [
+              {
+                "_key": "hlOGag0EjWov",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "JLEHZoEJB3LM",
+                    "text": "Why flaxseed →",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-e": "",
+          "question": {
+            "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Oil, then wipe it off</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">The thinnest coat of flaxseed oil you can manage.</span>",
+            "value": [
+              {
+                "_key": "lRRrJmiq9Uau",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "McmU6uOKm3A5",
+                    "text": "Oil, then wipe it off",
+                    "_type": "span",
+                    "marks": [
+                      "kzgEn7xhdaYV"
+                    ]
+                  },
+                  {
+                    "_key": "3jw2enybWsCW",
+                    "text": "The thinnest coat of flaxseed oil you can manage.",
+                    "_type": "span",
+                    "marks": [
+                      "CDH1hDLfyTQ2"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "kzgEn7xhdaYV",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__title"
+                  },
+                  {
+                    "tag": "span",
+                    "_key": "CDH1hDLfyTQ2",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__summary"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "link-href": "/journal/seasoning-cast-iron-open-fire"
+        },
+        {
+          "_id": "HOILHiXwQV",
+          "_key": "m2277dfk1zvt",
+          "image": {
+            "id": "67147d4a-b8c7-4f84-b9fd-633d79d7ea10",
+            "url": "https://cdn.bettercms.ai/media/67147d4a-b8c7-4f84-b9fd-633d79d7ea10/1000.jpg?v=1",
+            "name": "1000.jpg",
+            "altText": "A skillet upside down on the Cable Fold grate above glowing coals"
+          },
+          "answer": "Step 3",
+          "answer-b": "Let the fire do the work",
+          "answer-c": {
+            "html": "Set the pan face down on the grate over medium coals. Smoke means it&#x27;s working; keep going until it stops, about 45 minutes.",
+            "value": [
+              {
+                "_key": "T5u88RP9PoM7",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "T2kvRrD5Fjyh",
+                    "text": "Set the pan face down on the grate over medium coals. Smoke means it's working; keep going until it stops, about 45 minutes.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-d": {
+            "html": "<p>Shop the Cable Fold →</p>",
+            "value": [
+              {
+                "_key": "v3n1bWxPtbsP",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WlPDuOSC5dd7",
+                    "text": "Shop the Cable Fold →",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-e": "",
+          "question": {
+            "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Heat it upside down</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">45 minutes over medium coals.</span>",
+            "value": [
+              {
+                "_key": "RJZZ5zhwLqDR",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "f2SQ3uGjThtt",
+                    "text": "Heat it upside down",
+                    "_type": "span",
+                    "marks": [
+                      "pDEG6xtWxMN0"
+                    ]
+                  },
+                  {
+                    "_key": "74ui78pK4e2q",
+                    "text": "45 minutes over medium coals.",
+                    "_type": "span",
+                    "marks": [
+                      "QAL3TO9GYBto"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "pDEG6xtWxMN0",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__title"
+                  },
+                  {
+                    "tag": "span",
+                    "_key": "QAL3TO9GYBto",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__summary"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "link-href": "/products/cable-fold"
+        },
+        {
+          "_id": "VqXhNv49xE",
+          "_key": "m10tt36d4tgf",
+          "image": null,
+          "answer": "Step 4",
+          "answer-b": "Three coats, then cook",
+          "answer-c": {
+            "html": "Three rounds builds a surface that releases an egg on the first try. Daily cooking does the rest.",
+            "value": [
+              {
+                "_key": "XXaIQ6xBSoow",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ZDZJmHwFik4Q",
+                    "text": "Three rounds builds a surface that releases an egg on the first try. Daily cooking does the rest.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-d": {
+            "html": "<p></p>",
+            "value": [
+              {
+                "_key": "ETVSrzrEU1aL",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Jj5LKebsIrI1",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-e": "Watch the full method",
+          "question": {
+            "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Repeat three times</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">Then fry eggs for a week.</span>",
+            "value": [
+              {
+                "_key": "z46JrFTdbynE",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Z50trY5OzarB",
+                    "text": "Repeat three times",
+                    "_type": "span",
+                    "marks": [
+                      "rDXEdG7bEry7"
+                    ]
+                  },
+                  {
+                    "_key": "gv7zvtc8OR5Z",
+                    "text": "Then fry eggs for a week.",
+                    "_type": "span",
+                    "marks": [
+                      "v6XWhSB8uB0q"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "rDXEdG7bEry7",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__title"
+                  },
+                  {
+                    "tag": "span",
+                    "_key": "v6XWhSB8uB0q",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-jlyy5yny": ""
+                    },
+                    "className": "acc__summary"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "link-href": "/journal/seasoning-cast-iron-open-fire#film"
         }
       ]
     },
@@ -980,12 +1075,12 @@
       "html": "<p><strong>Dr. Owen Park (University of Washington):</strong> The jet stream bent around it and couldn&#x27;t push it out for nine days.</p>",
       "value": [
         {
-          "_key": "9aNF4yYQ5Abn",
+          "_key": "MNptDHd9WrGs",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "FfRZbq0na7l7",
+              "_key": "3aVUFZcyWDyA",
               "text": "Dr. Owen Park (University of Washington):",
               "_type": "span",
               "marks": [
@@ -993,7 +1088,7 @@
               ]
             },
             {
-              "_key": "jQ9iD89v2AYl",
+              "_key": "nW5hCWh2GxXI",
               "text": " The jet stream bent around it and couldn't push it out for nine days.",
               "_type": "span",
               "marks": []
@@ -1008,12 +1103,12 @@
       "html": "Daily high temperatures in Portland from June 20 to July 5. Highs sat near 80°F until June 25, climbed each day to a record 116°F on June 28, then fell back below 90°F by July 2. The previous record, 107°F, is marked as a dashed line.",
       "value": [
         {
-          "_key": "d1moaYlg0GpN",
+          "_key": "qrFolIVEKVAQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "eZTkk7ZaqOUI",
+              "_key": "Nkkxxywyejkf",
               "text": "Daily high temperatures in Portland from June 20 to July 5. Highs sat near 80°F until June 25, climbed each day to a record 116°F on June 28, then fell back below 90°F by July 2. The previous record, 107°F, is marked as a dashed line.",
               "_type": "span",
               "marks": []
@@ -1029,12 +1124,12 @@
       "html": "<p>Shop camp kitchen →</p>",
       "value": [
         {
-          "_key": "q4vKWjTGCbC5",
+          "_key": "y7boO2gfJrha",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tM9VcWX8g4HG",
+              "_key": "CBAlcAcsTRZE",
               "text": "Shop camp kitchen →",
               "_type": "span",
               "marks": []
@@ -1051,12 +1146,12 @@
       "html": "<strong>Dana Whitfield</strong>, Head of People, Larkspur Health",
       "value": [
         {
-          "_key": "A5TNqyXMa8In",
+          "_key": "8JRmtslSRKQc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tikJE4Jvd9Zk",
+              "_key": "cRytevGxdnyX",
               "text": "Dana Whitfield",
               "_type": "span",
               "marks": [
@@ -1064,7 +1159,7 @@
               ]
             },
             {
-              "_key": "YYAQxl9pFQyb",
+              "_key": "1rPmeR3UZaHi",
               "text": ", Head of People, Larkspur Health",
               "_type": "span",
               "marks": []
@@ -1080,12 +1175,12 @@
       "html": "Automatic tax filings, garnishments and year-end forms.",
       "value": [
         {
-          "_key": "PZgMtPKQomAq",
+          "_key": "HQfDNV03LZPt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Xl2k86oGFAfs",
+              "_key": "T72L88Y5Lrz3",
               "text": "Automatic tax filings, garnishments and year-end forms.",
               "_type": "span",
               "marks": []
@@ -1100,12 +1195,12 @@
       "html": "38 pages, every state change this year.",
       "value": [
         {
-          "_key": "swG8Xf9dWvVM",
+          "_key": "b6Ap6H44EWwc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "aChVaz5errX4",
+              "_key": "sjPDITsHBuTd",
               "text": "38 pages, every state change this year.",
               "_type": "span",
               "marks": []
@@ -1116,197 +1211,49 @@
       ],
       "format": "portable-text-1"
     },
-    "faq-question-2": {
-      "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Oil, then wipe it off</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">The thinnest coat of flaxseed oil you can manage.</span>",
-      "value": [
-        {
-          "_key": "QZe0VzDzgp1u",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "EqPrQmWxhMrn",
-              "text": "Oil, then wipe it off",
-              "_type": "span",
-              "marks": [
-                "5y2OF0OYVRBY"
-              ]
-            },
-            {
-              "_key": "2C55FnkoF0fL",
-              "text": "The thinnest coat of flaxseed oil you can manage.",
-              "_type": "span",
-              "marks": [
-                "jeQKwGG8Tlqi"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "5y2OF0OYVRBY",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__title"
-            },
-            {
-              "tag": "span",
-              "_key": "jeQKwGG8Tlqi",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__summary"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-question-3": {
-      "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Heat it upside down</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">45 minutes over medium coals.</span>",
-      "value": [
-        {
-          "_key": "5UiJCdsDv3Qx",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "xOvA6CqfoKhu",
-              "text": "Heat it upside down",
-              "_type": "span",
-              "marks": [
-                "UMjbsPeRlRie"
-              ]
-            },
-            {
-              "_key": "TsdKrjopQD9p",
-              "text": "45 minutes over medium coals.",
-              "_type": "span",
-              "marks": [
-                "pFzuXg0f12xb"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "UMjbsPeRlRie",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__title"
-            },
-            {
-              "tag": "span",
-              "_key": "pFzuXg0f12xb",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__summary"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-question-4": {
-      "html": "<span class=\"acc__title\" data-astro-cid-jlyy5yny=\"\">Repeat three times</span><span class=\"acc__summary\" data-astro-cid-jlyy5yny=\"\">Then fry eggs for a week.</span>",
-      "value": [
-        {
-          "_key": "fnmfF1x13lSI",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "tLS707pMfzCK",
-              "text": "Repeat three times",
-              "_type": "span",
-              "marks": [
-                "cSw3XnLaWzaH"
-              ]
-            },
-            {
-              "_key": "5iuvspaRNzCm",
-              "text": "Then fry eggs for a week.",
-              "_type": "span",
-              "marks": [
-                "vZUoRthSGCwn"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "cSw3XnLaWzaH",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__title"
-            },
-            {
-              "tag": "span",
-              "_key": "vZUoRthSGCwn",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-jlyy5yny": ""
-              },
-              "className": "acc__summary"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-question-5": "Orange rust spots",
-    "faq-question-6": "Sticky surface",
-    "faq-question-7": "A crack",
+    "faq-question-2": "Sticky surface",
+    "faq-question-3": "A crack",
     "faq-subheading": "Season over fire in four steps",
     "faq2-list-item": {
       "html": "<p><a href=\"https://cdn.atlasjournal.com/video/heat-dome/en.vtt\">English (CC)</a> <span class=\"tracks__kind\" data-astro-cid-6hrubts5=\"\">Captions, on by default</span></p>",
       "value": [
         {
-          "_key": "F6urd5XgtFmX",
+          "_key": "1f1hu147Ixh4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LaMXVLLfcy0Q",
+              "_key": "me2slaopOj7R",
               "text": "English (CC)",
               "_type": "span",
               "marks": [
-                "NQv016wbZKl8"
+                "UEL7mfavUlWK"
               ]
             },
             {
-              "_key": "oCGvsAOgzKb6",
+              "_key": "28t7PAuywRV2",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "DXFy9W4HXNHc",
+              "_key": "VT6uY2gsKPrb",
               "text": "Captions, on by default",
               "_type": "span",
               "marks": [
-                "h0AATbCEgWDS"
+                "zIPXyyCoTd0p"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "NQv016wbZKl8",
+              "_key": "UEL7mfavUlWK",
               "href": "https://cdn.atlasjournal.com/video/heat-dome/en.vtt",
               "_type": "link"
             },
             {
               "tag": "span",
-              "_key": "h0AATbCEgWDS",
+              "_key": "zIPXyyCoTd0p",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-6hrubts5": ""
@@ -1321,120 +1268,120 @@
     "features-items": {
       "repeatable": [
         {
-          "_id": "hf-KX-cUIS",
-          "_key": "m22p0xavlrod",
+          "_id": "rY42HZ-Gh3",
+          "_key": "mabokx5upm2",
           "list": {
             "repeatable": [
               {
-                "_id": "n3jvIs_1BC",
-                "_key": "m1auz7yb2mnf",
+                "_id": "HLDjEWsrGt",
+                "_key": "m25h9ageljiq",
                 "text": "Keeps the factory seasoning going"
               },
               {
-                "_id": "2lDAFtWXTa",
-                "_key": "m1aptelsa1ns",
+                "_id": "pEyPunxVHV",
+                "_key": "m1s3x232e75t",
                 "text": "Seasoning kit"
               },
               {
-                "_id": "7y4TGl5Wug",
-                "_key": "m1n3uo2bp5q2",
+                "_id": "u5hmseTs4N",
+                "_key": "me0yfd86dx7",
                 "text": "$24"
               }
             ]
           },
           "image": {
-            "id": "d8ed5fb9-0eaf-425b-8678-d05fe40713ef",
-            "url": "https://cdn.bettercms.ai/media/d8ed5fb9-0eaf-425b-8678-d05fe40713ef/800.jpg?v=1",
+            "id": "340ce0e1-d4e4-47e3-a92f-09e8549ab08e",
+            "url": "https://cdn.bettercms.ai/media/340ce0e1-d4e4-47e3-a92f-09e8549ab08e/800.jpg?v=1",
             "name": "800.jpg",
             "altText": "The Caldera seasoning kit tin with oil, cloth and scrubber"
           },
           "link-href": "/products/seasoning-kit"
         },
         {
-          "_id": "g__wZEW2t3",
-          "_key": "m4wqco3sj2v",
+          "_id": "JoTUAb5H75",
+          "_key": "mqzt5lyqbhm",
           "list": {
             "repeatable": [
               {
-                "_id": "g_o70kZOFj",
-                "_key": "m3ym65qjhbn",
+                "_id": "TR8_H7wJ88",
+                "_key": "mz2xjm883q2",
                 "text": "Cleans without soap or scratches"
               },
               {
-                "_id": "vhMVku5ma8",
-                "_key": "mjrzi7yaj6m",
+                "_id": "ROOhB2e26W",
+                "_key": "m226twumsew5",
                 "text": "Chainmail scrubber"
               },
               {
-                "_id": "kuJUxZg7Qq",
-                "_key": "m1llyp66w1uy",
+                "_id": "w46lULDgtC",
+                "_key": "m5ptomx2ffp",
                 "text": "$18"
               }
             ]
           },
           "image": {
-            "id": "9020b6c1-63c4-4dce-b2ab-b0e1f9ff91ca",
-            "url": "https://cdn.bettercms.ai/media/9020b6c1-63c4-4dce-b2ab-b0e1f9ff91ca/800.jpg?v=1",
+            "id": "d5e1e26d-71a8-4c05-aafb-9307bfbb3f7c",
+            "url": "https://cdn.bettercms.ai/media/d5e1e26d-71a8-4c05-aafb-9307bfbb3f7c/800.jpg?v=1",
             "name": "800.jpg",
             "altText": "A stainless chainmail scrubber coiled on a board"
           },
           "link-href": "/products/chainmail-scrubber"
         },
         {
-          "_id": "2K_bCcB-3q",
-          "_key": "m2fuwtnbbv08",
+          "_id": "Dhtuvu1k05",
+          "_key": "menl1e2is2d",
           "list": {
             "repeatable": [
               {
-                "_id": "CMFd7ZVaRY",
-                "_key": "mtzy3q4kuxp",
+                "_id": "LJ4lcoBoZQ",
+                "_key": "m1n47kzlkb0",
                 "text": "Fits the 10-inch Ridge exactly"
               },
               {
-                "_id": "-Ik7RxL2b4",
-                "_key": "m1hqdjbei4wz",
+                "_id": "i4OzD2eD8m",
+                "_key": "maphr5v4sid",
                 "text": "Ridge Skillet lid"
               },
               {
-                "_id": "gU5yKuQbhi",
-                "_key": "m15aj1395vca",
+                "_id": "7KsxBOD_Pq",
+                "_key": "m2bogz3306dt",
                 "text": "$58"
               }
             ]
           },
           "image": {
-            "id": "528a7522-ab00-4ccc-a97f-25b653ada1a1",
-            "url": "https://cdn.bettercms.ai/media/528a7522-ab00-4ccc-a97f-25b653ada1a1/800.jpg?v=1",
+            "id": "55ad9f11-a1be-4430-a47b-d9b61e59a402",
+            "url": "https://cdn.bettercms.ai/media/55ad9f11-a1be-4430-a47b-d9b61e59a402/800.jpg?v=1",
             "name": "800.jpg",
             "altText": "A cast iron lid with basting spikes on the underside"
           },
           "link-href": "/products/ridge-lid"
         },
         {
-          "_id": "rjBXadRipO",
-          "_key": "mginvlojv8",
+          "_id": "p5rh_bBdWM",
+          "_key": "m1gwklj373sj",
           "list": {
             "repeatable": [
               {
-                "_id": "5ZfxdF1DxZ",
-                "_key": "m18ypv61vm1k",
+                "_id": "xDEeqEcVvq",
+                "_key": "m1scdlz76dde",
                 "text": "For lifting straight off the coals"
               },
               {
-                "_id": "Vemqiq4-vy",
-                "_key": "m1q85axuq4ac",
+                "_id": "1t8DXg6bEm",
+                "_key": "m1uy0xdedvzx",
                 "text": "Leather handle sleeve"
               },
               {
-                "_id": "AGkNt5ztyZ",
-                "_key": "m1622kfwjmna",
+                "_id": "32srzgFB5M",
+                "_key": "m17aou1zigzh",
                 "text": "$28"
               }
             ]
           },
           "image": {
-            "id": "a917dcd7-98a6-425c-b7b6-887b180af0d4",
-            "url": "https://cdn.bettercms.ai/media/a917dcd7-98a6-425c-b7b6-887b180af0d4/800.jpg?v=1",
+            "id": "de03e557-19cc-4e7e-a217-17b01e091e96",
+            "url": "https://cdn.bettercms.ai/media/de03e557-19cc-4e7e-a217-17b01e091e96/800.jpg?v=1",
             "name": "800.jpg",
             "altText": "A waxed leather sleeve slid over a skillet handle"
           },
@@ -1447,19 +1394,17 @@
     "media-headline": "Run your people ops from one place.",
     "cards-link-href": "/authors/jonah-reyes",
     "entries-heading": "Entry pages",
-    "faq-link-2-href": "/journal/seasoning-cast-iron-open-fire",
-    "faq-link-3-href": "/products/cable-fold",
-    "faq-link-5-href": "/warranty",
+    "faq-link-2-href": "/warranty",
     "faq-paragraph-2": {
       "html": "Every Caldera pan ships with three coats. You can skip straight to the Cooking tab.",
       "value": [
         {
-          "_key": "mEZMNOvFtJB5",
+          "_key": "zY5iL9df5eja",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "jBPTxJldg6Mt",
+              "_key": "1wH8NemACN5P",
               "text": "Every Caldera pan ships with three coats. You can skip straight to the Cooking tab.",
               "_type": "span",
               "marks": []
@@ -1474,12 +1419,12 @@
       "html": "By day five my eggs slid like they were on Teflon.",
       "value": [
         {
-          "_key": "AqRb2obIsPHb",
+          "_key": "AIRm6p1YpjJH",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "V9kmHkhkJxNI",
+              "_key": "KX4VitX1z85c",
               "text": "By day five my eggs slid like they were on Teflon.",
               "_type": "span",
               "marks": []
@@ -1490,20 +1435,119 @@
       ],
       "format": "portable-text-1"
     },
+    "faq-questions-2": {
+      "repeatable": [
+        {
+          "_id": "kf41v8ukFA",
+          "_key": "m1q871iz8960",
+          "answer": "Butter, medium heat, patience",
+          "answer-b": {
+            "html": "Preheat for five minutes. If the butter browns at once, it&#x27;s too hot.",
+            "value": [
+              {
+                "_key": "WUCLWXO7Xt4Y",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "v64I03TJibc7",
+                    "text": "Preheat for five minutes. If the butter browns at once, it's too hot.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-c": {
+            "html": "<p>Get the recipe →</p>",
+            "value": [
+              {
+                "_key": "dmmBznswFhuM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "w1OwRUvE7PEG",
+                    "text": "Get the recipe →",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "question": "Day 1: fried eggs",
+          "link-href": "/recipes/campfire-eggs"
+        },
+        {
+          "_id": "Mr5jB_bJ12",
+          "_key": "m4nu6cwwvw9",
+          "answer": "Ripping hot, no oil",
+          "answer-b": {
+            "html": "The fat renders and seasons the pan for you.",
+            "value": [
+              {
+                "_key": "64jUVQJmlXjA",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "MVp5ia5iHSR5",
+                    "text": "The fat renders and seasons the pan for you.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer-c": {
+            "html": "<p>Get the recipe →</p>",
+            "value": [
+              {
+                "_key": "FuXIbSoL3JTx",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "6ZtdY1Wt81UW",
+                    "text": "Get the recipe →",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "question": "Day 3: smash burgers",
+          "link-href": "/recipes/smash-burgers"
+        }
+      ]
+    },
     "faq2-question-2": "Chart description",
     "faq2-subheading": "Get the climate desk newsletter",
+    "media-link-href": "/demo",
     "modal-heading-2": "What's included in Growth",
     "modal-heading-3": "Leaving already?",
     "modal-paragraph": {
       "html": "The demo was the first one where they used our actual org chart.",
       "value": [
         {
-          "_key": "VMavOUI9dUW3",
+          "_key": "2nlufitutjxa",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "6cCIUoYFwDBr",
+              "_key": "5ZpNCTp6yf5y",
               "text": "The demo was the first one where they used our actual org chart.",
               "_type": "span",
               "marks": []
@@ -1525,42 +1569,42 @@
       "html": "<p><a href=\"https://cdn.atlasjournal.com/video/heat-dome/es.vtt\">Español</a> <span class=\"tracks__kind\" data-astro-cid-6hrubts5=\"\">Subtitles</span></p>",
       "value": [
         {
-          "_key": "Df3h6Ar38kxS",
+          "_key": "RWfpZ8ea7Kc9",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "62l50hq06DrT",
+              "_key": "bp4Td8EZGBHa",
               "text": "Español",
               "_type": "span",
               "marks": [
-                "ziuEfgFAuvIa"
+                "FPhqEZ9DV11q"
               ]
             },
             {
-              "_key": "P363GfMgAgeb",
+              "_key": "YvinECdluOdn",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "pumTAjAdXk1f",
+              "_key": "bf4MSeRiUMBC",
               "text": "Subtitles",
               "_type": "span",
               "marks": [
-                "TPEFFvfEu9kl"
+                "ELugVa9DbM2R"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "ziuEfgFAuvIa",
+              "_key": "FPhqEZ9DV11q",
               "href": "https://cdn.atlasjournal.com/video/heat-dome/es.vtt",
               "_type": "link"
             },
             {
               "tag": "span",
-              "_key": "TPEFFvfEu9kl",
+              "_key": "ELugVa9DbM2R",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-6hrubts5": ""
@@ -1576,42 +1620,42 @@
       "html": "<p><a href=\"https://cdn.atlasjournal.com/video/heat-dome/en-desc.vtt\">English descriptions</a> <span class=\"tracks__kind\" data-astro-cid-6hrubts5=\"\">Descriptions</span></p>",
       "value": [
         {
-          "_key": "e8O2tjBOdxP3",
+          "_key": "1CO1b13wXEgV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "EwS5AyTHRyyh",
+              "_key": "jAz04gzYoNUv",
               "text": "English descriptions",
               "_type": "span",
               "marks": [
-                "8CTPGDYFZbIn"
+                "m4yFQOBxsq2u"
               ]
             },
             {
-              "_key": "mqsODWSDpwKW",
+              "_key": "Ez6ALkDyPkyb",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "JMGYzh0KSaOw",
+              "_key": "IYldVJGHD1K4",
               "text": "Descriptions",
               "_type": "span",
               "marks": [
-                "o1WKDKiiR2ND"
+                "V2VuhWPDbERT"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "8CTPGDYFZbIn",
+              "_key": "m4yFQOBxsq2u",
               "href": "https://cdn.atlasjournal.com/video/heat-dome/en-desc.vtt",
               "_type": "link"
             },
             {
               "tag": "span",
-              "_key": "o1WKDKiiR2ND",
+              "_key": "V2VuhWPDbERT",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-6hrubts5": ""
@@ -1625,17 +1669,18 @@
     },
     "features-heading": "Goes well with your skillet",
     "modal-subheading": "See Betterwork with your own data",
+    "cards-link-2-href": "/cable-fold-guide",
     "entries-link-href": "/advanced-patterns/polymorphic-modules",
     "entries-paragraph": {
       "html": "A long-form story whose body mixes text, image, stat, quote, video, gallery, callout and related modules.",
       "value": [
         {
-          "_key": "7V4Lwdi8Etrr",
+          "_key": "Wg2CZBsyacqd",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "RLP3BbLZNX9I",
+              "_key": "2immJpGjV8qp",
               "text": "A long-form story whose body mixes text, image, stat, quote, video, gallery, callout and related modules.",
               "_type": "span",
               "marks": []
@@ -1646,16 +1691,17 @@
       ],
       "format": "portable-text-1"
     },
+    "modal-link-2-href": "/guides/payroll-compliance-2026",
     "modal-paragraph-2": {
       "html": "Open enrolment, carrier connections and COBRA.",
       "value": [
         {
-          "_key": "pWQSsVYzFYfE",
+          "_key": "46YXwYZAr2Ox",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "fZd1dB7PFF6j",
+              "_key": "VZCBrnuSgZxd",
               "text": "Open enrolment, carrier connections and COBRA.",
               "_type": "span",
               "marks": []
@@ -1670,12 +1716,12 @@
       "html": "See every feature side by side.",
       "value": [
         {
-          "_key": "NohswrLBX8wW",
+          "_key": "qtiBr1VJ3hBQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YMeO3IlDXFSu",
+              "_key": "52aVLnSCvdlV",
               "text": "See every feature side by side.",
               "_type": "span",
               "marks": []
@@ -1694,12 +1740,12 @@
       "html": "<p>Buy a gift card →</p>",
       "value": [
         {
-          "_key": "34MsrxrhpTsS",
+          "_key": "Sf38ACGXqgAT",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "C85f5hBbZz0Q",
+              "_key": "Bs8SaehaZGw0",
               "text": "Buy a gift card →",
               "_type": "span",
               "marks": []
@@ -1716,13 +1762,14 @@
     "entries-subheading": "Any-block module list",
     "faq-button-label-2": "Cooking",
     "faq-button-label-3": "Restoring",
+    "features-link-href": "/collections/camp-kitchen",
     "modal-subheading-2": "Payroll in 50 states",
     "modal-subheading-3": "Benefits administration",
     "modal-subheading-4": "Ready to compare plans?",
     "modal-subheading-5": "Take the 2026 payroll compliance guide",
     "testimonials-image": {
-      "id": "602c29c8-88fc-4321-afcd-aa7f17cd05eb",
-      "url": "https://cdn.bettercms.ai/media/602c29c8-88fc-4321-afcd-aa7f17cd05eb/1200.jpg?v=1",
+      "id": "63a04f07-780d-4d3c-abed-68779551bdc9",
+      "url": "https://cdn.bettercms.ai/media/63a04f07-780d-4d3c-abed-68779551bdc9/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "A wrapped Ember Dutch oven beside a campfire in the snow"
     },
@@ -1730,12 +1777,12 @@
       "html": "Delivered by email on the day you choose.",
       "value": [
         {
-          "_key": "mtRA31EQ0Tys",
+          "_key": "c1RP9kfCww8B",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "u8gQlPEDQERI",
+              "_key": "Fb67qVTh1Uen",
               "text": "Delivered by email on the day you choose.",
               "_type": "span",
               "marks": []
@@ -1751,12 +1798,12 @@
       "html": "My dad has used his Ridge every Sunday since I gave it to him. It&#x27;s the only gift he&#x27;s ever mentioned twice.",
       "value": [
         {
-          "_key": "SRXZqZcaf8Ro",
+          "_key": "bEPQOJvISL3Z",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WiFamMbvCU5T",
+              "_key": "9hzci87ncY3f",
               "text": "My dad has used his Ridge every Sunday since I gave it to him. It's the only gift he's ever mentioned twice.",
               "_type": "span",
               "marks": []
@@ -1775,12 +1822,12 @@
       "html": "<p>Read Amara&#x27;s story →</p>",
       "value": [
         {
-          "_key": "BAo1dNxrnBs8",
+          "_key": "jPYyb1horaHW",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "6AK8fbf64y8G",
+              "_key": "hy4pVVfVsjUX",
               "text": "Read Amara's story →",
               "_type": "span",
               "marks": []
@@ -1796,12 +1843,12 @@
       "html": "A recipe article with embedded component cards, a table, footnotes and glossary terms in the body.",
       "value": [
         {
-          "_key": "sLWdbLgvWoCj",
+          "_key": "KuCz9fAt9MRk",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "NUdcVVPZRh4R",
+              "_key": "9BsG8Rbl8ruO",
               "text": "A recipe article with embedded component cards, a table, footnotes and glossary terms in the body.",
               "_type": "span",
               "marks": []
@@ -1817,12 +1864,12 @@
       "html": "<strong>Sam Whitaker</strong> · Customer, Missoula",
       "value": [
         {
-          "_key": "VDgSwG5IZ0sA",
+          "_key": "cbJHR9LX2tlF",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "kFs377HXJCYx",
+              "_key": "a8AQcNEYPpKI",
               "text": "Sam Whitaker",
               "_type": "span",
               "marks": [
@@ -1830,7 +1877,7 @@
               ]
             },
             {
-              "_key": "AuME5oh3xjZu",
+              "_key": "98OFFoOnheu5",
               "text": " · Customer, Missoula",
               "_type": "span",
               "marks": []
@@ -1849,8 +1896,8 @@
     "testimonials-text-3": "Gift wrap on every order till Dec 20",
     "testimonials-text-4": "Stocking stuffer",
     "testimonials2-image": {
-      "id": "c165eaec-60a3-4c12-9c4b-4ffdc29d9058",
-      "url": "https://cdn.bettercms.ai/media/c165eaec-60a3-4c12-9c4b-4ffdc29d9058/1000.jpg?v=1",
+      "id": "3cf598fc-3220-41d3-ab53-3ea49e65b664",
+      "url": "https://cdn.bettercms.ai/media/3cf598fc-3220-41d3-ab53-3ea49e65b664/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Close-up of glowing embers under a cast iron pot"
     },
@@ -1858,12 +1905,12 @@
       "html": "Our restaurant runs four Ember ovens over live fire every night. Two years in, they cook better than the day they arrived.",
       "value": [
         {
-          "_key": "8jJ5queWVm3Q",
+          "_key": "XNUgfSVNJqW7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "KSBn9LPHcRJv",
+              "_key": "YB0MCXdgvgK8",
               "text": "Our restaurant runs four Ember ovens over live fire every night. Two years in, they cook better than the day they arrived.",
               "_type": "span",
               "marks": []
@@ -1876,8 +1923,8 @@
     },
     "entries-subheading-2": "Rich text with components and annotations",
     "scrollytelling-image": {
-      "id": "ae6c8b56-bb48-4afe-b40e-213c7e32729e",
-      "url": "https://cdn.bettercms.ai/media/ae6c8b56-bb48-4afe-b40e-213c7e32729e/1000.jpg?v=1",
+      "id": "4a69032a-ab36-4031-a148-211f4204818c",
+      "url": "https://cdn.bettercms.ai/media/4a69032a-ab36-4031-a148-211f4204818c/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Molten iron pouring from a ladle in a dark foundry"
     },
@@ -1885,12 +1932,12 @@
       "html": "Every Ridge Skillet takes nine days and passes through six pairs of hands in Bend.",
       "value": [
         {
-          "_key": "sM5iAr3I70Ou",
+          "_key": "020TNdBNSBBH",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "3wfpuU2mWNML",
+              "_key": "sdLlbtrlV7Ne",
               "text": "Every Ridge Skillet takes nine days and passes through six pairs of hands in Bend.",
               "_type": "span",
               "marks": []
@@ -1904,14 +1951,14 @@
     "testimonials-eyebrow": "Gift guide",
     "testimonials-heading": "Gifts for people who cook outside.",
     "testimonials-image-2": {
-      "id": "2fda1c87-7d8a-4f8e-bf94-21e22bf6900c",
-      "url": "https://cdn.bettercms.ai/media/2fda1c87-7d8a-4f8e-bf94-21e22bf6900c/600.jpg?v=1",
+      "id": "88e41934-7c1c-4873-8763-8be9e18adfd1",
+      "url": "https://cdn.bettercms.ai/media/88e41934-7c1c-4873-8763-8be9e18adfd1/600.jpg?v=1",
       "name": "600.jpg",
       "altText": "A flat cast iron trail griddle with two pour spouts"
     },
     "testimonials-image-3": {
-      "id": "b7a0bc4d-d501-4a5e-94ab-088f848a90f9",
-      "url": "https://cdn.bettercms.ai/media/b7a0bc4d-d501-4a5e-94ab-088f848a90f9/800.jpg?v=1",
+      "id": "1b74eef8-923a-4a1f-b330-38354114f4ae",
+      "url": "https://cdn.bettercms.ai/media/1b74eef8-923a-4a1f-b330-38354114f4ae/800.jpg?v=1",
       "name": "800.jpg",
       "altText": "A forged steel lid lifter hanging from a hook"
     },
@@ -1920,29 +1967,29 @@
       "html": "<p>See our projects <span class=\"arrow\" data-astro-cid-jp7sudt4=\"\">→</span></p>",
       "value": [
         {
-          "_key": "DmfcwUXgH7e5",
+          "_key": "SmdUXYM0pNLk",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "l3j51TLzYanr",
+              "_key": "KV4vYiDpVwDX",
               "text": "See our projects ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "3IR5PYSN9XPj",
+              "_key": "22SbrTCMwOaJ",
               "text": "→",
               "_type": "span",
               "marks": [
-                "BBJREoCTHbtA"
+                "ED83ZsZ3GU0f"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "BBJREoCTHbtA",
+              "_key": "ED83ZsZ3GU0f",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jp7sudt4": ""
@@ -1967,12 +2014,12 @@
       "html": "<strong>Chef Amara Osei</strong>Hearth &amp; Ash, Portland",
       "value": [
         {
-          "_key": "JQYNakhbyp6g",
+          "_key": "gsPBEMGwYt9E",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wiw6y6vfzeRa",
+              "_key": "tn9A2xbLhMja",
               "text": "Chef Amara Osei",
               "_type": "span",
               "marks": [
@@ -1980,7 +2027,7 @@
               ]
             },
             {
-              "_key": "lFO4HAngECsm",
+              "_key": "SQCRUoPygn02",
               "text": "Hearth & Ash, Portland",
               "_type": "span",
               "marks": []
@@ -1992,15 +2039,15 @@
       "format": "portable-text-1"
     },
     "testimonials2-image-2": {
-      "id": "a4712b6c-3094-4562-8f27-84c9fd7e79b8",
-      "url": "https://cdn.bettercms.ai/media/a4712b6c-3094-4562-8f27-84c9fd7e79b8/1100.jpg?v=1",
+      "id": "4101aef1-d1e2-4b58-bb10-145c5fc35387",
+      "url": "https://cdn.bettercms.ai/media/4101aef1-d1e2-4b58-bb10-145c5fc35387/1100.jpg?v=1",
       "name": "1100.jpg",
       "altText": "Chef Amara Osei lifting the lid of an Ember Dutch oven over coals"
     },
     "testimonials2-tooltip": "Cooking for 90 over live fire",
     "localizedsection-image": {
-      "id": "f83dceed-a6c0-4f3e-a0a5-c2deee0614b8",
-      "url": "https://cdn.bettercms.ai/media/f83dceed-a6c0-4f3e-a0a5-c2deee0614b8/1000.jpg?v=1",
+      "id": "974f7642-cbe1-48d8-b20d-673c1edb98bd",
+      "url": "https://cdn.bettercms.ai/media/974f7642-cbe1-48d8-b20d-673c1edb98bd/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "A whitewashed courtyard with a deep shadow line across the floor"
     },
@@ -2008,12 +2055,12 @@
       "html": "Lumen Studio designs homes and small civic buildings in Lisbon and Dubai. We start with where the sun falls, then draw the walls.",
       "value": [
         {
-          "_key": "bazWlEBGHbsB",
+          "_key": "mXqEazoAuf92",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "zdJIAvWEgyj0",
+              "_key": "vgx4tGn9NJpr",
               "text": "Lumen Studio designs homes and small civic buildings in Lisbon and Dubai. We start with where the sun falls, then draw the walls.",
               "_type": "span",
               "marks": []
@@ -2029,31 +2076,33 @@
     "scrollytelling-eyebrow": "How it's made",
     "scrollytelling-heading": "From scrap iron to your skillet.",
     "scrollytelling-image-2": {
-      "id": "32a9d768-5a36-4f92-ab86-23206ede4250",
-      "url": "https://cdn.bettercms.ai/media/32a9d768-5a36-4f92-ab86-23206ede4250/1000.jpg?v=1",
+      "id": "c3cd729b-16a4-4891-b3a4-0cab7691ad8f",
+      "url": "https://cdn.bettercms.ai/media/c3cd729b-16a4-4891-b3a4-0cab7691ad8f/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Rows of sand moulds with skillet shapes pressed into them"
     },
     "scrollytelling-image-3": {
-      "id": "dbc953c2-68f8-48fd-b870-24bbef03d630",
-      "url": "https://cdn.bettercms.ai/media/dbc953c2-68f8-48fd-b870-24bbef03d630/1000.jpg?v=1",
+      "id": "ebc21e35-285f-46e9-bc7c-52a64ca9df70",
+      "url": "https://cdn.bettercms.ai/media/ebc21e35-285f-46e9-bc7c-52a64ca9df70/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Seasoned skillets cooling on a rack, black and glossy"
     },
+    "testimonials-link-href": "/gift-cards",
     "scrollytelling-number-2": "02",
     "scrollytelling-number-3": "03",
     "scrollytelling-number-4": "04",
     "testimonials-subheading": "Not sure? Send a gift card.",
+    "testimonials2-link-href": "/journal/hearth-and-ash",
     "dynamicquerylisting-link": {
       "html": "<p>All climate stories →</p>",
       "value": [
         {
-          "_key": "HTVnvKzR4AvV",
+          "_key": "nqX2pvBvPjJr",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "GIFxIjM39PQK",
+              "_key": "EfHunt6LBmSc",
               "text": "All climate stories →",
               "_type": "span",
               "marks": []
@@ -2070,12 +2119,12 @@
       "html": "Recycled iron from Oregon demolition yards, melted at 2,600°F with a little carbon steel for strength.",
       "value": [
         {
-          "_key": "5e3JdSOQBXHj",
+          "_key": "85zMiq4IGrM7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "XNsOQO1vpW0S",
+              "_key": "k0RrXZhN2jM5",
               "text": "Recycled iron from Oregon demolition yards, melted at 2,600°F with a little carbon steel for strength.",
               "_type": "span",
               "marks": []
@@ -2089,12 +2138,12 @@
     "dynamicquerylisting-cards": {
       "repeatable": [
         {
-          "_id": "ZP2yGzO1Pv",
-          "_key": "mdgv855hx49",
+          "_id": "0_f86prblc",
+          "_key": "m24m3k5c63et",
           "text": "Climate",
           "image": {
-            "id": "84deaeaa-22cd-4b34-bc6f-311e907f5299",
-            "url": "https://cdn.bettercms.ai/media/84deaeaa-22cd-4b34-bc6f-311e907f5299/1000.jpg?v=1",
+            "id": "9c8852de-1f38-4b65-ade1-c54d794cd11d",
+            "url": "https://cdn.bettercms.ai/media/9c8852de-1f38-4b65-ade1-c54d794cd11d/1000.jpg?v=1",
             "name": "1000.jpg",
             "altText": "A tide gauge on a stone quay in Paraty at low water"
           },
@@ -2103,29 +2152,29 @@
             "html": "<p>Marina Teixeira · <time datetime=\"2026-10-21\" data-astro-cid-4xzqzieu=\"\">Oct 21, 2026</time></p>",
             "value": [
               {
-                "_key": "6Sq1282bfO8A",
+                "_key": "T39kM7LJFwIh",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Rdleut9bGHYv",
+                    "_key": "zSxarta4Vq2g",
                     "text": "Marina Teixeira · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "ysHvtz06Cnhj",
+                    "_key": "hxTVcXcFUWlm",
                     "text": "Oct 21, 2026",
                     "_type": "span",
                     "marks": [
-                      "mAqVHe1yCSQS"
+                      "rYd1EzsxENcG"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "mAqVHe1yCSQS",
+                    "_key": "rYd1EzsxENcG",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-10-21",
@@ -2142,12 +2191,12 @@
             "html": "Fishermen built the tide gauges the federal survey never installed. Their data now feeds the state&#x27;s flood maps.",
             "value": [
               {
-                "_key": "nf09u2w4aLs3",
+                "_key": "BOWk1q98mjOP",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "xSIgo2rRnHJ6",
+                    "_key": "eT9RC6IbnSWh",
                     "text": "Fishermen built the tide gauges the federal survey never installed. Their data now feeds the state's flood maps.",
                     "_type": "span",
                     "marks": []
@@ -2160,12 +2209,12 @@
           }
         },
         {
-          "_id": "QbCbweS7lQ",
-          "_key": "m68pk6ad8f0",
+          "_id": "EgJyiGli9b",
+          "_key": "m19hedw6w9kk",
           "text": "Climate",
           "image": {
-            "id": "c519ea10-18e2-46e0-9ce6-e463bb2c93ae",
-            "url": "https://cdn.bettercms.ai/media/c519ea10-18e2-46e0-9ce6-e463bb2c93ae/500.jpg?v=1",
+            "id": "2a999f2f-8067-4feb-8115-345c79edbc0c",
+            "url": "https://cdn.bettercms.ai/media/2a999f2f-8067-4feb-8115-345c79edbc0c/500.jpg?v=1",
             "name": "500.jpg",
             "altText": "A weather map with a red high-pressure dome over Oregon and Washington"
           },
@@ -2174,29 +2223,29 @@
             "html": "<p>Ana Ruiz · <time datetime=\"2026-10-16\" data-astro-cid-4xzqzieu=\"\">Oct 16, 2026</time></p>",
             "value": [
               {
-                "_key": "lFau5vmQr36T",
+                "_key": "byPqqoqV0x1X",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "MoOHT6K5naei",
+                    "_key": "c5rFu8p4Ebwq",
                     "text": "Ana Ruiz · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "BJiY0CuMH03s",
+                    "_key": "gi6JTYPOmL1p",
                     "text": "Oct 16, 2026",
                     "_type": "span",
                     "marks": [
-                      "FM0zmJtWbHRw"
+                      "GLiB6c0lDnVs"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "FM0zmJtWbHRw",
+                    "_key": "GLiB6c0lDnVs",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-10-16",
@@ -2213,12 +2262,12 @@
             "html": "Nine days under a ridge the jet stream couldn&#x27;t move.",
             "value": [
               {
-                "_key": "8mjLslEZsW5P",
+                "_key": "CQYT28n9qxxT",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "5RqM4OxNkmtE",
+                    "_key": "zy11NuGcPHir",
                     "text": "Nine days under a ridge the jet stream couldn't move.",
                     "_type": "span",
                     "marks": []
@@ -2231,12 +2280,12 @@
           }
         },
         {
-          "_id": "Wc2BxwAfVV",
-          "_key": "m24is6jqxm41",
+          "_id": "zOOYEkH1Z7",
+          "_key": "m1fbamd1ikfs",
           "text": "Energy",
           "image": {
-            "id": "f5e4777e-46eb-42b3-b005-0ad1ebcca11c",
-            "url": "https://cdn.bettercms.ai/media/f5e4777e-46eb-42b3-b005-0ad1ebcca11c/500.jpg?v=1",
+            "id": "8ee9046e-7001-4885-ba18-82cb65133777",
+            "url": "https://cdn.bettercms.ai/media/8ee9046e-7001-4885-ba18-82cb65133777/500.jpg?v=1",
             "name": "500.jpg",
             "altText": "Turbine blades stacked on a quay waiting for shipment"
           },
@@ -2245,29 +2294,29 @@
             "html": "<p>Tom Okafor · <time datetime=\"2026-10-09\" data-astro-cid-4xzqzieu=\"\">Oct 9, 2026</time></p>",
             "value": [
               {
-                "_key": "o0BB9sxRYzPk",
+                "_key": "yyugUpkl8QZe",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "fBx90Da52YCp",
+                    "_key": "nmmoVnNhGRzx",
                     "text": "Tom Okafor · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "ObaW6KyrdcPy",
+                    "_key": "iIkTxm4chheV",
                     "text": "Oct 9, 2026",
                     "_type": "span",
                     "marks": [
-                      "2QaQ1aCslIKn"
+                      "WmgunuD3UVfz"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "2QaQ1aCslIKn",
+                    "_key": "WmgunuD3UVfz",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-10-09",
@@ -2284,12 +2333,12 @@
             "html": "Turbines are ready. The quays strong enough to load them are not.",
             "value": [
               {
-                "_key": "zBT2iXn8qThm",
+                "_key": "CPNm51hj8sfv",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "QgxbxKbGNZQY",
+                    "_key": "5B7Yy9TJ1mId",
                     "text": "Turbines are ready. The quays strong enough to load them are not.",
                     "_type": "span",
                     "marks": []
@@ -2302,12 +2351,12 @@
           }
         },
         {
-          "_id": "vhIfMjMe2B",
-          "_key": "m18pocd4l5ln",
+          "_id": "E80dLJpOCc",
+          "_key": "m20726gsv9ap",
           "text": "Energy",
           "image": {
-            "id": "68b04cab-35be-477c-bb43-ada5f26ccf3e",
-            "url": "https://cdn.bettercms.ai/media/68b04cab-35be-477c-bb43-ada5f26ccf3e/500.jpg?v=1",
+            "id": "702166e8-1dd5-448a-9613-02beb915e69a",
+            "url": "https://cdn.bettercms.ai/media/702166e8-1dd5-448a-9613-02beb915e69a/500.jpg?v=1",
             "name": "500.jpg",
             "altText": "Solar panels on corrugated rooftops in Lagos"
           },
@@ -2316,29 +2365,29 @@
             "html": "<p>Adaeze Nwosu · <time datetime=\"2026-09-30\" data-astro-cid-4xzqzieu=\"\">Sep 30, 2026</time></p>",
             "value": [
               {
-                "_key": "mEoBZl4b8ykX",
+                "_key": "QFowWjIkQhrh",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "ektF2uLUVuAJ",
+                    "_key": "KQYk31cocliR",
                     "text": "Adaeze Nwosu · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "M2HBrBhC7jiF",
+                    "_key": "lphhjsgvoVkg",
                     "text": "Sep 30, 2026",
                     "_type": "span",
                     "marks": [
-                      "TJDjhYK3yuvi"
+                      "vLvymApZOBnz"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "TJDjhYK3yuvi",
+                    "_key": "vLvymApZOBnz",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-09-30",
@@ -2355,12 +2404,12 @@
             "html": "Small shops are now the city&#x27;s fastest-growing power producers.",
             "value": [
               {
-                "_key": "pZcvVR5R4q4o",
+                "_key": "h81lnObDoTjX",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "SFONs3WmXCES",
+                    "_key": "ZB2CNchj8Siv",
                     "text": "Small shops are now the city's fastest-growing power producers.",
                     "_type": "span",
                     "marks": []
@@ -2373,12 +2422,12 @@
           }
         },
         {
-          "_id": "mlYDVHRaQx",
-          "_key": "m1mkweqfkfl3",
+          "_id": "CsyI9oWD81",
+          "_key": "m2daz7i68pff",
           "text": "Climate",
           "image": {
-            "id": "9771516b-7050-48ac-90aa-82dda7289b8d",
-            "url": "https://cdn.bettercms.ai/media/9771516b-7050-48ac-90aa-82dda7289b8d/500.jpg?v=1",
+            "id": "c9f4db53-fa92-4598-ab7b-ee6883cb0770",
+            "url": "https://cdn.bettercms.ai/media/c9f4db53-fa92-4598-ab7b-ee6883cb0770/500.jpg?v=1",
             "name": "500.jpg",
             "altText": "A turquoise reservoir below a retreating glacier"
           },
@@ -2387,29 +2436,29 @@
             "html": "<p>Lena Brunner · <time datetime=\"2026-09-18\" data-astro-cid-4xzqzieu=\"\">Sep 18, 2026</time></p>",
             "value": [
               {
-                "_key": "tz9vI7pP86U7",
+                "_key": "ebqKyBQZ5b9h",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "IxstW24Z3mL8",
+                    "_key": "bkiJtCwtXlNL",
                     "text": "Lena Brunner · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "qtuweXv0Fxyt",
+                    "_key": "bSqVaxba2OoZ",
                     "text": "Sep 18, 2026",
                     "_type": "span",
                     "marks": [
-                      "pxKATn9sK4FV"
+                      "mSEeUmz4W7hG"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "pxKATn9sK4FV",
+                    "_key": "mSEeUmz4W7hG",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-09-18",
@@ -2426,12 +2475,12 @@
             "html": "Swiss dams are filling earlier every spring, and emptying sooner.",
             "value": [
               {
-                "_key": "eZt13XsatV5v",
+                "_key": "INoyeW2boxLu",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "iVIfXsCbYY0Z",
+                    "_key": "7vZbT3tEjTUm",
                     "text": "Swiss dams are filling earlier every spring, and emptying sooner.",
                     "_type": "span",
                     "marks": []
@@ -2444,12 +2493,12 @@
           }
         },
         {
-          "_id": "oABN1Skth6",
-          "_key": "mg3grcaooj1",
+          "_id": "NnjCh__ZyS",
+          "_key": "m1te4gyju46u",
           "text": "Energy",
           "image": {
-            "id": "20133fe4-b52d-437f-b144-60899ac49ff3",
-            "url": "https://cdn.bettercms.ai/media/20133fe4-b52d-437f-b144-60899ac49ff3/500.jpg?v=1",
+            "id": "6cbb9006-0b2b-4db3-ad0d-53c7be6a5ba0",
+            "url": "https://cdn.bettercms.ai/media/6cbb9006-0b2b-4db3-ad0d-53c7be6a5ba0/500.jpg?v=1",
             "name": "500.jpg",
             "altText": "An outdoor heat pump unit in fresh snow"
           },
@@ -2458,29 +2507,29 @@
             "html": "<p>Chris Lindqvist · <time datetime=\"2026-08-27\" data-astro-cid-4xzqzieu=\"\">Aug 27, 2026</time></p>",
             "value": [
               {
-                "_key": "kQk9cllzkfIM",
+                "_key": "sY1aFoQIgAQZ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "jFdDGdi5uLYS",
+                    "_key": "LP4OMuRnxCeE",
                     "text": "Chris Lindqvist · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "EKEWNgjj9udJ",
+                    "_key": "gCOYlZj7l4bL",
                     "text": "Aug 27, 2026",
                     "_type": "span",
                     "marks": [
-                      "k8B63HgI5Bho"
+                      "4CEOdt7UgVtQ"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "k8B63HgI5Bho",
+                    "_key": "4CEOdt7UgVtQ",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-08-27",
@@ -2497,12 +2546,12 @@
             "html": "Data from 1,200 homes through a minus-30 week in Maine.",
             "value": [
               {
-                "_key": "VzmPa5ZLzHrU",
+                "_key": "Y8MTcVoM5OrL",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "AXnypoZ7cRiK",
+                    "_key": "z6dOeD7Jbokd",
                     "text": "Data from 1,200 homes through a minus-30 week in Maine.",
                     "_type": "span",
                     "marks": []
@@ -2515,12 +2564,12 @@
           }
         },
         {
-          "_id": "79u5agFw7-",
-          "_key": "mho7865ypye",
+          "_id": "NIXAOrWwpU",
+          "_key": "m1qejj79ch5r",
           "text": "Climate",
           "image": {
-            "id": "7e1a8bb8-9801-461d-838a-67a8a13844f6",
-            "url": "https://cdn.bettercms.ai/media/7e1a8bb8-9801-461d-838a-67a8a13844f6/500.jpg?v=1",
+            "id": "89dda06e-baf5-4aaa-a48a-dba7b5615b8c",
+            "url": "https://cdn.bettercms.ai/media/89dda06e-baf5-4aaa-a48a-dba7b5615b8c/500.jpg?v=1",
             "name": "500.jpg",
             "altText": "Volunteers planting mangrove seedlings in tidal mud"
           },
@@ -2529,29 +2578,29 @@
             "html": "<p>Priya Raman · <time datetime=\"2026-08-12\" data-astro-cid-4xzqzieu=\"\">Aug 12, 2026</time></p>",
             "value": [
               {
-                "_key": "rxacHIvtQ0Wy",
+                "_key": "kq3rPTdYjeNw",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "pzkBpxcJ4y0W",
+                    "_key": "4xEsh2IZQaEZ",
                     "text": "Priya Raman · ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "SAVwLv3prFVW",
+                    "_key": "Hr5YgAIKLnHp",
                     "text": "Aug 12, 2026",
                     "_type": "span",
                     "marks": [
-                      "0eBnzVPUZsyH"
+                      "uS3crWPvxuh4"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "0eBnzVPUZsyH",
+                    "_key": "uS3crWPvxuh4",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-08-12",
@@ -2568,12 +2617,12 @@
             "html": "Carbon credits from replanted coastlines, and the villages left out.",
             "value": [
               {
-                "_key": "CUbFYmYF6YGC",
+                "_key": "R1RZ7N0Zs4gw",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Nj5bEPyF4fAM",
+                    "_key": "lrqj0qyJK2sw",
                     "text": "Carbon credits from replanted coastlines, and the villages left out.",
                     "_type": "span",
                     "marks": []
@@ -2594,16 +2643,17 @@
     },
     "dynamicquerylisting-link-2": "Previous",
     "dynamicquerylisting-link-3": "1",
+    "localizedsection-link-href": "/projects",
     "overlayswithtriggers-intro": {
       "html": "Payroll, benefits and reviews for teams of 20 to 500. Open the details or book time with a specialist.",
       "value": [
         {
-          "_key": "gSIwAwAhIVHE",
+          "_key": "HdtWUQFwuWEO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "f2zpLZyEpqjs",
+              "_key": "ykFoHlqwmhiy",
               "text": "Payroll, benefits and reviews for teams of 20 to 500. Open the details or book time with a specialist.",
               "_type": "span",
               "marks": []
@@ -2618,12 +2668,12 @@
       "html": "Each mould is packed by hand and used once. That&#x27;s why no two handles are quite the same.",
       "value": [
         {
-          "_key": "OyLXb8PLzzL8",
+          "_key": "K64b6ONeiDZ2",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "slB2bjB1LfxB",
+              "_key": "7k0g33kthdWD",
               "text": "Each mould is packed by hand and used once. That's why no two handles are quite the same.",
               "_type": "span",
               "marks": []
@@ -2638,12 +2688,12 @@
       "html": "A CNC pass takes the cooking surface flat to within 0.1 mm, then we polish it by hand.",
       "value": [
         {
-          "_key": "VuwAvqdZmII8",
+          "_key": "zXJxyrntiGuJ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "msL7kecvaiM5",
+              "_key": "DszCoM2ZERp6",
               "text": "A CNC pass takes the cooking surface flat to within 0.1 mm, then we polish it by hand.",
               "_type": "span",
               "marks": []
@@ -2658,12 +2708,12 @@
       "html": "Flaxseed oil, baked on at 480°F, three coats. It arrives ready for eggs.",
       "value": [
         {
-          "_key": "jeCLEGjkGmjY",
+          "_key": "bHIKqCNZVD4V",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "5BXfaVcHK0Zt",
+              "_key": "ERq1dQyTIBPy",
               "text": "Flaxseed oil, baked on at 480°F, three coats. It arrives ready for eggs.",
               "_type": "span",
               "marks": []
@@ -2688,39 +2738,40 @@
     },
     "overlayswithtriggers-eyebrow": "Pricing page overlays",
     "overlayswithtriggers-heading": "Growth plan",
+    "dynamicquerylisting-link-href": "/topics/climate",
     "localizedsection-button-label": "English",
     "changelognestedvalidation-body": {
       "html": "<h3 id=\"5-0-0\"><a class=\"issue\" href=\"#v5-0-0\">5.0.0</a></h3><p class=\"release__summary\">Pagination moves to cursors and the SDK drops Node 18.</p><ul class=\"changes\"><li class=\"change\"><span class=\"kind kind--changed\" data-astro-cid-g2m3p24i=\"\">Changed</span><span class=\"kind kind--breaking\" data-astro-cid-g2m3p24i=\"\">Breaking</span><span class=\"change__text\" data-astro-cid-g2m3p24i=\"\">List methods return cursor pagination instead of page numbers</span><a class=\"issue\" href=\"https://northwind.atlassian.net/browse/NW-1042\">NW-1042</a></li></ul><p class=\"release__summary\">Migration</p><p class=\"release__summary\">Replace <code data-astro-cid-g2m3p24i=\"\">page</code> with the <code data-astro-cid-g2m3p24i=\"\">cursor</code> from the previous response:</p><pre><code>const next = await nw.orders.list({ cursor: res.nextCursor });</code></pre><ul class=\"changes\"><li class=\"change\"><ul class=\"changes\"><li class=\"change\"><code data-astro-cid-g2m3p24i=\"\">@northwind/sdk</code> 4.9.2 → 5.0.0</li></ul></li><li class=\"change\"><span class=\"kind kind--removed\" data-astro-cid-g2m3p24i=\"\">Removed</span><span class=\"kind kind--breaking\" data-astro-cid-g2m3p24i=\"\">Breaking</span><span class=\"change__text\" data-astro-cid-g2m3p24i=\"\">Support for Node 18, which reached end of life in April</span><a class=\"issue\" href=\"https://northwind.atlassian.net/browse/NW-1051\">NW-1051</a></li></ul><p class=\"release__summary\">Migration</p><p class=\"release__summary\">Upgrade to Node 20 or newer. No code changes are needed.</p><ul class=\"changes\"><li class=\"change\"><ul class=\"changes\"><li class=\"change\"><code data-astro-cid-g2m3p24i=\"\">@northwind/sdk</code> 4.9.2 → 5.0.0</li><li class=\"change\"><code data-astro-cid-g2m3p24i=\"\">@northwind/cli</code> 2.6.0 → 3.0.0</li></ul></li><li class=\"change\"><span class=\"kind kind--added\" data-astro-cid-g2m3p24i=\"\">Added</span><span class=\"change__text\" data-astro-cid-g2m3p24i=\"\"><code data-astro-cid-g2m3p24i=\"\">nw.orders.stream()</code> for server-sent order events</span><a class=\"issue\" href=\"https://northwind.atlassian.net/browse/NW-998\">NW-998</a><ul class=\"changes\"><li class=\"change\"><code data-astro-cid-g2m3p24i=\"\">@northwind/sdk</code> new in 5.0.0</li></ul></li></ul>",
       "value": [
         {
-          "_key": "1VgzdyV44F03",
+          "_key": "LS8x5CwyGKSb",
           "_type": "block",
           "style": "h3",
           "children": [
             {
-              "_key": "9Bu81lD8kE1h",
+              "_key": "wLE23er4DOnW",
               "text": "5.0.0",
               "_type": "span",
               "marks": [
-                "h3iXi2GNcdK6"
+                "eAVgdIbxtOcP"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "h3iXi2GNcdK6",
+              "_key": "eAVgdIbxtOcP",
               "href": "#v5-0-0",
               "_type": "link"
             }
           ]
         },
         {
-          "_key": "CsuXLTgfM0dv",
+          "_key": "7XXZR5ey3ZNb",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "VVoKWWBwjspD",
+              "_key": "scuWXDF4UqjS",
               "text": "Pagination moves to cursors and the SDK drops Node 18.",
               "_type": "span",
               "marks": []
@@ -2729,41 +2780,41 @@
           "markDefs": []
         },
         {
-          "_key": "vmThXeCQX5zm",
+          "_key": "LCYUkewseRIp",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "ADgzYSq472KH",
+              "_key": "eMb1JihwGc5A",
               "text": "Changed",
               "_type": "span",
               "marks": [
-                "B9fGwMwhCfDH"
+                "shB5vTzo9k4C"
               ]
             },
             {
-              "_key": "45KqxXhBAvnG",
+              "_key": "htVoS4IIWBxU",
               "text": "Breaking",
               "_type": "span",
               "marks": [
-                "0h1wlbQ8slFs"
+                "xmYhr0xPBmZU"
               ]
             },
             {
-              "_key": "Iyq0W3q9CKdW",
+              "_key": "ILLhQdAVRSvc",
               "text": "List methods return cursor pagination instead of page numbers",
               "_type": "span",
               "marks": [
-                "KbBxLK97JpqO"
+                "poi6RYzOnOD5"
               ]
             },
             {
-              "_key": "lENSTKcnBCAY",
+              "_key": "NftodOXodIvd",
               "text": "NW-1042",
               "_type": "span",
               "marks": [
-                "kN1c6Z6EYeyQ"
+                "C3BiBKBY6jFx"
               ]
             }
           ],
@@ -2771,7 +2822,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "B9fGwMwhCfDH",
+              "_key": "shB5vTzo9k4C",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2780,7 +2831,7 @@
             },
             {
               "tag": "span",
-              "_key": "0h1wlbQ8slFs",
+              "_key": "xmYhr0xPBmZU",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2789,7 +2840,7 @@
             },
             {
               "tag": "span",
-              "_key": "KbBxLK97JpqO",
+              "_key": "poi6RYzOnOD5",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2797,7 +2848,7 @@
               "className": "change__text"
             },
             {
-              "_key": "kN1c6Z6EYeyQ",
+              "_key": "C3BiBKBY6jFx",
               "href": "https://northwind.atlassian.net/browse/NW-1042",
               "_type": "link",
               "className": "issue"
@@ -2805,12 +2856,12 @@
           ]
         },
         {
-          "_key": "3F33AELgNNKD",
+          "_key": "eWkJMgi7eV0o",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tq9kjLRxBCqe",
+              "_key": "ti0ntr1uc3KT",
               "text": "Migration",
               "_type": "span",
               "marks": []
@@ -2819,40 +2870,40 @@
           "markDefs": []
         },
         {
-          "_key": "CydykvX1raMr",
+          "_key": "Rm6cRKjG8e8i",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "KTCD4WEw0jBE",
+              "_key": "YJUmLp7HbhLH",
               "text": "Replace ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "QkhjSl7r0VG8",
+              "_key": "zMuzUgU4zSoB",
               "text": "page",
               "_type": "span",
               "marks": [
-                "AJ3BMU06LZht"
+                "tUGOcmfwIiOM"
               ]
             },
             {
-              "_key": "A7wMOXetfc6u",
+              "_key": "4vEqfHh7j1fF",
               "text": " with the ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "TEq0locQjm7V",
+              "_key": "6HbTB9p5i3nD",
               "text": "cursor",
               "_type": "span",
               "marks": [
-                "nJuQbXdoWDcn"
+                "L02XkdFoje6a"
               ]
             },
             {
-              "_key": "2hfSzsebMsfq",
+              "_key": "9JECmEHX4EkI",
               "text": " from the previous response:",
               "_type": "span",
               "marks": []
@@ -2861,7 +2912,7 @@
           "markDefs": [
             {
               "tag": "code",
-              "_key": "AJ3BMU06LZht",
+              "_key": "tUGOcmfwIiOM",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2869,7 +2920,7 @@
             },
             {
               "tag": "code",
-              "_key": "nJuQbXdoWDcn",
+              "_key": "L02XkdFoje6a",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2878,26 +2929,26 @@
           ]
         },
         {
-          "_key": "1ZzbYwlp4k5Z",
+          "_key": "OVHlyAHu6qXt",
           "code": "const next = await nw.orders.list({ cursor: res.nextCursor });",
           "_type": "bcmsCode"
         },
         {
-          "_key": "VdeXbWG8Of1l",
+          "_key": "YY8rAv9MkNqX",
           "_type": "block",
           "level": 2,
           "style": "normal",
           "children": [
             {
-              "_key": "96Yq2cW3mMAJ",
+              "_key": "NcFzgf64MQV2",
               "text": "@northwind/sdk",
               "_type": "span",
               "marks": [
-                "YdtAWpye8Otr"
+                "NKDeLRT1plZY"
               ]
             },
             {
-              "_key": "uN2Qx7m7PHLT",
+              "_key": "oixkRBcdUOHn",
               "text": " 4.9.2 → 5.0.0",
               "_type": "span",
               "marks": []
@@ -2907,7 +2958,7 @@
           "markDefs": [
             {
               "tag": "code",
-              "_key": "YdtAWpye8Otr",
+              "_key": "NKDeLRT1plZY",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2916,41 +2967,41 @@
           ]
         },
         {
-          "_key": "q2faqhD6TB7q",
+          "_key": "x6ZIVDGhKiyc",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "5iW94ymBXD1u",
+              "_key": "F2JtF1PYcFvG",
               "text": "Removed",
               "_type": "span",
               "marks": [
-                "emVxo6V7ZlLy"
+                "dlArkrc0cYgM"
               ]
             },
             {
-              "_key": "Qmy72NIJ4OxK",
+              "_key": "NS3ndcTpzfoq",
               "text": "Breaking",
               "_type": "span",
               "marks": [
-                "lJJvJ5dScr1i"
+                "9Iwn8Q6yZk0U"
               ]
             },
             {
-              "_key": "SnQ2lzGNriC9",
+              "_key": "mr37TL2uxXjv",
               "text": "Support for Node 18, which reached end of life in April",
               "_type": "span",
               "marks": [
-                "4aQwAwz98sAQ"
+                "loN8FZvmu6fg"
               ]
             },
             {
-              "_key": "IsePpoNX65Xr",
+              "_key": "zFkhFT6Rgd5L",
               "text": "NW-1051",
               "_type": "span",
               "marks": [
-                "5CUcXDFMWZ6v"
+                "4fwxwppW8L7F"
               ]
             }
           ],
@@ -2958,7 +3009,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "emVxo6V7ZlLy",
+              "_key": "dlArkrc0cYgM",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2967,7 +3018,7 @@
             },
             {
               "tag": "span",
-              "_key": "lJJvJ5dScr1i",
+              "_key": "9Iwn8Q6yZk0U",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2976,7 +3027,7 @@
             },
             {
               "tag": "span",
-              "_key": "4aQwAwz98sAQ",
+              "_key": "loN8FZvmu6fg",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -2984,7 +3035,7 @@
               "className": "change__text"
             },
             {
-              "_key": "5CUcXDFMWZ6v",
+              "_key": "4fwxwppW8L7F",
               "href": "https://northwind.atlassian.net/browse/NW-1051",
               "_type": "link",
               "className": "issue"
@@ -2992,12 +3043,12 @@
           ]
         },
         {
-          "_key": "X54xVl6SPOb2",
+          "_key": "sso8duNjHvEX",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "K4OyBoRQ8tuU",
+              "_key": "Pz4Uc8X5QWPr",
               "text": "Migration",
               "_type": "span",
               "marks": []
@@ -3006,12 +3057,12 @@
           "markDefs": []
         },
         {
-          "_key": "C0yDz96zlIbr",
+          "_key": "sfaBDDBi7VoE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "M7NrX7gsuNsJ",
+              "_key": "L7szrbrDqjPB",
               "text": "Upgrade to Node 20 or newer. No code changes are needed.",
               "_type": "span",
               "marks": []
@@ -3020,21 +3071,21 @@
           "markDefs": []
         },
         {
-          "_key": "riZhmu6AG5YS",
+          "_key": "6c0TiXbNEpDs",
           "_type": "block",
           "level": 2,
           "style": "normal",
           "children": [
             {
-              "_key": "MwlRNBrJ6TD9",
+              "_key": "5fiQvidFjYQH",
               "text": "@northwind/sdk",
               "_type": "span",
               "marks": [
-                "5otd0clykrNQ"
+                "SYOGYghQg7FN"
               ]
             },
             {
-              "_key": "318G1HhRNmAi",
+              "_key": "XEyQp8MTP7HQ",
               "text": " 4.9.2 → 5.0.0",
               "_type": "span",
               "marks": []
@@ -3044,7 +3095,7 @@
           "markDefs": [
             {
               "tag": "code",
-              "_key": "5otd0clykrNQ",
+              "_key": "SYOGYghQg7FN",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -3053,21 +3104,21 @@
           ]
         },
         {
-          "_key": "OpZzG4EbL85a",
+          "_key": "jW2Ss9QsvklY",
           "_type": "block",
           "level": 2,
           "style": "normal",
           "children": [
             {
-              "_key": "AuHHTSAxxs0G",
+              "_key": "HjDPMdNQbX7p",
               "text": "@northwind/cli",
               "_type": "span",
               "marks": [
-                "ZinFE6xrlHzH"
+                "FpPgvxJtwHS5"
               ]
             },
             {
-              "_key": "CHQv0IiUV2kQ",
+              "_key": "z4jyP8ATWyyU",
               "text": " 2.6.0 → 3.0.0",
               "_type": "span",
               "marks": []
@@ -3077,7 +3128,7 @@
           "markDefs": [
             {
               "tag": "code",
-              "_key": "ZinFE6xrlHzH",
+              "_key": "FpPgvxJtwHS5",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -3086,42 +3137,42 @@
           ]
         },
         {
-          "_key": "XoH6xvrp5JH5",
+          "_key": "BNRxretYS2D0",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "djmWbDF85JnD",
+              "_key": "Hp901F9npjIm",
               "text": "Added",
               "_type": "span",
               "marks": [
-                "kSQnky3f3X00"
+                "9LwxjnCpJGH8"
               ]
             },
             {
-              "_key": "q6mgtdFgkz8G",
+              "_key": "lbsIaSa1li3e",
               "text": "nw.orders.stream()",
               "_type": "span",
               "marks": [
-                "7Q4vy6TdbTaZ",
-                "trYbXUB47eRD"
+                "PECNe3kin7x5",
+                "fgMDyJKqyApz"
               ]
             },
             {
-              "_key": "VsRkvlE9pQiN",
+              "_key": "kFSxPIspg0TX",
               "text": " for server-sent order events",
               "_type": "span",
               "marks": [
-                "7Q4vy6TdbTaZ"
+                "PECNe3kin7x5"
               ]
             },
             {
-              "_key": "5RYsw1T1nIFu",
+              "_key": "YuptyYw6EBwY",
               "text": "NW-998",
               "_type": "span",
               "marks": [
-                "cVV8opvHkKaz"
+                "48A7krv0YlPr"
               ]
             }
           ],
@@ -3129,7 +3180,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "kSQnky3f3X00",
+              "_key": "9LwxjnCpJGH8",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -3138,7 +3189,7 @@
             },
             {
               "tag": "code",
-              "_key": "trYbXUB47eRD",
+              "_key": "fgMDyJKqyApz",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -3146,7 +3197,7 @@
             },
             {
               "tag": "span",
-              "_key": "7Q4vy6TdbTaZ",
+              "_key": "PECNe3kin7x5",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -3154,7 +3205,7 @@
               "className": "change__text"
             },
             {
-              "_key": "cVV8opvHkKaz",
+              "_key": "48A7krv0YlPr",
               "href": "https://northwind.atlassian.net/browse/NW-998",
               "_type": "link",
               "className": "issue"
@@ -3162,21 +3213,21 @@
           ]
         },
         {
-          "_key": "37iVWrDdU5Sb",
+          "_key": "Ydmx4EAvayfi",
           "_type": "block",
           "level": 2,
           "style": "normal",
           "children": [
             {
-              "_key": "FZUMV9qGY5yZ",
+              "_key": "TDjh6X6GtVIW",
               "text": "@northwind/sdk",
               "_type": "span",
               "marks": [
-                "F8Cav4ysLVTq"
+                "5DFSYZs4AQNm"
               ]
             },
             {
-              "_key": "T5sJXtwVMipA",
+              "_key": "8EirrvPwuJYd",
               "text": " new in 5.0.0",
               "_type": "span",
               "marks": []
@@ -3186,7 +3237,7 @@
           "markDefs": [
             {
               "tag": "code",
-              "_key": "F8Cav4ysLVTq",
+              "_key": "5DFSYZs4AQNm",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-g2m3p24i": ""
@@ -3207,18 +3258,18 @@
     "responsivelayoutsettings-cards": {
       "repeatable": [
         {
-          "_id": "vfQnZdwqJr",
-          "_key": "mj596m2djvw",
+          "_id": "g6l-5R2FoS",
+          "_key": "m22qzucxp99i",
           "text": {
             "html": "Learn more →",
             "value": [
               {
-                "_key": "4HcL44lppupr",
+                "_key": "ejtvrtkfMKmq",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "azRmw7A18Xx5",
+                    "_key": "HdVTHwAHvhXh",
                     "text": "Learn more →",
                     "_type": "span",
                     "marks": []
@@ -3230,8 +3281,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "fcaef4e3-9458-490d-8ccc-478b43c3dacd",
-            "url": "https://cdn.bettercms.ai/media/fcaef4e3-9458-490d-8ccc-478b43c3dacd/1000.jpg?v=1",
+            "id": "b2efbf28-ceeb-4880-bb6a-3f88089097d4",
+            "url": "https://cdn.bettercms.ai/media/b2efbf28-ceeb-4880-bb6a-3f88089097d4/1000.jpg?v=1",
             "name": "1000.jpg",
             "altText": "A living room lit by a tall slit window"
           },
@@ -3241,12 +3292,12 @@
             "html": "Houses and apartment renovations shaped around light and air.",
             "value": [
               {
-                "_key": "M0C5hCHoRFbY",
+                "_key": "29kdnP3vYnlS",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "2eJAnE3CRUt4",
+                    "_key": "4ar7kyNH0GGq",
                     "text": "Houses and apartment renovations shaped around light and air.",
                     "_type": "span",
                     "marks": []
@@ -3259,18 +3310,18 @@
           }
         },
         {
-          "_id": "Q5pI7MeDrM",
-          "_key": "m27219mcbanc",
+          "_id": "UUwrGS-XUS",
+          "_key": "m1c6vy410m5k",
           "text": {
             "html": "Learn more →",
             "value": [
               {
-                "_key": "IOtDVOwryDxe",
+                "_key": "IUoOSKgvXDyQ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "LzlNcmKzqoca",
+                    "_key": "GUAC7lyZl8m9",
                     "text": "Learn more →",
                     "_type": "span",
                     "marks": []
@@ -3282,8 +3333,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "badd0455-279e-41b7-a526-e8df6a197f84",
-            "url": "https://cdn.bettercms.ai/media/badd0455-279e-41b7-a526-e8df6a197f84/1000.jpg?v=1",
+            "id": "4f073fc5-97ff-442e-9924-d8db80aae6c4",
+            "url": "https://cdn.bettercms.ai/media/4f073fc5-97ff-442e-9924-d8db80aae6c4/1000.jpg?v=1",
             "name": "1000.jpg",
             "altText": "A library reading room under a sawtooth roof"
           },
@@ -3293,12 +3344,12 @@
             "html": "Libraries, schools and small museums for municipalities.",
             "value": [
               {
-                "_key": "lYl7NkZBweiD",
+                "_key": "kknUTqdN2Bvy",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "SSjUjI56tUXe",
+                    "_key": "nb7Um6B0yIKM",
                     "text": "Libraries, schools and small museums for municipalities.",
                     "_type": "span",
                     "marks": []
@@ -3311,18 +3362,18 @@
           }
         },
         {
-          "_id": "Aa4TbDKANT",
-          "_key": "m4fb79f6euq",
+          "_id": "C6vhyjqZnj",
+          "_key": "mw1q6suyiiv",
           "text": {
             "html": "Learn more →",
             "value": [
               {
-                "_key": "gq4insJxq0Uw",
+                "_key": "YSviQzJeuK6W",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "r4hQPaos98Lk",
+                    "_key": "qOpPz61z5Yal",
                     "text": "Learn more →",
                     "_type": "span",
                     "marks": []
@@ -3334,8 +3385,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "dd921f37-7d87-4c71-95c0-42382cb5fadc",
-            "url": "https://cdn.bettercms.ai/media/dd921f37-7d87-4c71-95c0-42382cb5fadc/1000.jpg?v=1",
+            "id": "1a56c0bb-15f0-48ad-a1c2-0339307287b6",
+            "url": "https://cdn.bettercms.ai/media/1a56c0bb-15f0-48ad-a1c2-0339307287b6/1000.jpg?v=1",
             "name": "1000.jpg",
             "altText": "Oak joinery with integrated lighting"
           },
@@ -3345,12 +3396,12 @@
             "html": "Joinery, lighting and material palettes, specified to the millimetre.",
             "value": [
               {
-                "_key": "IGmg0HpEdiLS",
+                "_key": "8YHUrimWbKUg",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "WWI8AxccJ4u9",
+                    "_key": "BPriU8LFydfP",
                     "text": "Joinery, lighting and material palettes, specified to the millimetre.",
                     "_type": "span",
                     "marks": []
@@ -3363,18 +3414,18 @@
           }
         },
         {
-          "_id": "XC034BUz0g",
-          "_key": "m193w7n2xuz6",
+          "_id": "guRjIeuc7B",
+          "_key": "m3m1kx36xwy",
           "text": {
             "html": "Learn more →",
             "value": [
               {
-                "_key": "eEiyEm1ESg0h",
+                "_key": "9TXGJyWHyoip",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "kD5FDUuBBMgQ",
+                    "_key": "4JQ3ELGF60D1",
                     "text": "Learn more →",
                     "_type": "span",
                     "marks": []
@@ -3386,8 +3437,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "7c2e6639-78be-4043-9d97-f983b1861c26",
-            "url": "https://cdn.bettercms.ai/media/7c2e6639-78be-4043-9d97-f983b1861c26/1000.jpg?v=1",
+            "id": "d5857385-996f-408f-bc60-29b86762d6ca",
+            "url": "https://cdn.bettercms.ai/media/d5857385-996f-408f-bc60-29b86762d6ca/1000.jpg?v=1",
             "name": "1000.jpg",
             "altText": "A sun-path diagram over a site plan"
           },
@@ -3397,12 +3448,12 @@
             "html": "Sun-path and glare modelling for other architects&#x27; projects.",
             "value": [
               {
-                "_key": "OZLFphUFCnWw",
+                "_key": "fheuHRoeFWPM",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "PRldCbgk8QEQ",
+                    "_key": "0elllfHWJIOb",
                     "text": "Sun-path and glare modelling for other architects' projects.",
                     "_type": "span",
                     "marks": []
@@ -3420,12 +3471,12 @@
       "html": "Four services, one team from first sketch to handover.",
       "value": [
         {
-          "_key": "fFFm8H3mOaRM",
+          "_key": "XFoNHYL0bIFz",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "u6fkrdfLrFqE",
+              "_key": "QIvIVQQnCoEv",
               "text": "Four services, one team from first sketch to handover.",
               "_type": "span",
               "marks": []
@@ -3440,12 +3491,12 @@
       "html": "Every release of the Northwind SDK and CLI. Breaking changes include migration notes.",
       "value": [
         {
-          "_key": "90xBeCdJj8LY",
+          "_key": "RfQVNXBysB2n",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "sztHQp6paJAo",
+              "_key": "RggF3YgPcMXJ",
               "text": "Every release of the Northwind SDK and CLI. Breaking changes include migration notes.",
               "_type": "span",
               "marks": []
@@ -3459,8 +3510,8 @@
     "changelognestedvalidation-items": {
       "repeatable": [
         {
-          "_id": "pZ9aPJfxz_",
-          "_key": "m1aubv1l84ab",
+          "_id": "VZ0Lirzw6H",
+          "_key": "m1pg0q0weg69",
           "text": "Security",
           "button": {
             "href": "https://northwind.atlassian.net/browse/NW-1033",
@@ -3470,12 +3521,12 @@
             "html": "<p><code>@northwind/sdk</code> 4.9.1 → 4.9.2</p>",
             "value": [
               {
-                "_key": "VtEqUtcR6l0Y",
+                "_key": "2rZn2undIrlz",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "hoUkpdxUvlIp",
+                    "_key": "UgQA0l6DyZ5P",
                     "text": "@northwind/sdk",
                     "_type": "span",
                     "marks": [
@@ -3483,7 +3534,7 @@
                     ]
                   },
                   {
-                    "_key": "3HlUGOnZvJSV",
+                    "_key": "wXx9XODhB67I",
                     "text": " 4.9.1 → 4.9.2",
                     "_type": "span",
                     "marks": []
@@ -3497,8 +3548,8 @@
           "description": "Webhook signatures are compared in constant time"
         },
         {
-          "_id": "8A8SCYfE29",
-          "_key": "m1hfvckp97bt",
+          "_id": "kyZkA1fhCJ",
+          "_key": "m9iumjeeiiu",
           "text": "Fixed",
           "button": {
             "href": "https://northwind.atlassian.net/browse/NW-1029",
@@ -3508,12 +3559,12 @@
             "html": "<p></p>",
             "value": [
               {
-                "_key": "exyHo4kmwAGm",
+                "_key": "fqTiaDkTZKLE",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "ENFHXcjB0Cng",
+                    "_key": "orruYiQ7vxr6",
                     "text": "",
                     "_type": "span",
                     "marks": []
@@ -3532,29 +3583,29 @@
       "html": "Português <span class=\"loc__status loc__status--approved\" data-astro-cid-jp7sudt4=\"\">Approved</span>",
       "value": [
         {
-          "_key": "G2dDHdvKOMGJ",
+          "_key": "E7ESM2Llc1Kb",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "jUTvVJqI59iL",
+              "_key": "gkQI1kFUE9Nm",
               "text": "Português ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "eK0ZQnWLBxLJ",
+              "_key": "0OLW8ubEzZHn",
               "text": "Approved",
               "_type": "span",
               "marks": [
-                "FvGC1HqIZpYt"
+                "GKS5yiQFOjcd"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "FvGC1HqIZpYt",
+              "_key": "GKS5yiQFOjcd",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jp7sudt4": ""
@@ -3567,32 +3618,32 @@
       "format": "portable-text-1"
     },
     "localizedsection-button-label-3": {
-      "html": "العربية <span class=\"loc__status loc__status--review\" data-astro-cid-jp7sudt4=\"\">In review</span>",
+      "html": "<p dir=\"auto\">العربية <span class=\"loc__status loc__status--review\" data-astro-cid-jp7sudt4=\"\">In review</span></p>",
       "value": [
         {
-          "_key": "akvDUj2KnabH",
+          "_key": "asNDSRC8gBLF",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vPFUzwwinzZg",
+              "_key": "yXI33Yf2BnIZ",
               "text": "العربية ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "40bRLHwuImN1",
+              "_key": "Yiy5McxgH4dq",
               "text": "In review",
               "_type": "span",
               "marks": [
-                "A7bnQmD2SYO4"
+                "VIGvf6jHZudm"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "A7bnQmD2SYO4",
+              "_key": "VIGvf6jHZudm",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jp7sudt4": ""
@@ -3608,29 +3659,29 @@
       "html": "Français <span class=\"loc__status loc__status--missing\" data-astro-cid-jp7sudt4=\"\">Missing</span>",
       "value": [
         {
-          "_key": "VsQvFZ4hx2kk",
+          "_key": "0wlYuldXfYlC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YnvLsXpI7YwL",
+              "_key": "L7lObUtBl2rO",
               "text": "Français ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "bOVKOPy1trDu",
+              "_key": "UU5jGK1oJHJm",
               "text": "Missing",
               "_type": "span",
               "marks": [
-                "WZHHAtVQT6in"
+                "95YhgQ7onNAG"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "WZHHAtVQT6in",
+              "_key": "95YhgQ7onNAG",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jp7sudt4": ""

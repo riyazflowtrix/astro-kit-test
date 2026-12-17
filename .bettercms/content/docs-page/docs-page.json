@@ -1,5 +1,5 @@
 {
-  "id": "4eb20637-6af3-461c-822f-33a5782dce0b",
+  "id": "e49859c5-5466-4c0c-a934-9c5e06b70faf",
   "model": "docs-page",
   "slug": "docs-page",
   "locale": null,
@@ -10,12 +10,12 @@
       "html": "Group subsidiaries under a parent, run one checklist, and let Ledgerline post intercompany eliminations for you.",
       "value": [
         {
-          "_key": "nVXioE4b7c7o",
+          "_key": "D7STy3XtZYPC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "mgHebn9hB2zw",
+              "_key": "NAk4r8UtWx91",
               "text": "Group subsidiaries under a parent, run one checklist, and let Ledgerline post intercompany eliminations for you.",
               "_type": "span",
               "marks": []
@@ -29,8 +29,8 @@
     "faq-items": {
       "repeatable": [
         {
-          "_id": "oS8YMABRJn",
-          "_key": "m1mbseerbdbl",
+          "_id": "O1Fhy8a1ao",
+          "_key": "m1q12cyqkvtj",
           "answer": "",
           "button": {
             "href": "/docs/month-end-checklist",
@@ -38,8 +38,8 @@
           }
         },
         {
-          "_id": "2FB3Ev7nLy",
-          "_key": "m1vaex3p1wlz",
+          "_id": "aY83ZGgwhF",
+          "_key": "mqzhxx8cgnq",
           "answer": "",
           "button": {
             "href": "/docs/bank-reconciliation",
@@ -47,8 +47,8 @@
           }
         },
         {
-          "_id": "VWuZd3GdqJ",
-          "_key": "m1m9dtuzm1k4",
+          "_id": "xXCjEs08cz",
+          "_key": "m1ds899pgsmf",
           "answer": "Beta",
           "button": {
             "href": "/docs/multi-entity-close",
@@ -56,8 +56,8 @@
           }
         },
         {
-          "_id": "usdPkfnHfA",
-          "_key": "mh29m69i1ls",
+          "_id": "dcJevR0OZ4",
+          "_key": "mm4cxcmr5nc",
           "answer": "",
           "button": {
             "href": "/docs/lock-periods",
@@ -70,24 +70,24 @@
     "faq-links": {
       "repeatable": [
         {
-          "_id": "LcvsX-6qqj",
-          "_key": "mwbvf4dwix8",
+          "_id": "aOAAk2pavQ",
+          "_key": "m1nad6mub87o",
           "button": {
             "href": "/docs/quickstart",
             "label": "Quickstart"
           }
         },
         {
-          "_id": "kaYMPymhNf",
-          "_key": "m1szd6ca1jp4",
+          "_id": "sCtmnjpdag",
+          "_key": "m19jz92e0s4c",
           "button": {
             "href": "/docs/authentication",
             "label": "Authentication"
           }
         },
         {
-          "_id": "ZjLc2hWsu1",
-          "_key": "mbjll38co41",
+          "_id": "M0kZL-VU3h",
+          "_key": "m3t9hpi78e8",
           "button": {
             "href": "/docs/entities",
             "label": "Entities and currencies"
@@ -99,12 +99,12 @@
       "html": "Getting started",
       "value": [
         {
-          "_key": "sUlU6bAnxuoS",
+          "_key": "fRApXesHwZZk",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "RiDFfl1TtfBt",
+              "_key": "3wtTwidNJIS9",
               "text": "Getting started",
               "_type": "span",
               "marks": []
@@ -128,18 +128,18 @@
     "faq-items-2": {
       "repeatable": [
         {
-          "_id": "buAnBJ3T2o",
-          "_key": "m1d6mm5mtllu",
+          "_id": "YbRH8162H2",
+          "_key": "m16da8wl916o",
           "table-cell": {
             "html": "Bank reconciliation",
             "value": [
               {
-                "_key": "ras6g82ALnC1",
+                "_key": "fnbsjRdHq8WG",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "p71u5whtlSva",
+                    "_key": "lt91PHfSUWhd",
                     "text": "Bank reconciliation",
                     "_type": "span",
                     "marks": []
@@ -154,12 +154,12 @@
             "html": "Each entity",
             "value": [
               {
-                "_key": "lFAPb8j5Lnyl",
+                "_key": "0VztYdpOFkVw",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "tf3linZD0TzE",
+                    "_key": "9XzGggy43ipa",
                     "text": "Each entity",
                     "_type": "span",
                     "marks": []
@@ -172,18 +172,18 @@
           }
         },
         {
-          "_id": "y2wrmGWr3r",
-          "_key": "mvl7ilxk722",
+          "_id": "Mmvr0709ja",
+          "_key": "mvhiqkhbo3d",
           "table-cell": {
             "html": "Intercompany eliminations",
             "value": [
               {
-                "_key": "5yNZutgHpOq4",
+                "_key": "tJBPYTN52Lwj",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "zHWKlbaA09yl",
+                    "_key": "ydy65Mieg9rc",
                     "text": "Intercompany eliminations",
                     "_type": "span",
                     "marks": []
@@ -198,12 +198,12 @@
             "html": "The parent",
             "value": [
               {
-                "_key": "DL2YMVpKQRxM",
+                "_key": "VA7hojGOvYbG",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "hHxeSwCUzDXk",
+                    "_key": "Rxozm04lpT42",
                     "text": "The parent",
                     "_type": "span",
                     "marks": []
@@ -216,18 +216,18 @@
           }
         },
         {
-          "_id": "lMCbZUvucg",
-          "_key": "m12msc8ay1ve",
+          "_id": "JZkg4bDnyS",
+          "_key": "mp83ma90bgb",
           "table-cell": {
             "html": "Consolidated reports",
             "value": [
               {
-                "_key": "x2gv9Dc2CuCG",
+                "_key": "CmbDNjKlU5RN",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "SQ1n9OLzQ4dL",
+                    "_key": "m1QcyLMsPARS",
                     "text": "Consolidated reports",
                     "_type": "span",
                     "marks": []
@@ -242,12 +242,12 @@
             "html": "The parent",
             "value": [
               {
-                "_key": "sTXoD4FjRLnF",
+                "_key": "GbCKHLKuvmNG",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "KoLMTCkzvR82",
+                    "_key": "VHLZQU7pyltU",
                     "text": "The parent",
                     "_type": "span",
                     "marks": []
@@ -264,20 +264,20 @@
     "faq-items-3": {
       "repeatable": [
         {
-          "_id": "_I-bm6IWl4",
-          "_key": "m1ycw8mi2uop",
+          "_id": "8lnXIohTwL",
+          "_key": "m932yuzxvv5",
           "link": "Before you start",
           "link-b": ""
         },
         {
-          "_id": "jX-isf5sWJ",
-          "_key": "m1kylmthwd1v",
+          "_id": "ZHSth76ujH",
+          "_key": "m1lkkyxb7ow0",
           "link": "Create a close group",
           "link-b": "Order of operations"
         },
         {
-          "_id": "9Cx63jkutI",
-          "_key": "mpdhwoe7r9t",
+          "_id": "KeRvwPe3Rl",
+          "_key": "mzwq9r1r8mk",
           "link": "Troubleshooting",
           "link-b": ""
         }
@@ -287,12 +287,12 @@
       "html": "Closing",
       "value": [
         {
-          "_key": "m5GF60dXUrtf",
+          "_key": "KVp6cyt33efE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "QQzQhEPeleQd",
+              "_key": "8H9Hu2NnjHyg",
               "text": "Closing",
               "_type": "span",
               "marks": []
@@ -307,12 +307,12 @@
       "html": "Reporting",
       "value": [
         {
-          "_key": "qG0rRqnEImto",
+          "_key": "9sttMCE67M12",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "DV3WotjHQwuP",
+              "_key": "yqvYY8AaTf6x",
               "text": "Reporting",
               "_type": "span",
               "marks": []
@@ -327,12 +327,12 @@
       "html": "Check that both sides of the intercompany pair use mapped accounts. Unmapped lines are skipped and listed in the close report.",
       "value": [
         {
-          "_key": "OILMiPWjhss0",
+          "_key": "Fd5JCY5slxQc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "PE6auaYGZb02",
+              "_key": "ZvZ6npPOR27j",
               "text": "Check that both sides of the intercompany pair use mapped accounts. Unmapped lines are skipped and listed in the close report.",
               "_type": "span",
               "marks": []
@@ -366,12 +366,12 @@
       "html": "Multi-entity close",
       "value": [
         {
-          "_key": "hwPlC0B7s7qM",
+          "_key": "VSQJS64PuYzN",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "NqgKGDwOcAJw",
+              "_key": "IFuHvBlbQlZb",
               "text": "Multi-entity close",
               "_type": "span",
               "marks": []
@@ -386,57 +386,57 @@
       "html": "<p><span class=\"badge\" data-astro-cid-7ehmpssb=\"\">Beta</span><span data-astro-cid-7ehmpssb=\"\">API version <code data-astro-cid-7ehmpssb=\"\">2026-09-01</code></span><span data-astro-cid-7ehmpssb=\"\">Last reviewed <time datetime=\"2026-09-29\" data-astro-cid-7ehmpssb=\"\">29 September 2026</time></span></p>",
       "value": [
         {
-          "_key": "XfYfRZBaCnOo",
+          "_key": "TDbJjpK1cqOk",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "07oZHJIj6rC1",
+              "_key": "imwXRRNuCbnO",
               "text": "Beta",
               "_type": "span",
               "marks": [
-                "8orCcQZS07Aw"
+                "OW858OICToYx"
               ]
             },
             {
-              "_key": "kbLxVlxWrnwC",
+              "_key": "kIQnyqppBOwg",
               "text": "API version ",
               "_type": "span",
               "marks": [
-                "VS8FStYoFv8u"
+                "dDt8N5GRft2Y"
               ]
             },
             {
-              "_key": "FovpOqHU1Tdi",
+              "_key": "SSqjYpYvP4w5",
               "text": "2026-09-01",
               "_type": "span",
               "marks": [
-                "VS8FStYoFv8u",
-                "kddmNmhhaIvx"
+                "dDt8N5GRft2Y",
+                "kciJYddMhagE"
               ]
             },
             {
-              "_key": "bbixkurYTBaC",
+              "_key": "DFz71jhHAQqv",
               "text": "Last reviewed ",
               "_type": "span",
               "marks": [
-                "ElajwwubycHH"
+                "3vWbAhV1pmZf"
               ]
             },
             {
-              "_key": "NrbEq9i6u3Bw",
+              "_key": "vZSs770Zce78",
               "text": "29 September 2026",
               "_type": "span",
               "marks": [
-                "ElajwwubycHH",
-                "CdJrMPqgCiXy"
+                "3vWbAhV1pmZf",
+                "yHbipDhY1urW"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "8orCcQZS07Aw",
+              "_key": "OW858OICToYx",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-7ehmpssb": ""
@@ -445,7 +445,7 @@
             },
             {
               "tag": "code",
-              "_key": "kddmNmhhaIvx",
+              "_key": "kciJYddMhagE",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-7ehmpssb": ""
@@ -453,7 +453,7 @@
             },
             {
               "tag": "span",
-              "_key": "VS8FStYoFv8u",
+              "_key": "dDt8N5GRft2Y",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-7ehmpssb": ""
@@ -461,7 +461,7 @@
             },
             {
               "tag": "time",
-              "_key": "CdJrMPqgCiXy",
+              "_key": "yHbipDhY1urW",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-09-29",
@@ -470,7 +470,7 @@
             },
             {
               "tag": "span",
-              "_key": "ElajwwubycHH",
+              "_key": "3vWbAhV1pmZf",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-7ehmpssb": ""
@@ -489,12 +489,12 @@
       "html": "Every entity has a functional currency set.",
       "value": [
         {
-          "_key": "n2mWR7h6kom4",
+          "_key": "sDuZqQ8YkUy7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "fWwQWDRpB9zA",
+              "_key": "ZHKHvMi6vv6w",
               "text": "Every entity has a functional currency set.",
               "_type": "span",
               "marks": []
@@ -509,26 +509,26 @@
       "html": "<p>Intercompany accounts are mapped in <a href=\"/guides/intercompany-mapping\">Intercompany mapping</a>.</p>",
       "value": [
         {
-          "_key": "iWirNyXRr56m",
+          "_key": "3eZqflxPg2N9",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Kwna9DCThgkR",
+              "_key": "F4j2XpX2nYfl",
               "text": "Intercompany accounts are mapped in ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "GL0rRS9dS7R3",
+              "_key": "hGonO9Ddok7G",
               "text": "Intercompany mapping",
               "_type": "span",
               "marks": [
-                "PFJDd6rdQZNE"
+                "ikreLrpOn8xK"
               ]
             },
             {
-              "_key": "8zdvNVjeki7e",
+              "_key": "jEreW93w3c8b",
               "text": ".",
               "_type": "span",
               "marks": []
@@ -536,7 +536,7 @@
           ],
           "markDefs": [
             {
-              "_key": "PFJDd6rdQZNE",
+              "_key": "ikreLrpOn8xK",
               "href": "/guides/intercompany-mapping",
               "_type": "link"
             }
@@ -549,12 +549,12 @@
       "html": "Multi-entity close is in beta. The API shape is stable; the dashboard checklist may change before general availability in Q1 2027.",
       "value": [
         {
-          "_key": "pkNqQxSF2oxz",
+          "_key": "qv6shBZJEceW",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "pTRJMGewHBcG",
+              "_key": "xRLb86YGnsLp",
               "text": "Multi-entity close is in beta. The API shape is stable; the dashboard checklist may change before general availability in Q1 2027.",
               "_type": "span",
               "marks": []
@@ -569,12 +569,12 @@
       "html": "Multi-entity close lets a parent company close every subsidiary from one checklist. Each entity keeps its own ledger; the checklist and eliminations are shared.",
       "value": [
         {
-          "_key": "75rXN4tdj08e",
+          "_key": "xnn2elay0WHZ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ymIHvxsTjKVL",
+              "_key": "qc4gKk7uImrC",
               "text": "Multi-entity close lets a parent company close every subsidiary from one checklist. Each entity keeps its own ledger; the checklist and eliminations are shared.",
               "_type": "span",
               "marks": []
@@ -589,12 +589,12 @@
       "html": "Available on Scale and Enterprise",
       "value": [
         {
-          "_key": "IPf2UKdLtA25",
+          "_key": "9BJ4jX04pN2U",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "zd82ItpWENf6",
+              "_key": "wFdjeHakWCcu",
               "text": "Available on Scale and Enterprise",
               "_type": "span",
               "marks": []
@@ -609,12 +609,12 @@
       "html": "Multi-entity close needs at least two entities with the same fiscal calendar.",
       "value": [
         {
-          "_key": "DLdw0rSXHpgS",
+          "_key": "G3qvUcV4caiO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "dAQLYgnuMth4",
+              "_key": "Tk0s1ml4i74d",
               "text": "Multi-entity close needs at least two entities with the same fiscal calendar.",
               "_type": "span",
               "marks": []
@@ -629,12 +629,12 @@
       "html": "A close group is the parent and the entities it closes. Create one from the dashboard or the API.",
       "value": [
         {
-          "_key": "5uJ0mQ1HC3aJ",
+          "_key": "n86qNh44OBCc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vfbrmp2o3wak",
+              "_key": "8KMyYnVKrwct",
               "text": "A close group is the parent and the entities it closes. Create one from the dashboard or the API.",
               "_type": "span",
               "marks": []
@@ -649,12 +649,12 @@
       "html": "Create a close group",
       "value": [
         {
-          "_key": "WfGniG4HUn9q",
+          "_key": "grJu0FbljADh",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Ba6g0knB1h5P",
+              "_key": "d3lP3qL8ZSMq",
               "text": "Create a close group",
               "_type": "span",
               "marks": []
@@ -669,12 +669,12 @@
       "html": "create-close-group.ts",
       "value": [
         {
-          "_key": "foA001cMOyBa",
+          "_key": "Z357GsXaQAba",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "unS1HVQ4sPy0",
+              "_key": "CP3DQ5IxZLwE",
               "text": "create-close-group.ts",
               "_type": "span",
               "marks": []
@@ -689,12 +689,12 @@
       "html": "create_close_group.py",
       "value": [
         {
-          "_key": "N8v9xULRXZtO",
+          "_key": "4XIJU7EZYdZT",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "XXbiIMGezBIT",
+              "_key": "rst3yuXO6IEX",
               "text": "create_close_group.py",
               "_type": "span",
               "marks": []
@@ -710,12 +710,12 @@
       "html": "Lock periods last",
       "value": [
         {
-          "_key": "d9QC86YLfbYT",
+          "_key": "rwNOAhm41kPq",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "lqwLkfGgkb0b",
+              "_key": "8j7K4F4oOkaG",
               "text": "Lock periods last",
               "_type": "span",
               "marks": []
@@ -730,12 +730,12 @@
       "html": "Locking an entity before eliminations post blocks them. Lock the parent after every child.",
       "value": [
         {
-          "_key": "h7sIaQFfCwSS",
+          "_key": "9HcHTtuAL0gI",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "BiY2W8yoy5OO",
+              "_key": "WSeMsX7gOu1u",
               "text": "Locking an entity before eliminations post blocks them. Lock the parent after every child.",
               "_type": "span",
               "marks": []
@@ -750,12 +750,12 @@
       "html": "On this page",
       "value": [
         {
-          "_key": "j1o0xOcACKOU",
+          "_key": "LspIfqNbZ4ZR",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0aQgI4erajsy",
+              "_key": "SUyvKf70gtmJ",
               "text": "On this page",
               "_type": "span",
               "marks": []

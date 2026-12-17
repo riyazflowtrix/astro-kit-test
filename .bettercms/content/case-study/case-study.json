@@ -1,5 +1,5 @@
 {
-  "id": "b9ee0367-7624-4ad8-aec6-90d1660bfc66",
+  "id": "81bbbe3b-38dc-49d5-b8f4-97b432be25eb",
   "model": "case-study",
   "slug": "case-study",
   "locale": null,
@@ -8,12 +8,12 @@
       "html": "<p>Book a demo →</p>",
       "value": [
         {
-          "_key": "XkrUwHLGj4eD",
+          "_key": "W814S1DqDCZe",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "XfFJ1WBosSE6",
+              "_key": "YxMQj4fWHOsi",
               "text": "Book a demo →",
               "_type": "span",
               "marks": []
@@ -29,12 +29,12 @@
       "html": "<strong>Dana Whitfield</strong><br/>Controller, Northbeam",
       "value": [
         {
-          "_key": "CXeU6UB8gYo8",
+          "_key": "ToYHjsLzoVfS",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4ltizD1UwMY9",
+              "_key": "tT7cdO71SqiO",
               "text": "Dana Whitfield",
               "_type": "span",
               "marks": [
@@ -42,13 +42,13 @@
               ]
             },
             {
-              "_key": "n79FBLG8EeAu",
+              "_key": "SbjnmTk8PAG0",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "bK0bQ9NXnyvU",
+              "_key": "bFiluPYZkJF9",
               "text": "Controller, Northbeam",
               "_type": "span",
               "marks": []
@@ -60,8 +60,8 @@
       "format": "portable-text-1"
     },
     "casestudy-image": {
-      "id": "922eac07-bbe7-4964-9792-afd2f36aae93",
-      "url": "https://cdn.bettercms.ai/media/922eac07-bbe7-4964-9792-afd2f36aae93/160.jpg?v=1",
+      "id": "ffd61d77-6552-40ff-8d2d-28b60f4f15ac",
+      "url": "https://cdn.bettercms.ai/media/ffd61d77-6552-40ff-8d2d-28b60f4f15ac/160.jpg?v=1",
       "name": "160.jpg",
       "altText": "Northbeam"
     },
@@ -69,12 +69,12 @@
       "html": "Northbeam&#x27;s four-person finance team cut month-end close from 11 days to 3 while revenue doubled — without adding headcount.",
       "value": [
         {
-          "_key": "pm5HeAog8TEr",
+          "_key": "C555falIHWkL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "RH0kW2Momqok",
+              "_key": "ReG537zqtVYi",
               "text": "Northbeam's four-person finance team cut month-end close from 11 days to 3 while revenue doubled — without adding headcount.",
               "_type": "span",
               "marks": []
@@ -88,26 +88,26 @@
     "casestudy-items": {
       "repeatable": [
         {
-          "_id": "7OY2bIM5_u",
-          "_key": "m1aggedgg6j0",
+          "_id": "NWfbOOWjJ0",
+          "_key": "mdgflrvr3ap",
           "term": "Industry",
           "definition": "SaaS"
         },
         {
-          "_id": "b9qS1ICWd1",
-          "_key": "m79hhcp7hhn",
+          "_id": "-G50t1v3q8",
+          "_key": "muvlals88om",
           "term": "Company size",
           "definition": "201–1,000 employees"
         },
         {
-          "_id": "mkWwofwPlI",
-          "_key": "m12ubs3tq0w7",
+          "_id": "4qAATipVHL",
+          "_key": "m1z4iss99y1o",
           "term": "Region",
           "definition": "North America"
         },
         {
-          "_id": "ytmZWYrJEP",
-          "_key": "mz77dfmrvbc",
+          "_id": "jtt2ZHCpkQ",
+          "_key": "mkgmrwfuwd3",
           "term": "Products used",
           "definition": "Close, Reconcile"
         }
@@ -119,14 +119,14 @@
     },
     "casestudy-eyebrow": "Customer story",
     "casestudy-image-2": {
-      "id": "482a1a2d-a4b4-49bc-8b0f-7efb621b7f05",
-      "url": "https://cdn.bettercms.ai/media/482a1a2d-a4b4-49bc-8b0f-7efb621b7f05/1000.jpg?v=1",
+      "id": "25842e01-f891-48a1-8876-61c533557b40",
+      "url": "https://cdn.bettercms.ai/media/25842e01-f891-48a1-8876-61c533557b40/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Northbeam's finance team at a whiteboard covered in a close calendar"
     },
     "casestudy-image-3": {
-      "id": "651b1ebe-3022-47ee-acc5-308c694d2e12",
-      "url": "https://cdn.bettercms.ai/media/651b1ebe-3022-47ee-acc5-308c694d2e12/400.jpg?v=1",
+      "id": "45772c3a-d81a-4998-b8a7-bf223e4759bb",
+      "url": "https://cdn.bettercms.ai/media/45772c3a-d81a-4998-b8a7-bf223e4759bb/400.jpg?v=1",
       "name": "400.jpg",
       "altText": "Portrait of Dana Whitfield"
     },
@@ -139,43 +139,44 @@
       "label": "Northbeam"
     },
     "casestudy-headline": "How Northbeam closes its books in 3 days",
+    "casestudy-link-href": "/demo",
     "casestudy-list-item": {
       "html": "<p><strong data-astro-cid-cff2mefi=\"\">3 days</strong><span class=\"m-label\" data-astro-cid-cff2mefi=\"\">Month-end close</span><span class=\"m-context\" data-astro-cid-cff2mefi=\"\">down from 11</span></p>",
       "value": [
         {
-          "_key": "F7DjrKsjDlD0",
+          "_key": "VISJs732pJ1R",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LBfvKsjbWurR",
+              "_key": "f0IuexMW5IQE",
               "text": "3 days",
               "_type": "span",
               "marks": [
-                "kFMxEaiB6iaq"
+                "eOHC6ayJzRn6"
               ]
             },
             {
-              "_key": "dGsxZfTWofeA",
+              "_key": "ZBTTUOAVFLz4",
               "text": "Month-end close",
               "_type": "span",
               "marks": [
-                "pOtUD0SdrBgl"
+                "j5ozBINKSiLs"
               ]
             },
             {
-              "_key": "Olg26Tud147r",
+              "_key": "dQ4aQwCEIiaA",
               "text": "down from 11",
               "_type": "span",
               "marks": [
-                "92gURAJXqTnL"
+                "XgAhaLhFAV6y"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "strong",
-              "_key": "kFMxEaiB6iaq",
+              "_key": "eOHC6ayJzRn6",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -183,7 +184,7 @@
             },
             {
               "tag": "span",
-              "_key": "pOtUD0SdrBgl",
+              "_key": "j5ozBINKSiLs",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -192,7 +193,7 @@
             },
             {
               "tag": "span",
-              "_key": "92gURAJXqTnL",
+              "_key": "XgAhaLhFAV6y",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -208,18 +209,18 @@
       "html": "<p>Northbeam sells to 6,000 Shopify brands across three currencies. Its finance team reconciled Stripe payouts against bank lines in spreadsheets — <strong>11 days</strong> every month, and growing.</p>",
       "value": [
         {
-          "_key": "Y5RRasopxJAD",
+          "_key": "qDGfmaPXdfsk",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZuTQx3cdXWEd",
+              "_key": "F9HIMJCt3kXw",
               "text": "Northbeam sells to 6,000 Shopify brands across three currencies. Its finance team reconciled Stripe payouts against bank lines in spreadsheets — ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "t8WmKuoMHCKp",
+              "_key": "wh7N5B67SEl1",
               "text": "11 days",
               "_type": "span",
               "marks": [
@@ -227,7 +228,7 @@
               ]
             },
             {
-              "_key": "Kwi7lYb7HiO3",
+              "_key": "RuH27vW6qGVP",
               "text": " every month, and growing.",
               "_type": "span",
               "marks": []
@@ -244,39 +245,39 @@
       "html": "<p><strong data-astro-cid-cff2mefi=\"\">92%</strong><span class=\"m-label\" data-astro-cid-cff2mefi=\"\">Transactions auto-matched</span><span class=\"m-context\" data-astro-cid-cff2mefi=\"\">up from 40%</span></p>",
       "value": [
         {
-          "_key": "8H2W2aF5Omj5",
+          "_key": "3AGuUFNImTcf",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Ixa60ffyIiy4",
+              "_key": "99g417YCZjj7",
               "text": "92%",
               "_type": "span",
               "marks": [
-                "75NZKMCqiauZ"
+                "sC6dwNWLDn9n"
               ]
             },
             {
-              "_key": "XKvLEToxaotF",
+              "_key": "Nep6BpvuDk19",
               "text": "Transactions auto-matched",
               "_type": "span",
               "marks": [
-                "om8XbxPHT4PY"
+                "F2zy8hmE1U9Z"
               ]
             },
             {
-              "_key": "710fbAoUdDkC",
+              "_key": "UNx1MxATW4G0",
               "text": "up from 40%",
               "_type": "span",
               "marks": [
-                "5PeZ6bOR1PCi"
+                "gfCUD7J9jXs7"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "strong",
-              "_key": "75NZKMCqiauZ",
+              "_key": "sC6dwNWLDn9n",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -284,7 +285,7 @@
             },
             {
               "tag": "span",
-              "_key": "om8XbxPHT4PY",
+              "_key": "F2zy8hmE1U9Z",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -293,7 +294,7 @@
             },
             {
               "tag": "span",
-              "_key": "5PeZ6bOR1PCi",
+              "_key": "gfCUD7J9jXs7",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -309,39 +310,39 @@
       "html": "<p><strong data-astro-cid-cff2mefi=\"\">0</strong><span class=\"m-label\" data-astro-cid-cff2mefi=\"\">New finance hires</span><span class=\"m-context\" data-astro-cid-cff2mefi=\"\">while revenue doubled</span></p>",
       "value": [
         {
-          "_key": "UDXgfofuxus1",
+          "_key": "5BYNMqJ4bDZY",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vChoNnPH3GGm",
+              "_key": "zurMx1CLcNPl",
               "text": "0",
               "_type": "span",
               "marks": [
-                "Cwm8PbbmmaM9"
+                "cRMAq3yF8C9k"
               ]
             },
             {
-              "_key": "FTFHDGxC0c46",
+              "_key": "DQlylgl6H9vD",
               "text": "New finance hires",
               "_type": "span",
               "marks": [
-                "lihiLz8iGZ8u"
+                "pQXH8ZvlJ6Zv"
               ]
             },
             {
-              "_key": "foz3Dq1jse2m",
+              "_key": "qypaMQfubavz",
               "text": "while revenue doubled",
               "_type": "span",
               "marks": [
-                "7DEDzRJJhhd4"
+                "NiUsy3ebIezE"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "strong",
-              "_key": "Cwm8PbbmmaM9",
+              "_key": "cRMAq3yF8C9k",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -349,7 +350,7 @@
             },
             {
               "tag": "span",
-              "_key": "lihiLz8iGZ8u",
+              "_key": "pQXH8ZvlJ6Zv",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -358,7 +359,7 @@
             },
             {
               "tag": "span",
-              "_key": "7DEDzRJJhhd4",
+              "_key": "NiUsy3ebIezE",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-cff2mefi": ""
@@ -374,12 +375,12 @@
       "html": "Ledgerline connected Stripe, two banks and NetSuite in an afternoon. Bank rules matched payouts automatically, and the multi-entity checklist replaced a 140-row spreadsheet.",
       "value": [
         {
-          "_key": "qGezYBZ72QqC",
+          "_key": "64vDcUsrOxNX",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "PGoylzxjKy8o",
+              "_key": "ttrNAUtHzikV",
               "text": "Ledgerline connected Stripe, two banks and NetSuite in an afternoon. Bank rules matched payouts automatically, and the multi-entity checklist replaced a 140-row spreadsheet.",
               "_type": "span",
               "marks": []
@@ -394,12 +395,12 @@
       "html": "“We closed March in three days and nobody stayed late. I didn&#x27;t think that was possible at our volume.”",
       "value": [
         {
-          "_key": "hq9mVgH1upak",
+          "_key": "Z2E1GewFTb3s",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "agwHWUw9MmKo",
+              "_key": "KhUcQ7ppR7En",
               "text": "“We closed March in three days and nobody stayed late. I didn't think that was possible at our volume.”",
               "_type": "span",
               "marks": []
@@ -414,12 +415,12 @@
       "html": "Close now takes three days. The controller spends the rest of the month on forecasting instead of matching, and auditors pull evidence straight from the close report.",
       "value": [
         {
-          "_key": "SRsNVGdai19Q",
+          "_key": "JHwXgJX0ccXg",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ygn6NNkGjUS9",
+              "_key": "QjUh5DO1jFHq",
               "text": "Close now takes three days. The controller spends the rest of the month on forecasting instead of matching, and auditors pull evidence straight from the close report.",
               "_type": "span",
               "marks": []
@@ -434,12 +435,12 @@
       "html": "See what Ledgerline would do for your close.",
       "value": [
         {
-          "_key": "lGywPjPesllK",
+          "_key": "Bpd3c1gGNsrV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "AkkOSK6RJheX",
+              "_key": "0WsbNO6XN0Ss",
               "text": "See what Ledgerline would do for your close.",
               "_type": "span",
               "marks": []

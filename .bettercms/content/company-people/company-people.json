@@ -1,5 +1,5 @@
 {
-  "id": "017e9a28-cc59-4499-a1a0-1a1f5cab76a6",
+  "id": "6838da4b-bfcd-4759-8455-46024805bb9d",
   "model": "company-people",
   "slug": "company-people",
   "locale": null,
@@ -12,12 +12,12 @@
       "html": "The pages that introduce the team, the story and the open roles behind a brand.",
       "value": [
         {
-          "_key": "LPZ6ntxkkmLK",
+          "_key": "t9PdLzuIsQLH",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tNOdAJPsVPKw",
+              "_key": "dyYyGWWdXXyB",
               "text": "The pages that introduce the team, the story and the open roles behind a brand.",
               "_type": "span",
               "marks": []
@@ -32,12 +32,12 @@
       "html": "<p>View LinkedIn profile ↗</p>",
       "value": [
         {
-          "_key": "KSjTiAJoX0c1",
+          "_key": "nkeqTDt5V1fR",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "gpZNNXURDShQ",
+              "_key": "HvbxRbWlWqy4",
               "text": "View LinkedIn profile ↗",
               "_type": "span",
               "marks": []
@@ -49,8 +49,8 @@
       "format": "portable-text-1"
     },
     "cards-image": {
-      "id": "585def2a-003e-4547-bf4f-c75e6fe6beaf",
-      "url": "https://cdn.bettercms.ai/media/585def2a-003e-4547-bf4f-c75e6fe6beaf/480.jpg?v=1",
+      "id": "2417b1b7-a917-4364-beda-06c8e7c1f04a",
+      "url": "https://cdn.bettercms.ai/media/2417b1b7-a917-4364-beda-06c8e7c1f04a/480.jpg?v=1",
       "name": "480.jpg",
       "altText": "Amara Osei"
     },
@@ -58,12 +58,12 @@
       "html": "Former controllers, auditors and engineers who got tired of closing the books in spreadsheets.",
       "value": [
         {
-          "_key": "Dd6xkP43R7tj",
+          "_key": "AVhUgDsRQnUS",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "kTCfZHtCaDl2",
+              "_key": "137M8I3mGS5u",
               "text": "Former controllers, auditors and engineers who got tired of closing the books in spreadsheets.",
               "_type": "span",
               "marks": []
@@ -77,18 +77,18 @@
     "cards-items": {
       "repeatable": [
         {
-          "_id": "aQEZ8WqOvN",
-          "_key": "m12raqd630bl",
+          "_id": "zXbEej3Dcd",
+          "_key": "mxq7qyd5uaa",
           "link": {
             "html": "<p>View LinkedIn profile ↗</p>",
             "value": [
               {
-                "_key": "FHikrwYYEWlQ",
+                "_key": "NxwSr7L9Zquk",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Nqm2GpGITla9",
+                    "_key": "PG0KrghwDvQ2",
                     "text": "View LinkedIn profile ↗",
                     "_type": "span",
                     "marks": []
@@ -103,12 +103,12 @@
             "html": "Co-founder &amp; CEO",
             "value": [
               {
-                "_key": "ZSNZlwIgeK7c",
+                "_key": "bvFC9lADY5Sk",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "R1sTEeEt0gtq",
+                    "_key": "WqFkgsbphXib",
                     "text": "Co-founder & CEO",
                     "_type": "span",
                     "marks": []
@@ -120,8 +120,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "3edd3ad1-39b1-4dc0-8786-6ee829f4191c",
-            "url": "https://cdn.bettercms.ai/media/3edd3ad1-39b1-4dc0-8786-6ee829f4191c/480.jpg?v=1",
+            "id": "348c9314-759e-4c1a-91bf-68930847f669",
+            "url": "https://cdn.bettercms.ai/media/348c9314-759e-4c1a-91bf-68930847f669/480.jpg?v=1",
             "name": "480.jpg",
             "altText": "Amara Osei"
           },
@@ -134,12 +134,12 @@
             "html": "Amara was a corporate controller for a decade, most recently at Shopify, where she closed the books for 40 subsidiaries. She founded Ledgerline in 2021 after one too many month-ends spent in pivot tables.",
             "value": [
               {
-                "_key": "gevqlNmbuTc7",
+                "_key": "IUH8ew3bAV6l",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "u92LUrFllRpi",
+                    "_key": "MUm3KPEt3PXI",
                     "text": "Amara was a corporate controller for a decade, most recently at Shopify, where she closed the books for 40 subsidiaries. She founded Ledgerline in 2021 after one too many month-ends spent in pivot tables.",
                     "_type": "span",
                     "marks": []
@@ -154,12 +154,12 @@
             "html": "She still reviews every customer&#x27;s first close personally.",
             "value": [
               {
-                "_key": "eiv3ikSo4Fyv",
+                "_key": "gChtgSJpirxH",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "W9jRdyjy4P8e",
+                    "_key": "LyavQu1Erszu",
                     "text": "She still reviews every customer's first close personally.",
                     "_type": "span",
                     "marks": []
@@ -171,8 +171,8 @@
             "format": "portable-text-1"
           },
           "image-b": {
-            "id": "3bf0346f-1631-41d2-af9f-477de75f6cae",
-            "url": "https://cdn.bettercms.ai/media/3bf0346f-1631-41d2-af9f-477de75f6cae/480.jpg?v=1",
+            "id": "3d6366d3-4cd6-4122-92e3-7bb037216c60",
+            "url": "https://cdn.bettercms.ai/media/3d6366d3-4cd6-4122-92e3-7bb037216c60/480.jpg?v=1",
             "name": "480.jpg",
             "altText": ""
           },
@@ -182,12 +182,12 @@
             "html": "Co-founder &amp; CEO",
             "value": [
               {
-                "_key": "h9KKNbLFX4Bp",
+                "_key": "MqP5tCqiuTlb",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "vvvUM9aPtCrY",
+                    "_key": "WdPDUsZGbTNH",
                     "text": "Co-founder & CEO",
                     "_type": "span",
                     "marks": []
@@ -202,29 +202,29 @@
             "html": "Read bio<span class=\"visually-hidden\" data-astro-cid-kctljn26=\"\"> of Amara Osei</span>",
             "value": [
               {
-                "_key": "M6OvuiblcT0h",
+                "_key": "FgZZHwoeTGNu",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "efJ9gUeLSBQC",
+                    "_key": "QqxEr034nTCz",
                     "text": "Read bio",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "6hh8X9YjHBTx",
+                    "_key": "kaIzAK1ujy1J",
                     "text": " of Amara Osei",
                     "_type": "span",
                     "marks": [
-                      "mIMKzyEZwxI1"
+                      "u2UYyet7UDUE"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "mIMKzyEZwxI1",
+                    "_key": "u2UYyet7UDUE",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-kctljn26": ""
@@ -238,18 +238,18 @@
           }
         },
         {
-          "_id": "kkAh8moOIr",
-          "_key": "m1vwr69vl6nb",
+          "_id": "rbyLk6nGJ6",
+          "_key": "m1vie7g2p48i",
           "link": {
             "html": "<p></p>",
             "value": [
               {
-                "_key": "r0vIwFtpTyAo",
+                "_key": "eKuADbrGLmrq",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "TaIJzbAh3Xja",
+                    "_key": "VIA3qcbSFjLs",
                     "text": "",
                     "_type": "span",
                     "marks": []
@@ -264,12 +264,12 @@
             "html": "Co-founder &amp; CTO",
             "value": [
               {
-                "_key": "f8Z5kZC2G19K",
+                "_key": "dewUnX023aKS",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "obr04xTG6EXN",
+                    "_key": "g12latGZp0qg",
                     "text": "Co-founder & CTO",
                     "_type": "span",
                     "marks": []
@@ -281,8 +281,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "93ce4df3-03b4-4c5e-b754-0e941d2c6a51",
-            "url": "https://cdn.bettercms.ai/media/93ce4df3-03b4-4c5e-b754-0e941d2c6a51/480.jpg?v=1",
+            "id": "99276984-14cd-406a-a7a7-810f5387e967",
+            "url": "https://cdn.bettercms.ai/media/99276984-14cd-406a-a7a7-810f5387e967/480.jpg?v=1",
             "name": "480.jpg",
             "altText": "Jonas Lindqvist"
           },
@@ -295,12 +295,12 @@
             "html": "Jonas led payments infrastructure at Klarna and built his first double-entry ledger at nineteen for his parents&#x27; hardware store in Uppsala. He runs Ledgerline&#x27;s engineering team from Stockholm and San Francisco.",
             "value": [
               {
-                "_key": "OTQTIVsWtqNz",
+                "_key": "jKC6ju7PxvI7",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "FTYBUB41bqf6",
+                    "_key": "c1O9Qf7RRXWW",
                     "text": "Jonas led payments infrastructure at Klarna and built his first double-entry ledger at nineteen for his parents' hardware store in Uppsala. He runs Ledgerline's engineering team from Stockholm and San Francisco.",
                     "_type": "span",
                     "marks": []
@@ -315,12 +315,12 @@
             "html": "View LinkedIn profile ↗",
             "value": [
               {
-                "_key": "B4uiP21zXYek",
+                "_key": "uC0uyowmVWc4",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "uwq1l2oKArlJ",
+                    "_key": "FA4Ts9wlI6HL",
                     "text": "View LinkedIn profile ↗",
                     "_type": "span",
                     "marks": []
@@ -332,8 +332,8 @@
             "format": "portable-text-1"
           },
           "image-b": {
-            "id": "b9fcc5a0-4d44-4f1b-b7ab-d33dae5aee1d",
-            "url": "https://cdn.bettercms.ai/media/b9fcc5a0-4d44-4f1b-b7ab-d33dae5aee1d/480.jpg?v=1",
+            "id": "57db661a-9a3f-4efc-8296-5377587e9380",
+            "url": "https://cdn.bettercms.ai/media/57db661a-9a3f-4efc-8296-5377587e9380/480.jpg?v=1",
             "name": "480.jpg",
             "altText": ""
           },
@@ -343,12 +343,12 @@
             "html": "Co-founder &amp; CTO",
             "value": [
               {
-                "_key": "AI0RX7HHAh3l",
+                "_key": "NnaMGf0OykYl",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "t80uYK5X3tlo",
+                    "_key": "yuxzpzoPLm9M",
                     "text": "Co-founder & CTO",
                     "_type": "span",
                     "marks": []
@@ -363,29 +363,29 @@
             "html": "Read bio<span class=\"visually-hidden\" data-astro-cid-kctljn26=\"\"> of Jonas Lindqvist</span>",
             "value": [
               {
-                "_key": "sJ47GTfUWwq4",
+                "_key": "NxFtqkmrS55P",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "kv04rGBHOtHJ",
+                    "_key": "2O2nFa0lHxvI",
                     "text": "Read bio",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "yrsPNxRyzwlk",
+                    "_key": "RpkuHCQvc8Be",
                     "text": " of Jonas Lindqvist",
                     "_type": "span",
                     "marks": [
-                      "IwM5xy3tI7fb"
+                      "yQC3N6H76IBR"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "IwM5xy3tI7fb",
+                    "_key": "yQC3N6H76IBR",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-kctljn26": ""
@@ -399,18 +399,18 @@
           }
         },
         {
-          "_id": "hkhJ5EGDqh",
-          "_key": "mumi4kfavhy",
+          "_id": "nZe7yEi1E8",
+          "_key": "m535vkj4fp9",
           "link": {
             "html": "<p></p>",
             "value": [
               {
-                "_key": "XaXBETzi1hE3",
+                "_key": "qA5MZHe4EZRl",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "V3mBfI95S44f",
+                    "_key": "BBKwHuGR9xGM",
                     "text": "",
                     "_type": "span",
                     "marks": []
@@ -425,12 +425,12 @@
             "html": "Chief Accounting Officer",
             "value": [
               {
-                "_key": "p3HZ1W6c42D7",
+                "_key": "vjuuGhhQ1gR7",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "UF6EmAALauy1",
+                    "_key": "tBBsh2M1UjD0",
                     "text": "Chief Accounting Officer",
                     "_type": "span",
                     "marks": []
@@ -442,8 +442,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "f74d4279-43c8-4cd9-aa37-7fe45b154df3",
-            "url": "https://cdn.bettercms.ai/media/f74d4279-43c8-4cd9-aa37-7fe45b154df3/480.jpg?v=1",
+            "id": "d4f85f04-4959-4399-91c2-c9c04c6aa240",
+            "url": "https://cdn.bettercms.ai/media/d4f85f04-4959-4399-91c2-c9c04c6aa240/480.jpg?v=1",
             "name": "480.jpg",
             "altText": "Priya Raman"
           },
@@ -456,12 +456,12 @@
             "html": "Priya spent nine years at Deloitte auditing high-growth software companies before running finance at Plaid through its Series D. At Ledgerline she owns the accounting logic every customer&#x27;s close depends on.",
             "value": [
               {
-                "_key": "jqGePI7mcbVQ",
+                "_key": "UYTnPa3DLjbh",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "yT63FjNsF7y6",
+                    "_key": "uKxjMQpZDtsd",
                     "text": "Priya spent nine years at Deloitte auditing high-growth software companies before running finance at Plaid through its Series D. At Ledgerline she owns the accounting logic every customer's close depends on.",
                     "_type": "span",
                     "marks": []
@@ -476,12 +476,12 @@
             "html": "View LinkedIn profile ↗",
             "value": [
               {
-                "_key": "zlXPUUmx5pcG",
+                "_key": "l1Gk6WbGtrT0",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "3edhs0fQJMmN",
+                    "_key": "IW6smjI5c8U8",
                     "text": "View LinkedIn profile ↗",
                     "_type": "span",
                     "marks": []
@@ -493,8 +493,8 @@
             "format": "portable-text-1"
           },
           "image-b": {
-            "id": "1670c3e8-04aa-4af5-b3bc-2c0f8e09e016",
-            "url": "https://cdn.bettercms.ai/media/1670c3e8-04aa-4af5-b3bc-2c0f8e09e016/480.jpg?v=1",
+            "id": "d6226dd0-024a-4f8c-943f-70bcec0ae7b1",
+            "url": "https://cdn.bettercms.ai/media/d6226dd0-024a-4f8c-943f-70bcec0ae7b1/480.jpg?v=1",
             "name": "480.jpg",
             "altText": ""
           },
@@ -504,12 +504,12 @@
             "html": "Chief Accounting Officer",
             "value": [
               {
-                "_key": "1ORBZOFSPM4y",
+                "_key": "Xrq35YZ5g7BS",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Eo9WMzV7VLrK",
+                    "_key": "WrBk9w3yYwSP",
                     "text": "Chief Accounting Officer",
                     "_type": "span",
                     "marks": []
@@ -524,29 +524,29 @@
             "html": "Read bio<span class=\"visually-hidden\" data-astro-cid-kctljn26=\"\"> of Priya Raman</span>",
             "value": [
               {
-                "_key": "yoKlhFevRUWP",
+                "_key": "VzP8ADHqDGrQ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "917sHpyikemq",
+                    "_key": "C0o5HZp16nNS",
                     "text": "Read bio",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "xkREwUFJm5Yh",
+                    "_key": "OHkESdtlMYF0",
                     "text": " of Priya Raman",
                     "_type": "span",
                     "marks": [
-                      "prtBB6Pf2RID"
+                      "R1iiecAjxFQL"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "prtBB6Pf2RID",
+                    "_key": "R1iiecAjxFQL",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-kctljn26": ""
@@ -565,12 +565,12 @@
       "html": "Board chair",
       "value": [
         {
-          "_key": "Cpu6Yx7Iaycg",
+          "_key": "rnf6LGcaPuXZ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4oNREGYs9059",
+              "_key": "yLm6GhB65n3E",
               "text": "Board chair",
               "_type": "span",
               "marks": []
@@ -586,12 +586,12 @@
       "html": "<p>View LinkedIn profile ↗</p>",
       "value": [
         {
-          "_key": "TBuxYvvALfaS",
+          "_key": "4pvyLu0rPY4t",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "NeXK2R6SF4Tu",
+              "_key": "F8uCHaP2weUT",
               "text": "View LinkedIn profile ↗",
               "_type": "span",
               "marks": []
@@ -604,8 +604,8 @@
     },
     "cards-heading": "The people behind Ledgerline",
     "cards-image-2": {
-      "id": "b35c5dc1-0efb-411d-915d-30ee34b3eb7b",
-      "url": "https://cdn.bettercms.ai/media/b35c5dc1-0efb-411d-915d-30ee34b3eb7b/480.jpg?v=1",
+      "id": "818f8482-636b-4693-b9f0-7b8663ab34a3",
+      "url": "https://cdn.bettercms.ai/media/818f8482-636b-4693-b9f0-7b8663ab34a3/480.jpg?v=1",
       "name": "480.jpg",
       "altText": "Helen Park"
     },
@@ -619,12 +619,12 @@
       "html": "Board member",
       "value": [
         {
-          "_key": "FRd00WLWb6Dx",
+          "_key": "rooGDH5zLcOy",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "bs87a9swGPej",
+              "_key": "MCAMqKwAUpD9",
               "text": "Board member",
               "_type": "span",
               "marks": []
@@ -644,20 +644,20 @@
       "html": "<p><span class=\"cl-count-num\" data-astro-cid-4rd2rm4v=\"\">6</span> open roles</p>",
       "value": [
         {
-          "_key": "0A7i6g5QgqvA",
+          "_key": "sYNsEvFzXXP5",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ieHtHO7re2LX",
+              "_key": "iCW5BTxFijQm",
               "text": "6",
               "_type": "span",
               "marks": [
-                "gwEWP44Lhkwm"
+                "ISdetUeiAPKD"
               ]
             },
             {
-              "_key": "PzE1otPiKMo4",
+              "_key": "bgCyNVM39TMH",
               "text": " open roles",
               "_type": "span",
               "marks": []
@@ -666,7 +666,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "gwEWP44Lhkwm",
+              "_key": "ISdetUeiAPKD",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-4rd2rm4v": ""
@@ -681,35 +681,35 @@
     "pricing-items": {
       "repeatable": [
         {
-          "_id": "hC_sI_niMH",
-          "_key": "moo8vu7l6pe",
-          "features": {
-            "html": "Foundry Technician (Finishing)<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
+          "_id": "ikdtC-mc_5",
+          "_key": "m1v24s7r6cqt",
+          "text": {
+            "html": "Senior Product Designer<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
             "value": [
               {
-                "_key": "fdfe8qapCB75",
+                "_key": "KBJuoQz33JZf",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "TI8TUU1ekvP7",
-                    "text": "Foundry Technician (Finishing)",
+                    "_key": "3DKCzdLP1wnm",
+                    "text": "Senior Product Designer",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "UXGDjcJEQej4",
+                    "_key": "KzjwF3qWvFiz",
                     "text": "Full-time",
                     "_type": "span",
                     "marks": [
-                      "YP4TT5qDsCxg"
+                      "RWToEtIfGlAZ"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "YP4TT5qDsCxg",
+                    "_key": "RWToEtIfGlAZ",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -723,26 +723,198 @@
           }
         },
         {
-          "_id": "OHelC0AwT2",
-          "_key": "m103a3dvsiwz",
-          "features": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend Foundry, OR",
+          "_id": "JKIBBYPiQl",
+          "_key": "mni8i3iugvi",
+          "text": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend, OR",
             "value": [
               {
-                "_key": "KDHO4cwR2u9N",
+                "_key": "2IDijGgAFq8T",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "JwL2KEdo5fo6",
+                    "_key": "MhfojNYls1kG",
                     "text": "Location: ",
                     "_type": "span",
                     "marks": [
-                      "1wh1bYZpJfHe"
+                      "bTlhexl66L84"
                     ]
                   },
                   {
-                    "_key": "95CoL2UnL9gJ",
+                    "_key": "CbaUKcQuea0M",
+                    "text": "Bend, OR",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "bTlhexl66L84",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "oYu3HqtZI1",
+          "_key": "m1bv7a7cij0g",
+          "text": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>Hybrid",
+            "value": [
+              {
+                "_key": "VD6etR60w3LI",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Mw6WXgQFmjE3",
+                    "text": "Workplace: ",
+                    "_type": "span",
+                    "marks": [
+                      "Wrt5uaSrJnJk"
+                    ]
+                  },
+                  {
+                    "_key": "8QNlf43suB0n",
+                    "text": "Hybrid",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "Wrt5uaSrJnJk",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "_ecA-SWdRM",
+          "_key": "m241hzs4nibz",
+          "text": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$115,000–$135,000 / year",
+            "value": [
+              {
+                "_key": "YkQyJYAoZyti",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "OEI8EAYnX8IK",
+                    "text": "Salary: ",
+                    "_type": "span",
+                    "marks": [
+                      "kXQGCjNJo6fm"
+                    ]
+                  },
+                  {
+                    "_key": "hETYwcX8v6fm",
+                    "text": "$115,000–$135,000 / year",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "kXQGCjNJo6fm",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "pricing-plans": {
+      "repeatable": [
+        {
+          "_id": "lvH5LOWSo7",
+          "_key": "mjxbnlrxps6",
+          "features": {
+            "html": "Foundry Technician (Finishing)<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
+            "value": [
+              {
+                "_key": "PD6OLKfccX8r",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "rYm3mgIEPyvV",
+                    "text": "Foundry Technician (Finishing)",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "ncMFXllMoMmP",
+                    "text": "Full-time",
+                    "_type": "span",
+                    "marks": [
+                      "jJun2v43rijN"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "jJun2v43rijN",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "cl-type"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "NmcYTeAgbo",
+          "_key": "m2ctv8ubwfc6",
+          "features": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend Foundry, OR",
+            "value": [
+              {
+                "_key": "S99CBQ3M3yk7",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "h0PfMnAqNCT9",
+                    "text": "Location: ",
+                    "_type": "span",
+                    "marks": [
+                      "BKv4lXvQYzVh"
+                    ]
+                  },
+                  {
+                    "_key": "SawiLOxWlicy",
                     "text": "Bend Foundry, OR",
                     "_type": "span",
                     "marks": []
@@ -751,7 +923,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "1wh1bYZpJfHe",
+                    "_key": "BKv4lXvQYzVh",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -765,26 +937,26 @@
           }
         },
         {
-          "_id": "RAmUcuOlrI",
-          "_key": "mrqam19l6bt",
+          "_id": "zZtp1JeayD",
+          "_key": "m2f20rtswuzb",
           "features": {
             "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>On-site",
             "value": [
               {
-                "_key": "hsPVRT9N2c90",
+                "_key": "O7URtoIvmzPT",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "blLPfrMoLk4O",
+                    "_key": "wm3uhGcTGm16",
                     "text": "Workplace: ",
                     "_type": "span",
                     "marks": [
-                      "t5Dm8urXTxO6"
+                      "2BiNmYkHsBi0"
                     ]
                   },
                   {
-                    "_key": "Hem2iMa7wmL3",
+                    "_key": "kONB7FgX9U5m",
                     "text": "On-site",
                     "_type": "span",
                     "marks": []
@@ -793,7 +965,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "t5Dm8urXTxO6",
+                    "_key": "2BiNmYkHsBi0",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -807,26 +979,26 @@
           }
         },
         {
-          "_id": "u5rPYTk31z",
-          "_key": "m1xu75d8qebv",
+          "_id": "fDgaC7i_ie",
+          "_key": "mc7mx82pts4",
           "features": {
             "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$52,000–$61,000 / year",
             "value": [
               {
-                "_key": "EvmA3uyjbrL5",
+                "_key": "qk5D4VkaJEET",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "rZ80P3rXwZex",
+                    "_key": "hdC0ZKCxajBn",
                     "text": "Salary: ",
                     "_type": "span",
                     "marks": [
-                      "ExAHqG3kAIWX"
+                      "H0f5GvguTuy4"
                     ]
                   },
                   {
-                    "_key": "jGvbdGdn1avA",
+                    "_key": "v9rBWTbNLj3h",
                     "text": "$52,000–$61,000 / year",
                     "_type": "span",
                     "marks": []
@@ -835,7 +1007,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "ExAHqG3kAIWX",
+                    "_key": "H0f5GvguTuy4",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -854,12 +1026,12 @@
       "html": "<p>See open roles →</p>",
       "value": [
         {
-          "_key": "UJGfilfHylUu",
+          "_key": "wzANN1EIiPkQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "uXTPgBvzDNuz",
+              "_key": "8QphiJPLL6bF",
               "text": "See open roles →",
               "_type": "span",
               "marks": []
@@ -871,8 +1043,8 @@
       "format": "portable-text-1"
     },
     "features-image": {
-      "id": "81089b26-2a68-44a7-a1b2-fdb46c590a40",
-      "url": "https://cdn.bettercms.ai/media/81089b26-2a68-44a7-a1b2-fdb46c590a40/1200.jpg?v=1",
+      "id": "0365fb52-9a58-4ba9-bcdf-8ec974147f87",
+      "url": "https://cdn.bettercms.ai/media/0365fb52-9a58-4ba9-bcdf-8ec974147f87/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Two workers in leather aprons pouring molten iron into sand moulds"
     },
@@ -880,12 +1052,12 @@
       "html": "Five ideas we hire for, argue about and come back to when a decision is hard.",
       "value": [
         {
-          "_key": "jrMdTGOyKFTW",
+          "_key": "RBdweCaPJsKI",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "R7IrUoV63XVD",
+              "_key": "t6dFRyakNMFi",
               "text": "Five ideas we hire for, argue about and come back to when a decision is hard.",
               "_type": "span",
               "marks": []
@@ -899,26 +1071,26 @@
     "features-items": {
       "repeatable": [
         {
-          "_id": "iRAyZ6pq5t",
-          "_key": "m1v9jjxn7vjs",
+          "_id": "W3--5CxC_d",
+          "_key": "m9idiqfytn4",
           "text": "Gear allowance",
           "price": "$600 a year on Caldera gear for you or your family"
         },
         {
-          "_id": "ZNrZ2w__Kt",
-          "_key": "m21pcowx5fx7",
+          "_id": "EqUSN6Cs9i",
+          "_key": "m1qd44eeaj3v",
           "text": "Four-day weeks in summer",
           "price": "June through August, foundry included"
         },
         {
-          "_id": "_CebAso4gK",
-          "_key": "m1hnrlyt80cl",
+          "_id": "BOx8qdTFC6",
+          "_key": "m1cr9waxm319",
           "text": "Fully paid health cover",
           "price": "For you and dependants"
         },
         {
-          "_id": "2ns0ulj5p1",
-          "_key": "mw25ae8d1ey",
+          "_id": "W4HAgi8HbC",
+          "_key": "mnb5s2q9w6b",
           "text": "Two paid camping trips",
           "price": "Product testing counts as work"
         }
@@ -928,12 +1100,12 @@
       "html": "<p>Caldera started in 2017 with one skillet, cast on weekends in a borrowed foundry in Bend. Ana and Luis wanted a pan light enough to carry to camp and tough enough to sit in coals.</p><blockquote>We burned four hundred eggs getting the cooking surface right.<br/><cite data-astro-cid-jzjd37ds=\"\">Ana Vidal, co-founder</cite></blockquote><p>Nine years later we cast every piece in our own foundry, two miles from where the first one was poured.</p><figure><img src=\"https://i.pravatar.cc/192?img=1\" alt=\"Ana Vidal\"></figure><ul class=\"at-founders\"><li><span data-astro-cid-jzjd37ds=\"\"><strong data-astro-cid-jzjd37ds=\"\">Ana Vidal</strong><span data-astro-cid-jzjd37ds=\"\">Co-founder &amp; CEO</span></span></li></ul><figure><img src=\"https://i.pravatar.cc/192?img=12\" alt=\"Luis Ortega\"></figure><ul class=\"at-founders\"><li><span data-astro-cid-jzjd37ds=\"\"><strong data-astro-cid-jzjd37ds=\"\">Luis Ortega</strong><span data-astro-cid-jzjd37ds=\"\">Co-founder &amp; head of workshop</span></span></li></ul>",
       "value": [
         {
-          "_key": "pUzlc3Zd3MmR",
+          "_key": "0HO0WMNryr4K",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "aI5PLn4ygfmT",
+              "_key": "dRgYuWAHI59r",
               "text": "Caldera started in 2017 with one skillet, cast on weekends in a borrowed foundry in Bend. Ana and Luis wanted a pan light enough to carry to camp and tough enough to sit in coals.",
               "_type": "span",
               "marks": []
@@ -942,29 +1114,29 @@
           "markDefs": []
         },
         {
-          "_key": "rWdCZesdfgCN",
+          "_key": "JxyG7l52wwvN",
           "_type": "block",
           "style": "blockquote",
           "children": [
             {
-              "_key": "zbMlNqiMr69N",
+              "_key": "IMhzzRVGN1Ab",
               "text": "We burned four hundred eggs getting the cooking surface right.\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "J6wteewY2LW8",
+              "_key": "IItFJEyBnh6C",
               "text": "Ana Vidal, co-founder",
               "_type": "span",
               "marks": [
-                "i1rBTqFA7tOt"
+                "WjEhDQO60IRC"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "cite",
-              "_key": "i1rBTqFA7tOt",
+              "_key": "WjEhDQO60IRC",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -973,12 +1145,12 @@
           ]
         },
         {
-          "_key": "dZ8ITldRhfku",
+          "_key": "Uvu47i7L6ixZ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "7mtr2cLQjWI5",
+              "_key": "9O3FXrguQeBq",
               "text": "Nine years later we cast every piece in our own foundry, two miles from where the first one was poured.",
               "_type": "span",
               "marks": []
@@ -987,7 +1159,7 @@
           "markDefs": []
         },
         {
-          "_key": "HFjwWTwXrP8s",
+          "_key": "XNiXlRPpbUCt",
           "_type": "bcmsBlock",
           "fields": {
             "alt": "Ana Vidal",
@@ -996,27 +1168,27 @@
           "schemaKey": "builtin:image"
         },
         {
-          "_key": "SyM7UYiLjL6k",
+          "_key": "qYW6gMffNzbV",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "qjF28Cu7K0kE",
+              "_key": "9HEWFaSgUSUz",
               "text": "Ana Vidal",
               "_type": "span",
               "marks": [
-                "DHlXf6D5mZgh",
-                "qluU1cOHDFMF"
+                "onf9K7WW6LlX",
+                "MQX1ZW6ZLyHr"
               ]
             },
             {
-              "_key": "SkH3ghF4cal6",
+              "_key": "WEFDcGhOHhPD",
               "text": "Co-founder & CEO",
               "_type": "span",
               "marks": [
-                "DHlXf6D5mZgh",
-                "zn6xLRakdFfT"
+                "onf9K7WW6LlX",
+                "n61nSCtkBcry"
               ]
             }
           ],
@@ -1024,7 +1196,7 @@
           "markDefs": [
             {
               "tag": "strong",
-              "_key": "qluU1cOHDFMF",
+              "_key": "MQX1ZW6ZLyHr",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -1032,7 +1204,7 @@
             },
             {
               "tag": "span",
-              "_key": "zn6xLRakdFfT",
+              "_key": "n61nSCtkBcry",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -1040,7 +1212,7 @@
             },
             {
               "tag": "span",
-              "_key": "DHlXf6D5mZgh",
+              "_key": "onf9K7WW6LlX",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -1049,7 +1221,7 @@
           ]
         },
         {
-          "_key": "eNVmZLkmnIu2",
+          "_key": "RDJwThINnWwO",
           "_type": "bcmsBlock",
           "fields": {
             "alt": "Luis Ortega",
@@ -1058,27 +1230,27 @@
           "schemaKey": "builtin:image"
         },
         {
-          "_key": "1lN3os6C8cVY",
+          "_key": "K2h97pAv1VOJ",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "rZrLXgLFrheL",
+              "_key": "SG80h05BSe5P",
               "text": "Luis Ortega",
               "_type": "span",
               "marks": [
-                "avOgdp7vD29R",
-                "9k58ckEDhOVe"
+                "SMkpG9SQOm2q",
+                "Yg4zbEzTDLFR"
               ]
             },
             {
-              "_key": "kfP46JOlMOqB",
+              "_key": "Ljp7EZcw4RPJ",
               "text": "Co-founder & head of workshop",
               "_type": "span",
               "marks": [
-                "avOgdp7vD29R",
-                "KV7lBNZeHR5b"
+                "SMkpG9SQOm2q",
+                "0Ik0nsxuCFiV"
               ]
             }
           ],
@@ -1086,7 +1258,7 @@
           "markDefs": [
             {
               "tag": "strong",
-              "_key": "9k58ckEDhOVe",
+              "_key": "Yg4zbEzTDLFR",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -1094,7 +1266,7 @@
             },
             {
               "tag": "span",
-              "_key": "KV7lBNZeHR5b",
+              "_key": "0Ik0nsxuCFiV",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -1102,7 +1274,7 @@
             },
             {
               "tag": "span",
-              "_key": "avOgdp7vD29R",
+              "_key": "SMkpG9SQOm2q",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jzjd37ds": ""
@@ -1118,12 +1290,12 @@
       "html": "<p>Read the warranty →</p>",
       "value": [
         {
-          "_key": "eAHVpIN4NBiI",
+          "_key": "6IRIw3QEh27l",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "mahQeEr29KL1",
+              "_key": "CSnVf39zL1W4",
               "text": "Read the warranty →",
               "_type": "span",
               "marks": []
@@ -1138,12 +1310,12 @@
       "html": "Caldera makes cast iron and carbon steel cookware for cooking outdoors, designed to be repaired and handed down. Founded in 2017 in Bend, Oregon, the company casts and finishes every piece in its own foundry and backs it with a lifetime warranty.",
       "value": [
         {
-          "_key": "zxINQb00H8Ry",
+          "_key": "Woem5a2dEH7i",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "SruI8pv2ikml",
+              "_key": "uHWsTI85pTX4",
               "text": "Caldera makes cast iron and carbon steel cookware for cooking outdoors, designed to be repaired and handed down. Founded in 2017 in Bend, Oregon, the company casts and finishes every piece in its own foundry and backs it with a lifetime warranty.",
               "_type": "span",
               "marks": []
@@ -1157,26 +1329,26 @@
     "presskit-items": {
       "repeatable": [
         {
-          "_id": "ruA1XIS0n9",
-          "_key": "m11kntvp9dgt",
+          "_id": "fVLHbVsV54",
+          "_key": "m25dv4y013yd",
           "term": "Founded",
           "definition": "2017, Bend, Oregon"
         },
         {
-          "_id": "EjjOMD1GcO",
-          "_key": "m1oxfpsi6fj2",
+          "_id": "mUePTDhEuv",
+          "_key": "m26ip7cdkunj",
           "term": "Founders",
           "definition": "Ana Vidal and Luis Ortega"
         },
         {
-          "_id": "7k_pABzt0w",
-          "_key": "m1l9ktgpkra0",
+          "_id": "lwtEcPjPsF",
+          "_key": "mo598c600pa",
           "term": "Team",
           "definition": "40 people"
         },
         {
-          "_id": "MfU0VyrF__",
-          "_key": "m1av8frysow0",
+          "_id": "oHrUlPHKhV",
+          "_key": "mpuh32dhoaj",
           "term": "Made in",
           "definition": "Our own foundry, Bend, Oregon"
         }
@@ -1185,18 +1357,18 @@
     "teamgrid-cards": {
       "repeatable": [
         {
-          "_id": "foxornCv2X",
-          "_key": "mq617r4j9yj",
+          "_id": "uTJhihvAXu",
+          "_key": "m1h5i4t8nvjt",
           "text": {
             "html": "Co-founder &amp; CEO",
             "value": [
               {
-                "_key": "ouwahlJN3gxe",
+                "_key": "jlZiIzyfq5bf",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "6QHUG1gVvuzg",
+                    "_key": "98Lmoeu0fNhM",
                     "text": "Co-founder & CEO",
                     "_type": "span",
                     "marks": []
@@ -1208,8 +1380,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "8d6d39d0-cbb8-4e3c-9791-4aacf2ac4d90",
-            "url": "https://cdn.bettercms.ai/media/8d6d39d0-cbb8-4e3c-9791-4aacf2ac4d90/400.jpg?v=1",
+            "id": "ff1603c5-7cea-4f10-8ed8-5fc9ddb0d104",
+            "url": "https://cdn.bettercms.ai/media/ff1603c5-7cea-4f10-8ed8-5fc9ddb0d104/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Ana Vidal"
           },
@@ -1218,20 +1390,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Leadership</span> · Bend, OR</p>",
             "value": [
               {
-                "_key": "XOotCW9mpY8v",
+                "_key": "i4WlLslQw4SO",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "fZmfbgknPfiO",
+                    "_key": "i5WzSdYhfdhq",
                     "text": "Leadership",
                     "_type": "span",
                     "marks": [
-                      "7w4dIzz5kDxU"
+                      "ZPQHy83yBw1X"
                     ]
                   },
                   {
-                    "_key": "CuMQmjjtfR55",
+                    "_key": "007bQIBIMwGr",
                     "text": " · Bend, OR",
                     "_type": "span",
                     "marks": []
@@ -1240,7 +1412,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "7w4dIzz5kDxU",
+                    "_key": "ZPQHy83yBw1X",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1256,20 +1428,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Has cooked an egg on every pan we&#x27;ve ever cast.</p>",
             "value": [
               {
-                "_key": "TFejxhfIGTMc",
+                "_key": "JwoI3uBch6Em",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "hIZ3q3MqD3cr",
+                    "_key": "4Ser4Gvz57jc",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "eD3QUNzljQzJ"
+                      "wkHOcAaKO8wP"
                     ]
                   },
                   {
-                    "_key": "mGgqe8UbD6En",
+                    "_key": "77xscJU6papl",
                     "text": "Has cooked an egg on every pan we've ever cast.",
                     "_type": "span",
                     "marks": []
@@ -1278,7 +1450,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "eD3QUNzljQzJ",
+                    "_key": "wkHOcAaKO8wP",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1292,18 +1464,18 @@
           }
         },
         {
-          "_id": "59s43TH17J",
-          "_key": "m1eeivvznj7s",
+          "_id": "6tUmBnPFAA",
+          "_key": "m132ila198oz",
           "text": {
             "html": "Co-founder &amp; head of workshop",
             "value": [
               {
-                "_key": "CShwS2C7VsKV",
+                "_key": "Ly5typBwAmOY",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "d73GZcjeZODJ",
+                    "_key": "pFPt40qc72oH",
                     "text": "Co-founder & head of workshop",
                     "_type": "span",
                     "marks": []
@@ -1315,8 +1487,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "f8ad321f-0bb2-4e90-8f02-881392b6eb4b",
-            "url": "https://cdn.bettercms.ai/media/f8ad321f-0bb2-4e90-8f02-881392b6eb4b/400.jpg?v=1",
+            "id": "a2b5c735-087e-4033-b980-1d75c130e1b6",
+            "url": "https://cdn.bettercms.ai/media/a2b5c735-087e-4033-b980-1d75c130e1b6/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Luis Ortega"
           },
@@ -1325,20 +1497,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Workshop</span> · Bend, OR</p>",
             "value": [
               {
-                "_key": "RoxgP2wBRAmm",
+                "_key": "0tenLn71Ia2E",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "whyl9yEUrQgr",
+                    "_key": "d2OfvToU0LLs",
                     "text": "Workshop",
                     "_type": "span",
                     "marks": [
-                      "MOk7vLsFCd5L"
+                      "wzbj3497rt64"
                     ]
                   },
                   {
-                    "_key": "HtdZp2M4QkOx",
+                    "_key": "e6WPlOQdrEuJ",
                     "text": " · Bend, OR",
                     "_type": "span",
                     "marks": []
@@ -1347,7 +1519,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "MOk7vLsFCd5L",
+                    "_key": "wzbj3497rt64",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1363,20 +1535,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Restores 1940s motorcycles on weekends.</p>",
             "value": [
               {
-                "_key": "vvpgdI4lisYy",
+                "_key": "O1xFfZ3FsB5f",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "bVD8SCqmBk5X",
+                    "_key": "pohGH6CRKl1f",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "Ydg8touLE0jM"
+                      "4ZNqiPwodmbz"
                     ]
                   },
                   {
-                    "_key": "SAJnFjOXRZZU",
+                    "_key": "WtfQCIa3LTBj",
                     "text": "Restores 1940s motorcycles on weekends.",
                     "_type": "span",
                     "marks": []
@@ -1385,7 +1557,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "Ydg8touLE0jM",
+                    "_key": "4ZNqiPwodmbz",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1399,18 +1571,18 @@
           }
         },
         {
-          "_id": "xHGVowq6js",
-          "_key": "m22gs7w3sclf",
+          "_id": "mT1xXuns9G",
+          "_key": "m1bp99ii2xfo",
           "text": {
             "html": "Lead caster",
             "value": [
               {
-                "_key": "g4M6qsbYMBEI",
+                "_key": "yVPHGeifPC3R",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "5c2svuRZexyJ",
+                    "_key": "J3utKr6nX62h",
                     "text": "Lead caster",
                     "_type": "span",
                     "marks": []
@@ -1422,8 +1594,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "4185138f-0f60-4fa6-b2e1-778421e4b45d",
-            "url": "https://cdn.bettercms.ai/media/4185138f-0f60-4fa6-b2e1-778421e4b45d/400.jpg?v=1",
+            "id": "483ada9a-5e99-4ae1-a273-6b9af408736e",
+            "url": "https://cdn.bettercms.ai/media/483ada9a-5e99-4ae1-a273-6b9af408736e/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Marisol Chen"
           },
@@ -1432,20 +1604,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Workshop</span> · Bend, OR</p>",
             "value": [
               {
-                "_key": "1MvzkkFMkQ7i",
+                "_key": "lBb66jopiaNC",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "zvEmUJzncR7t",
+                    "_key": "itqS1xniUF6U",
                     "text": "Workshop",
                     "_type": "span",
                     "marks": [
-                      "RYs9WojVMvsN"
+                      "OxmkQl9MCKeH"
                     ]
                   },
                   {
-                    "_key": "EvtFZh1ziKqk",
+                    "_key": "uK2kgNvj25BR",
                     "text": " · Bend, OR",
                     "_type": "span",
                     "marks": []
@@ -1454,7 +1626,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "RYs9WojVMvsN",
+                    "_key": "OxmkQl9MCKeH",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1470,20 +1642,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Can tell iron temperature by colour to within 20°F.</p>",
             "value": [
               {
-                "_key": "SPBuJZReAgn1",
+                "_key": "U005ZtmAOmqi",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "VQeJ33cxLE4h",
+                    "_key": "ZS6AqAALZaRG",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "GT0uCoBlTZSM"
+                      "yhQF6Y3gd5Ad"
                     ]
                   },
                   {
-                    "_key": "5Hfu14eDjKVW",
+                    "_key": "e2FulaaARI7i",
                     "text": "Can tell iron temperature by colour to within 20°F.",
                     "_type": "span",
                     "marks": []
@@ -1492,7 +1664,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "GT0uCoBlTZSM",
+                    "_key": "yhQF6Y3gd5Ad",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1506,18 +1678,18 @@
           }
         },
         {
-          "_id": "gRBXI2xt-p",
-          "_key": "m1tqh9w36rz9",
+          "_id": "mrV6QYCKB4",
+          "_key": "moqd6pu2uac",
           "text": {
             "html": "Finishing technician",
             "value": [
               {
-                "_key": "NiORRERd3bM1",
+                "_key": "lpyZpfZNPKAV",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "ufmD0wmkH7dD",
+                    "_key": "qWdOFvhbZ5ck",
                     "text": "Finishing technician",
                     "_type": "span",
                     "marks": []
@@ -1529,8 +1701,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "282dbdfb-9a51-4672-84ce-f5bb20e3e91b",
-            "url": "https://cdn.bettercms.ai/media/282dbdfb-9a51-4672-84ce-f5bb20e3e91b/400.jpg?v=1",
+            "id": "d61265ea-fc8d-4ab3-a0c0-3dbef8c6daaf",
+            "url": "https://cdn.bettercms.ai/media/d61265ea-fc8d-4ab3-a0c0-3dbef8c6daaf/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Dev Patel"
           },
@@ -1539,20 +1711,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Workshop</span> · Bend, OR</p>",
             "value": [
               {
-                "_key": "5oNds5pgz6NL",
+                "_key": "43qM0UMlw4iX",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "PK9HjZWLhc0H",
+                    "_key": "QYHSQ9H41w7Y",
                     "text": "Workshop",
                     "_type": "span",
                     "marks": [
-                      "Jg6Q5MmEf4Qt"
+                      "lBUCCw3gNZNM"
                     ]
                   },
                   {
-                    "_key": "5RGt2x9pICis",
+                    "_key": "sUUKpZj4I9hg",
                     "text": " · Bend, OR",
                     "_type": "span",
                     "marks": []
@@ -1561,7 +1733,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "Jg6Q5MmEf4Qt",
+                    "_key": "lBUCCw3gNZNM",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1577,20 +1749,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Makes his own carbon steel knives.</p>",
             "value": [
               {
-                "_key": "70ekxFicFTmH",
+                "_key": "q9lSh8pS7pLx",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "cq5XIyEjV6n9",
+                    "_key": "gcq1zneseES1",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "4z5O4bxUGMEo"
+                      "Qt1hN6WTM8ma"
                     ]
                   },
                   {
-                    "_key": "jdGxI8FvUwlM",
+                    "_key": "wXymZ60dNxuR",
                     "text": "Makes his own carbon steel knives.",
                     "_type": "span",
                     "marks": []
@@ -1599,7 +1771,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "4z5O4bxUGMEo",
+                    "_key": "Qt1hN6WTM8ma",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1613,18 +1785,18 @@
           }
         },
         {
-          "_id": "DUzn-FKJ2v",
-          "_key": "m1071sy0lec2",
+          "_id": "TgMI0KmoUB",
+          "_key": "mano5agfv2s",
           "text": {
             "html": "Press &amp; community",
             "value": [
               {
-                "_key": "fMseItdc1Ygu",
+                "_key": "nk8m5hETiQbu",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "a81A87Nuv9Pd",
+                    "_key": "Yx7UFzas1fY9",
                     "text": "Press & community",
                     "_type": "span",
                     "marks": []
@@ -1636,8 +1808,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "5025c30d-d816-4361-bbf1-c723ed16ef4b",
-            "url": "https://cdn.bettercms.ai/media/5025c30d-d816-4361-bbf1-c723ed16ef4b/400.jpg?v=1",
+            "id": "6db8abff-a2bb-4e9c-aba1-f5e1988f6f81",
+            "url": "https://cdn.bettercms.ai/media/6db8abff-a2bb-4e9c-aba1-f5e1988f6f81/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Rosa Lindgren"
           },
@@ -1646,20 +1818,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Marketing</span> · Portland, OR</p>",
             "value": [
               {
-                "_key": "gdum5SbXu2A8",
+                "_key": "7773nY9bcwA9",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "M5ecjjVHoHpz",
+                    "_key": "9doMNBB6TKrz",
                     "text": "Marketing",
                     "_type": "span",
                     "marks": [
-                      "kQBrnXuDITk0"
+                      "JrCjk9YMXFik"
                     ]
                   },
                   {
-                    "_key": "2ILquohC8RgY",
+                    "_key": "fiY2k3aW4hLZ",
                     "text": " · Portland, OR",
                     "_type": "span",
                     "marks": []
@@ -1668,7 +1840,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "kQBrnXuDITk0",
+                    "_key": "JrCjk9YMXFik",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1684,20 +1856,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Ran a food truck for six years.</p>",
             "value": [
               {
-                "_key": "JU0pbzh9Dult",
+                "_key": "PEI3p16wXUeb",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "vIgUkHuaxdxY",
+                    "_key": "NzLZCgHIxufL",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "HwS7xEnPFko4"
+                      "oooTpgijV22e"
                     ]
                   },
                   {
-                    "_key": "7ZtZfczjEh4t",
+                    "_key": "hVpUX9MbMOlV",
                     "text": "Ran a food truck for six years.",
                     "_type": "span",
                     "marks": []
@@ -1706,7 +1878,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "HwS7xEnPFko4",
+                    "_key": "oooTpgijV22e",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1720,18 +1892,18 @@
           }
         },
         {
-          "_id": "ueIPo9tYUu",
-          "_key": "m1nutk93arbm",
+          "_id": "j12i2l55hu",
+          "_key": "m2bhm686lmn4",
           "text": {
             "html": "Product designer",
             "value": [
               {
-                "_key": "ODbVOeVDpGS9",
+                "_key": "NY4Hf1PmvcXx",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "wxg8BFgyA1Pu",
+                    "_key": "oiXxhFaSPzxR",
                     "text": "Product designer",
                     "_type": "span",
                     "marks": []
@@ -1743,8 +1915,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "6c4d1a5e-6335-4be3-9e2c-040f1ea6edb3",
-            "url": "https://cdn.bettercms.ai/media/6c4d1a5e-6335-4be3-9e2c-040f1ea6edb3/400.jpg?v=1",
+            "id": "147c71cb-9927-49c4-bd57-c3672297425c",
+            "url": "https://cdn.bettercms.ai/media/147c71cb-9927-49c4-bd57-c3672297425c/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Kofi Mensah"
           },
@@ -1753,20 +1925,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Design</span> · Bend, OR</p>",
             "value": [
               {
-                "_key": "tXTaV4WKNAKY",
+                "_key": "gESDM7jhXV9r",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "qThLvaSJP3cR",
+                    "_key": "i52nuatUscr5",
                     "text": "Design",
                     "_type": "span",
                     "marks": [
-                      "7yHSUPql0tAN"
+                      "uRvv4VClN7ex"
                     ]
                   },
                   {
-                    "_key": "lLyn21VYmpKR",
+                    "_key": "1wJeRf2bokMO",
                     "text": " · Bend, OR",
                     "_type": "span",
                     "marks": []
@@ -1775,7 +1947,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "7yHSUPql0tAN",
+                    "_key": "uRvv4VClN7ex",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1791,20 +1963,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Sketched the Cable Fold on a napkin at a trailhead.</p>",
             "value": [
               {
-                "_key": "EeeKwEvz8X9E",
+                "_key": "p2VizDxY1VNf",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "SQCxls4gNXRt",
+                    "_key": "8JLSN3ikdIF4",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "KuVdTFi80A3g"
+                      "KO3FMl69weHs"
                     ]
                   },
                   {
-                    "_key": "gADlvLEwWtWi",
+                    "_key": "YPZI9CEpwH5Z",
                     "text": "Sketched the Cable Fold on a napkin at a trailhead.",
                     "_type": "span",
                     "marks": []
@@ -1813,7 +1985,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "KuVdTFi80A3g",
+                    "_key": "KO3FMl69weHs",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1827,18 +1999,18 @@
           }
         },
         {
-          "_id": "OAHF-nNpp1",
-          "_key": "m1hit0h1ccwt",
+          "_id": "nVaTWV_qn5",
+          "_key": "m1emcf77qwbu",
           "text": {
             "html": "Customer care lead",
             "value": [
               {
-                "_key": "gSx92Vm1jswt",
+                "_key": "CeHCGPjIdIPs",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "FKqogTw8a40a",
+                    "_key": "ZAd4ocaYs2Lc",
                     "text": "Customer care lead",
                     "_type": "span",
                     "marks": []
@@ -1850,8 +2022,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "888ef0a8-29d9-4292-b521-f0f658cc23c7",
-            "url": "https://cdn.bettercms.ai/media/888ef0a8-29d9-4292-b521-f0f658cc23c7/400.jpg?v=1",
+            "id": "a094122a-a4a7-40f3-a606-9df8395aebff",
+            "url": "https://cdn.bettercms.ai/media/a094122a-a4a7-40f3-a606-9df8395aebff/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Hana Sato"
           },
@@ -1860,20 +2032,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Customer care</span> · Remote, US</p>",
             "value": [
               {
-                "_key": "KnGi3D4JRW6v",
+                "_key": "bYkEg64mWAya",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "nNB1FIBoXjb6",
+                    "_key": "GsdsQMkpL0Aj",
                     "text": "Customer care",
                     "_type": "span",
                     "marks": [
-                      "devmjVGBfbU4"
+                      "VgeMEa5c0AtS"
                     ]
                   },
                   {
-                    "_key": "D5ELoiDGL3yI",
+                    "_key": "maJCzSU1mGLY",
                     "text": " · Remote, US",
                     "_type": "span",
                     "marks": []
@@ -1882,7 +2054,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "devmjVGBfbU4",
+                    "_key": "VgeMEa5c0AtS",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1898,20 +2070,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Answers about 60 emails a day, all with a recipe tip.</p>",
             "value": [
               {
-                "_key": "BYAXSRSs0dMw",
+                "_key": "WfIlWqsHRXcY",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "OJZia9oDP4Sk",
+                    "_key": "YDOh28m4P8kD",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "khRxRr3JVuIU"
+                      "x6Pno8zlqfWq"
                     ]
                   },
                   {
-                    "_key": "UaseHfdI2Agp",
+                    "_key": "S4JlpPFrZxKP",
                     "text": "Answers about 60 emails a day, all with a recipe tip.",
                     "_type": "span",
                     "marks": []
@@ -1920,7 +2092,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "khRxRr3JVuIU",
+                    "_key": "x6Pno8zlqfWq",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -1934,18 +2106,18 @@
           }
         },
         {
-          "_id": "TOdvJUBvx8",
-          "_key": "m2axw924vj9v",
+          "_id": "rxzQntiatY",
+          "_key": "m9xbq1ak3un",
           "text": {
             "html": "Warehouse &amp; shipping",
             "value": [
               {
-                "_key": "uj72GyfMc3wY",
+                "_key": "tvPnXQW5w03i",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "9rRSVaEnT5Yg",
+                    "_key": "D2vz9CzHVu72",
                     "text": "Warehouse & shipping",
                     "_type": "span",
                     "marks": []
@@ -1957,8 +2129,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "28c36a91-e52e-4c94-9631-6a1e1d78ccb2",
-            "url": "https://cdn.bettercms.ai/media/28c36a91-e52e-4c94-9631-6a1e1d78ccb2/400.jpg?v=1",
+            "id": "5ede04cd-06a3-4aca-a962-f11c31251c9a",
+            "url": "https://cdn.bettercms.ai/media/5ede04cd-06a3-4aca-a962-f11c31251c9a/400.jpg?v=1",
             "name": "400.jpg",
             "altText": "Jake Morrison"
           },
@@ -1967,20 +2139,20 @@
             "html": "<p><span class=\"tgr-dept\" data-astro-cid-uqul3yql=\"\">Customer care</span> · Bend, OR</p>",
             "value": [
               {
-                "_key": "OeXuN8FsLCGu",
+                "_key": "z0ZVQhP4R3EZ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "WaVRHxmHarco",
+                    "_key": "t5F6YdIZrxXZ",
                     "text": "Customer care",
                     "_type": "span",
                     "marks": [
-                      "hofFdHPMeOiI"
+                      "TXGsOyVZtsxw"
                     ]
                   },
                   {
-                    "_key": "zRZE0OQWWwfX",
+                    "_key": "89TKGs5MbJRK",
                     "text": " · Bend, OR",
                     "_type": "span",
                     "marks": []
@@ -1989,7 +2161,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "hofFdHPMeOiI",
+                    "_key": "TXGsOyVZtsxw",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -2005,20 +2177,20 @@
             "html": "<p><span class=\"visually-hidden\" data-astro-cid-uqul3yql=\"\">Fun fact: </span>Packs 400 boxes on a busy day and still ties them with twine.</p>",
             "value": [
               {
-                "_key": "ObW0Vz0dp757",
+                "_key": "qotdyyTwzlpd",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "JWk5nCOEPh2C",
+                    "_key": "Lu2nW3BaxXyk",
                     "text": "Fun fact: ",
                     "_type": "span",
                     "marks": [
-                      "tdI8uxYFdoFH"
+                      "E8C2BvoROjfI"
                     ]
                   },
                   {
-                    "_key": "0VX4CxYzrLdD",
+                    "_key": "Jsc9RpHjk0Ct",
                     "text": "Packs 400 boxes on a busy day and still ties them with twine.",
                     "_type": "span",
                     "marks": []
@@ -2027,7 +2199,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "tdI8uxYFdoFH",
+                    "_key": "E8C2BvoROjfI",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-uqul3yql": ""
@@ -2046,12 +2218,12 @@
       "html": "We cast, finish and ship every pan from Bend, Oregon — and answer your emails from the same building.",
       "value": [
         {
-          "_key": "LoaYPWuu6mv4",
+          "_key": "vnHtbFx0Lk7R",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "69Wj8TirGjBs",
+              "_key": "dKXOUaKolOeh",
               "text": "We cast, finish and ship every pan from Bend, Oregon — and answer your emails from the same building.",
               "_type": "span",
               "marks": []
@@ -2068,12 +2240,12 @@
       "html": "Board chair",
       "value": [
         {
-          "_key": "viUQxW4FuPID",
+          "_key": "dMEJXtZlAdHb",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "GGpa5X3Mwc67",
+              "_key": "jrcQ575NkopJ",
               "text": "Board chair",
               "_type": "span",
               "marks": []
@@ -2101,8 +2273,8 @@
       "altText": ""
     },
     "features2-image": {
-      "id": "e9b9cace-2b70-44e4-90b3-aa8e507e7b6f",
-      "url": "https://cdn.bettercms.ai/media/e9b9cace-2b70-44e4-90b3-aa8e507e7b6f/900.jpg?v=1",
+      "id": "513d6ca4-4f18-46c6-9adc-14847532bdac",
+      "url": "https://cdn.bettercms.ai/media/513d6ca4-4f18-46c6-9adc-14847532bdac/900.jpg?v=1",
       "name": "900.jpg",
       "altText": "A rough, unfinished cast iron skillet on a workbench"
     },
@@ -2110,12 +2282,12 @@
       "html": "We make cookware for people who cook outside, built to be repaired, re-seasoned and handed down.",
       "value": [
         {
-          "_key": "x4k6qXnymTKM",
+          "_key": "7tWjnpfJJp5w",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vmkwEjbf4HvM",
+              "_key": "yR0QfQz9fc38",
               "text": "We make cookware for people who cook outside, built to be repaired, re-seasoned and handed down.",
               "_type": "span",
               "marks": []
@@ -2129,36 +2301,37 @@
     "features2-items": {
       "repeatable": [
         {
-          "_id": "Py7fkbSPJX",
-          "_key": "mzt9zndtt7t",
+          "_id": "FQGEwjQNjB",
+          "_key": "mah0cfjbxpy",
           "term": "Pans in kitchens and camps",
           "definition": "212k"
         },
         {
-          "_id": "SZ4rLFgwZq",
-          "_key": "m1irxbkmb22f",
+          "_id": "dLZ1_j1nQK",
+          "_key": "meouvhgn5w1",
           "term": "People in Bend, Oregon",
           "definition": "40"
         },
         {
-          "_id": "sSee4ne70s",
-          "_key": "m203a3sx6hzy",
+          "_id": "bqszIN9fVg",
+          "_key": "m9e6azuu05z",
           "term": "Scrap rate in 2025",
           "definition": "2.1%"
         }
       ]
     },
     "modal-heading-2": "Helen Park",
+    "modal-link-href": "https://www.linkedin.com/in/amara-osei",
     "modal-paragraph": {
       "html": "Amara was a corporate controller for a decade, most recently at Shopify, where she closed the books for 40 subsidiaries. She founded Ledgerline in 2021 after one too many month-ends spent in pivot tables.",
       "value": [
         {
-          "_key": "Ld7Vp79Y6tnP",
+          "_key": "7USyX1MsvDzs",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "cXttLkyejd83",
+              "_key": "TTSrTWuMu9Nf",
               "text": "Amara was a corporate controller for a decade, most recently at Shopify, where she closed the books for 40 subsidiaries. She founded Ledgerline in 2021 after one too many month-ends spent in pivot tables.",
               "_type": "span",
               "marks": []
@@ -2176,35 +2349,35 @@
     "pricing-items-2": {
       "repeatable": [
         {
-          "_id": "TG03EpSrzS",
-          "_key": "m12zagxdqqlm",
-          "features": {
-            "html": "Caster<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
+          "_id": "HoIrUtM2lv",
+          "_key": "m1e2dn6c217q",
+          "text": {
+            "html": "Customer Care Specialist<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
             "value": [
               {
-                "_key": "qwWfxmURiMI3",
+                "_key": "B9JutJChoFLp",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "OEBl3Nn5P4ge",
-                    "text": "Caster",
+                    "_key": "9ZW9lqfy43f4",
+                    "text": "Customer Care Specialist",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "b6PUOMkd0nx8",
+                    "_key": "UIHPfzBOQB1t",
                     "text": "Full-time",
                     "_type": "span",
                     "marks": [
-                      "IKZPXM6VhbrZ"
+                      "ggOSw1JTm85u"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "IKZPXM6VhbrZ",
+                    "_key": "ggOSw1JTm85u",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2218,27 +2391,27 @@
           }
         },
         {
-          "_id": "J3AQ-YmLAZ",
-          "_key": "m1nr6g7q0e0p",
-          "features": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend Foundry, OR",
+          "_id": "LHmgE7N6bd",
+          "_key": "myafz2tnqfl",
+          "text": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>United States",
             "value": [
               {
-                "_key": "qLGCJ5FC6MuL",
+                "_key": "ZjfDBBV44bUQ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "qNaJEdmdJNdT",
+                    "_key": "8RKWnAxGKdtG",
                     "text": "Location: ",
                     "_type": "span",
                     "marks": [
-                      "1eGeFeAjnCdP"
+                      "BF2k940GpJ1D"
                     ]
                   },
                   {
-                    "_key": "SB1n9NMbDO7G",
-                    "text": "Bend Foundry, OR",
+                    "_key": "EmA2EHR2O0ma",
+                    "text": "United States",
                     "_type": "span",
                     "marks": []
                   }
@@ -2246,7 +2419,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "1eGeFeAjnCdP",
+                    "_key": "BF2k940GpJ1D",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2260,27 +2433,27 @@
           }
         },
         {
-          "_id": "MMoc7vImAL",
-          "_key": "mqkw8wjjd8s",
-          "features": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>On-site",
+          "_id": "Z9z5qsaOag",
+          "_key": "mv4jaqjt373",
+          "text": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>Remote",
             "value": [
               {
-                "_key": "sajrHkDQprgC",
+                "_key": "mwWNjFxhnQUv",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Yumcc4Gbrlvc",
+                    "_key": "A29Pfp3PC5N6",
                     "text": "Workplace: ",
                     "_type": "span",
                     "marks": [
-                      "ntuCY7bwCOsI"
+                      "IhH504pGBTFi"
                     ]
                   },
                   {
-                    "_key": "8sn9OHZQS6t9",
-                    "text": "On-site",
+                    "_key": "H6bpJ4jZqOAL",
+                    "text": "Remote",
                     "_type": "span",
                     "marks": []
                   }
@@ -2288,7 +2461,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "ntuCY7bwCOsI",
+                    "_key": "IhH504pGBTFi",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2302,27 +2475,27 @@
           }
         },
         {
-          "_id": "JTCRmodyuo",
-          "_key": "m1m3q54ncyr0",
-          "features": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$48,000–$56,000 / year",
+          "_id": "6hmu08gjkq",
+          "_key": "m1d4swdl7x35",
+          "text": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$46,000–$52,000 / year",
             "value": [
               {
-                "_key": "ECHaeuPnlopO",
+                "_key": "4VjQdVzHUGvv",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "hYb9PFWSdrLp",
+                    "_key": "gzpDWtJ1zmNY",
                     "text": "Salary: ",
                     "_type": "span",
                     "marks": [
-                      "zfBAKvRJ6zk5"
+                      "v0hiPdxMYlB0"
                     ]
                   },
                   {
-                    "_key": "jbPiuq7lT3RQ",
-                    "text": "$48,000–$56,000 / year",
+                    "_key": "aA3FnNrEQ5bZ",
+                    "text": "$46,000–$52,000 / year",
                     "_type": "span",
                     "marks": []
                   }
@@ -2330,7 +2503,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "zfBAKvRJ6zk5",
+                    "_key": "v0hiPdxMYlB0",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2348,35 +2521,35 @@
     "pricing-items-3": {
       "repeatable": [
         {
-          "_id": "mh_GwEAAjv",
-          "_key": "m1qayhkhlepy",
+          "_id": "dLZOcyQMaS",
+          "_key": "m14ly0yk9y47",
           "text": {
-            "html": "Senior Product Designer<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
+            "html": "Seasonal Care Associate<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Temporary</span>",
             "value": [
               {
-                "_key": "n0ySAq38xhiG",
+                "_key": "0FtMeQryUZm3",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "l7qJl0xj4TSz",
-                    "text": "Senior Product Designer",
+                    "_key": "MU4z3oMtcKMc",
+                    "text": "Seasonal Care Associate",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "u1xSYYC9zMPH",
-                    "text": "Full-time",
+                    "_key": "UXCYnQxLiDK0",
+                    "text": "Temporary",
                     "_type": "span",
                     "marks": [
-                      "thfrETIlNfRW"
+                      "p5gWvOgUDTAQ"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "thfrETIlNfRW",
+                    "_key": "p5gWvOgUDTAQ",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2390,27 +2563,27 @@
           }
         },
         {
-          "_id": "h3Rno7P8Jm",
-          "_key": "m2egy4hlwf57",
+          "_id": "w8jtGD_P9B",
+          "_key": "m1hv96xtz9b6",
           "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend, OR",
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>United States",
             "value": [
               {
-                "_key": "DYUeZmBcjITp",
+                "_key": "fOlHPNWYycvP",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "4Df6qk6l37Q4",
+                    "_key": "rW9wqWzOXEpx",
                     "text": "Location: ",
                     "_type": "span",
                     "marks": [
-                      "BkjKnyjIn10W"
+                      "GxWFQHhdbqRR"
                     ]
                   },
                   {
-                    "_key": "FRafBEDjPbhm",
-                    "text": "Bend, OR",
+                    "_key": "f5rrCxmE5bY2",
+                    "text": "United States",
                     "_type": "span",
                     "marks": []
                   }
@@ -2418,7 +2591,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "BkjKnyjIn10W",
+                    "_key": "GxWFQHhdbqRR",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2432,27 +2605,27 @@
           }
         },
         {
-          "_id": "u3XlkKEhpw",
-          "_key": "m1mwatj7g053",
+          "_id": "Gh57FpD0nO",
+          "_key": "max017xg0fa",
           "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>Hybrid",
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>Remote",
             "value": [
               {
-                "_key": "6XSbkQR83rRi",
+                "_key": "aSF2oQVR9vsN",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "a16EUnqOuiVM",
+                    "_key": "vvzTxlYZtjHk",
                     "text": "Workplace: ",
                     "_type": "span",
                     "marks": [
-                      "DIfevOA8s5mw"
+                      "h2mep9hMKENo"
                     ]
                   },
                   {
-                    "_key": "DdsNy2tXpoXv",
-                    "text": "Hybrid",
+                    "_key": "dMl2gNi0V2fu",
+                    "text": "Remote",
                     "_type": "span",
                     "marks": []
                   }
@@ -2460,7 +2633,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "DIfevOA8s5mw",
+                    "_key": "h2mep9hMKENo",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2474,27 +2647,27 @@
           }
         },
         {
-          "_id": "Bb2DwqrS0V",
-          "_key": "m5rlftugb2i",
+          "_id": "IGJT1oEinq",
+          "_key": "m1x9vksu1jrv",
           "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$115,000–$135,000 / year",
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$24–$27 / hour",
             "value": [
               {
-                "_key": "y9xoBq0t3XG3",
+                "_key": "ounLHFpP0h7B",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "qFrDBH5JBmRZ",
+                    "_key": "XvBMFtm0lD18",
                     "text": "Salary: ",
                     "_type": "span",
                     "marks": [
-                      "6Mt7fTInIUwf"
+                      "Tr2syDzpV2k2"
                     ]
                   },
                   {
-                    "_key": "qJqbaQQUehYh",
-                    "text": "$115,000–$135,000 / year",
+                    "_key": "OcDPpD2q3OdZ",
+                    "text": "$24–$27 / hour",
                     "_type": "span",
                     "marks": []
                   }
@@ -2502,7 +2675,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "6Mt7fTInIUwf",
+                    "_key": "Tr2syDzpV2k2",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2520,379 +2693,35 @@
     "pricing-items-4": {
       "repeatable": [
         {
-          "_id": "eSXXSFa_7g",
-          "_key": "mkdw1lcywsl",
-          "text": {
-            "html": "Customer Care Specialist<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
-            "value": [
-              {
-                "_key": "FFq4gmRslK4r",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "JGED7klYYKSI",
-                    "text": "Customer Care Specialist",
-                    "_type": "span",
-                    "marks": []
-                  },
-                  {
-                    "_key": "tUNUjJ7Tr6Qf",
-                    "text": "Full-time",
-                    "_type": "span",
-                    "marks": [
-                      "eoY4YWiHfwM6"
-                    ]
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "eoY4YWiHfwM6",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "cl-type"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        },
-        {
-          "_id": "hw3gbIS9iK",
-          "_key": "m1wkj6lflarj",
-          "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>United States",
-            "value": [
-              {
-                "_key": "a7LmWEW2DaJE",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "SAR9NRqquP6M",
-                    "text": "Location: ",
-                    "_type": "span",
-                    "marks": [
-                      "8lzOepf0lmp4"
-                    ]
-                  },
-                  {
-                    "_key": "8YVY0kpiuXTe",
-                    "text": "United States",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "8lzOepf0lmp4",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "visually-hidden"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        },
-        {
-          "_id": "kxHXpJHi--",
-          "_key": "m1j9luqpntee",
-          "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>Remote",
-            "value": [
-              {
-                "_key": "O6zCMQmTgPNu",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "Wi6r9kDJPdW4",
-                    "text": "Workplace: ",
-                    "_type": "span",
-                    "marks": [
-                      "m8oiKEcvra7P"
-                    ]
-                  },
-                  {
-                    "_key": "EOsnFUPezGCE",
-                    "text": "Remote",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "m8oiKEcvra7P",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "visually-hidden"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        },
-        {
-          "_id": "2QCcRc-m5i",
-          "_key": "mjzjupdxrny",
-          "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$46,000–$52,000 / year",
-            "value": [
-              {
-                "_key": "HOooj7DPnwbc",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "p2qhheZaoRTn",
-                    "text": "Salary: ",
-                    "_type": "span",
-                    "marks": [
-                      "n55oAbjM34JN"
-                    ]
-                  },
-                  {
-                    "_key": "zHymztGv8G2V",
-                    "text": "$46,000–$52,000 / year",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "n55oAbjM34JN",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "visually-hidden"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        }
-      ]
-    },
-    "pricing-items-5": {
-      "repeatable": [
-        {
-          "_id": "xgvxyCFcfm",
-          "_key": "m9tgtsvkv88",
-          "text": {
-            "html": "Seasonal Care Associate<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Temporary</span>",
-            "value": [
-              {
-                "_key": "3PbdKoLQr6ua",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "uYcFoZxNRg9I",
-                    "text": "Seasonal Care Associate",
-                    "_type": "span",
-                    "marks": []
-                  },
-                  {
-                    "_key": "nrO6x27T7UTa",
-                    "text": "Temporary",
-                    "_type": "span",
-                    "marks": [
-                      "1DrgcbUJzpjt"
-                    ]
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "1DrgcbUJzpjt",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "cl-type"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        },
-        {
-          "_id": "dky09Dtmry",
-          "_key": "m1vbni2uxl60",
-          "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>United States",
-            "value": [
-              {
-                "_key": "jKPhyYbGe29D",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "u6igeTvF0VM2",
-                    "text": "Location: ",
-                    "_type": "span",
-                    "marks": [
-                      "SlzYX2iP1L5V"
-                    ]
-                  },
-                  {
-                    "_key": "xo46Ti0MAgZX",
-                    "text": "United States",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "SlzYX2iP1L5V",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "visually-hidden"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        },
-        {
-          "_id": "GZ-Bnvccng",
-          "_key": "m1w1q02qsbm4",
-          "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>Remote",
-            "value": [
-              {
-                "_key": "DCewFIam3XYv",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "Z6kqHDwczGXM",
-                    "text": "Workplace: ",
-                    "_type": "span",
-                    "marks": [
-                      "8PdRx3pZtrFl"
-                    ]
-                  },
-                  {
-                    "_key": "XMqssgt1ZEN4",
-                    "text": "Remote",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "8PdRx3pZtrFl",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "visually-hidden"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        },
-        {
-          "_id": "YNYZEfxlEV",
-          "_key": "mgq8bzmgqli",
-          "text": {
-            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$24–$27 / hour",
-            "value": [
-              {
-                "_key": "Qp3E3KDFiinr",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "BtmJ3BMJMOhE",
-                    "text": "Salary: ",
-                    "_type": "span",
-                    "marks": [
-                      "cHm7i3BFFDRZ"
-                    ]
-                  },
-                  {
-                    "_key": "e5ba406gXom8",
-                    "text": "$24–$27 / hour",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": [
-                  {
-                    "tag": "span",
-                    "_key": "cHm7i3BFFDRZ",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-4rd2rm4v": ""
-                    },
-                    "className": "visually-hidden"
-                  }
-                ]
-              }
-            ],
-            "format": "portable-text-1"
-          }
-        }
-      ]
-    },
-    "pricing-items-6": {
-      "repeatable": [
-        {
-          "_id": "-58DDyg-1k",
-          "_key": "m1yf3dojolg9",
+          "_id": "lNdmMq2CD-",
+          "_key": "m1wvqiunnpei",
           "text": {
             "html": "Warehouse Lead<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
             "value": [
               {
-                "_key": "Qy0iR2LczGcC",
+                "_key": "LNMi9nsIQfSz",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "lLJCdhLpy1p8",
+                    "_key": "Q6lZV9WsEyg9",
                     "text": "Warehouse Lead",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "3pzU87ok6oeH",
+                    "_key": "wXJx7aMj7eZ8",
                     "text": "Full-time",
                     "_type": "span",
                     "marks": [
-                      "nEV45EBy7HFH"
+                      "4E6bOHEjOUfG"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "nEV45EBy7HFH",
+                    "_key": "4E6bOHEjOUfG",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2906,26 +2735,26 @@
           }
         },
         {
-          "_id": "x0koY0S0_w",
-          "_key": "m2goc7gium1u",
+          "_id": "yVvi7-Rn9a",
+          "_key": "mf8pa3vb0tt",
           "text": {
             "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend Warehouse, OR",
             "value": [
               {
-                "_key": "SIWXIiFDibUR",
+                "_key": "TGmRxxxTwrBF",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "AxoGaXMzfql8",
+                    "_key": "kguhjP5xqJ3i",
                     "text": "Location: ",
                     "_type": "span",
                     "marks": [
-                      "ot07Mr3CnROO"
+                      "44X0ldlLRFw8"
                     ]
                   },
                   {
-                    "_key": "R5fVxg16YIs2",
+                    "_key": "ZR85VCkxDKLC",
                     "text": "Bend Warehouse, OR",
                     "_type": "span",
                     "marks": []
@@ -2934,7 +2763,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "ot07Mr3CnROO",
+                    "_key": "44X0ldlLRFw8",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2948,26 +2777,26 @@
           }
         },
         {
-          "_id": "R4WoT0YMDu",
-          "_key": "m1snxvotfj2y",
+          "_id": "eYUKYns-5A",
+          "_key": "mxwjugnir58",
           "text": {
             "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>On-site",
             "value": [
               {
-                "_key": "ur0D3YXtBeyg",
+                "_key": "5boF0kULWEEl",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "w9yefvvxmaKg",
+                    "_key": "nBjC6mrdLNFT",
                     "text": "Workplace: ",
                     "_type": "span",
                     "marks": [
-                      "55lveGTwXyO4"
+                      "Q5eL1Ek0gj7J"
                     ]
                   },
                   {
-                    "_key": "SCciqneW28V9",
+                    "_key": "gi9OtxJXMMVQ",
                     "text": "On-site",
                     "_type": "span",
                     "marks": []
@@ -2976,7 +2805,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "55lveGTwXyO4",
+                    "_key": "Q5eL1Ek0gj7J",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -2990,26 +2819,26 @@
           }
         },
         {
-          "_id": "8k3JcKeOft",
-          "_key": "mtxk7r022e1",
+          "_id": "_sn8yqkV5o",
+          "_key": "m1eyptu0be6c",
           "text": {
             "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$27–$31 / hour",
             "value": [
               {
-                "_key": "5WlcfuRBkaf3",
+                "_key": "vyD2RYXyKZ7R",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "IaDjM3wD4WZt",
+                    "_key": "t78dcHaF9Ai3",
                     "text": "Salary: ",
                     "_type": "span",
                     "marks": [
-                      "Dx9DSuVCqKUo"
+                      "ktwatvZwlNk4"
                     ]
                   },
                   {
-                    "_key": "qi8UqV8pgrTS",
+                    "_key": "YF62cJgwi4Tz",
                     "text": "$27–$31 / hour",
                     "_type": "span",
                     "marks": []
@@ -3018,7 +2847,179 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "Dx9DSuVCqKUo",
+                    "_key": "ktwatvZwlNk4",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "pricing-plans-2": {
+      "repeatable": [
+        {
+          "_id": "eAShrgSVl_",
+          "_key": "m5gwomm0b53",
+          "features": {
+            "html": "Caster<span class=\"cl-type\" data-astro-cid-4rd2rm4v=\"\">Full-time</span>",
+            "value": [
+              {
+                "_key": "82CjXUWvPnOQ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "br4oyc88TJ2o",
+                    "text": "Caster",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "SdipYzDC9esN",
+                    "text": "Full-time",
+                    "_type": "span",
+                    "marks": [
+                      "zMrqCUzZT5lk"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "zMrqCUzZT5lk",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "cl-type"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "h5wMzzzT-1",
+          "_key": "moaq716gb25",
+          "features": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Location: </span>Bend Foundry, OR",
+            "value": [
+              {
+                "_key": "dFuV5Q3jJJl4",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "N59cRM84NUHA",
+                    "text": "Location: ",
+                    "_type": "span",
+                    "marks": [
+                      "OndigVjHFxgg"
+                    ]
+                  },
+                  {
+                    "_key": "llkWnyKthhQA",
+                    "text": "Bend Foundry, OR",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "OndigVjHFxgg",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "QrzHVx6Zdq",
+          "_key": "mk90wilmuur",
+          "features": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Workplace: </span>On-site",
+            "value": [
+              {
+                "_key": "ra1Q28aJ61Uj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "z37MzJHufDlb",
+                    "text": "Workplace: ",
+                    "_type": "span",
+                    "marks": [
+                      "xkQbtnYXTAzQ"
+                    ]
+                  },
+                  {
+                    "_key": "q7jj6Bcn6rVt",
+                    "text": "On-site",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "xkQbtnYXTAzQ",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-4rd2rm4v": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "GoEiAJCS0i",
+          "_key": "m1v59vumnes0",
+          "features": {
+            "html": "<span class=\"visually-hidden\" data-astro-cid-4rd2rm4v=\"\">Salary: </span>$48,000–$56,000 / year",
+            "value": [
+              {
+                "_key": "sjonHhCFchm5",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "q1Kxjy43lz4L",
+                    "text": "Salary: ",
+                    "_type": "span",
+                    "marks": [
+                      "0BbnbpmaaYNQ"
+                    ]
+                  },
+                  {
+                    "_key": "omllVJ1bRQ6E",
+                    "text": "$48,000–$56,000 / year",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "0BbnbpmaaYNQ",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-4rd2rm4v": ""
@@ -3038,14 +3039,14 @@
     "features-eyebrow": "How we work",
     "features-heading": "Made to be handed down",
     "features-image-2": {
-      "id": "c3dc1ab4-7f53-4c6d-9b80-2ee72c8ad4f2",
-      "url": "https://cdn.bettercms.ai/media/c3dc1ab4-7f53-4c6d-9b80-2ee72c8ad4f2/1200.jpg?v=1",
+      "id": "8f0e0a7f-007e-4c78-a67d-e39fb21a9875",
+      "url": "https://cdn.bettercms.ai/media/8f0e0a7f-007e-4c78-a67d-e39fb21a9875/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "The Caldera team around a campfire testing skillets at dusk"
     },
     "features-image-3": {
-      "id": "4c96b6dd-5e6a-4db0-99df-c5af6eb05344",
-      "url": "https://cdn.bettercms.ai/media/4c96b6dd-5e6a-4db0-99df-c5af6eb05344/1200.jpg?v=1",
+      "id": "c0ac2101-32fd-4947-812e-0abccb872119",
+      "url": "https://cdn.bettercms.ai/media/c0ac2101-32fd-4947-812e-0abccb872119/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "A customer care rep on the phone at a desk stacked with skillets"
     },
@@ -3056,12 +3057,12 @@
       "html": "<p>Cable Fold Grill →</p>",
       "value": [
         {
-          "_key": "l9lXbZCPfZKE",
+          "_key": "c9VbTPyMq3kE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tt2vr0wOva1J",
+              "_key": "D5kx4EJIEOId",
               "text": "Cable Fold Grill →",
               "_type": "span",
               "marks": []
@@ -3081,12 +3082,12 @@
       "html": "Board member",
       "value": [
         {
-          "_key": "BZNhTGsvIeKo",
+          "_key": "6CEwdApa0Xah",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "pBjMeU2Z6q72",
+              "_key": "PWyWsZcLz921",
               "text": "Board member",
               "_type": "span",
               "marks": []
@@ -3101,12 +3102,12 @@
       "html": "General Partner, Foundry Ventures",
       "value": [
         {
-          "_key": "QvPCohhDdRZ5",
+          "_key": "V5d44Pc2V7hl",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "9ANDhPzpjnT6",
+              "_key": "gncmIaLPMr7r",
               "text": "General Partner, Foundry Ventures",
               "_type": "span",
               "marks": []
@@ -3120,8 +3121,8 @@
     "features2-eyebrow": "Our story",
     "features2-heading": "One skillet, a borrowed foundry and a lot of burnt eggs",
     "features2-image-2": {
-      "id": "b4effa29-630b-4ad9-9920-3171c18c2c54",
-      "url": "https://cdn.bettercms.ai/media/b4effa29-630b-4ad9-9920-3171c18c2c54/900.jpg?v=1",
+      "id": "5fba774a-eb2f-4edf-9d62-16d359472048",
+      "url": "https://cdn.bettercms.ai/media/5fba774a-eb2f-4edf-9d62-16d359472048/900.jpg?v=1",
       "name": "900.jpg",
       "altText": "The Cable Fold grate unfolded over a campfire"
     },
@@ -3130,12 +3131,12 @@
       "html": "General Partner, Foundry Ventures",
       "value": [
         {
-          "_key": "Rc2dctnzg9oz",
+          "_key": "RDUr0Qr5V14j",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "VJBgaCMeXXU3",
+              "_key": "uVGMusEFGiEe",
               "text": "General Partner, Foundry Ventures",
               "_type": "span",
               "marks": []
@@ -3150,12 +3151,12 @@
       "html": "Helen invests in financial infrastructure at Foundry Ventures and led Ledgerline&#x27;s Series A. Before investing she was VP of Finance at Gusto.",
       "value": [
         {
-          "_key": "escjgzvDq0As",
+          "_key": "r5OJyROcyq25",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wIgIbbsVipCT",
+              "_key": "jHUnEnsC9t5p",
               "text": "Helen invests in financial infrastructure at Foundry Ventures and led Ledgerline's Series A. Before investing she was VP of Finance at Gusto.",
               "_type": "span",
               "marks": []
@@ -3172,29 +3173,29 @@
       "html": "Read bio<span class=\"visually-hidden\" data-astro-cid-kctljn26=\"\"> of Amara Osei</span>",
       "value": [
         {
-          "_key": "1fLolisamFiX",
+          "_key": "gvw2YsLXnXyJ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "e7rEOAClRAcf",
+              "_key": "v2ooI97ss4R2",
               "text": "Read bio",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "UmiVwUnGPxej",
+              "_key": "N2JxBqyQCYov",
               "text": " of Amara Osei",
               "_type": "span",
               "marks": [
-                "S533K6P2vV7y"
+                "wKOEHdKMvmBg"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "S533K6P2vV7y",
+              "_key": "wKOEHdKMvmBg",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-kctljn26": ""
@@ -3214,12 +3215,12 @@
       "html": "We design for repair first. A pan that can be re-seasoned beats one that can&#x27;t be scratched.",
       "value": [
         {
-          "_key": "UNaGokGFmieK",
+          "_key": "Dk2ihhFB42ta",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "JjQxSni6DgvT",
+              "_key": "rA3Ptyvca5tv",
               "text": "We design for repair first. A pan that can be re-seasoned beats one that can't be scratched.",
               "_type": "span",
               "marks": []
@@ -3234,12 +3235,12 @@
       "html": "<p><strong>Rosa Lindgren</strong><br/><a href=\"mailto:press@caldera.co\">press@caldera.co</a></p>",
       "value": [
         {
-          "_key": "Go0cTRGYp3ko",
+          "_key": "4Fc4M2yJTY8Q",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LJc9uSuX3Hxg",
+              "_key": "FhCDpCtokfHY",
               "text": "Rosa Lindgren",
               "_type": "span",
               "marks": [
@@ -3247,23 +3248,23 @@
               ]
             },
             {
-              "_key": "byEs9i3mTM2V",
+              "_key": "bKgo1xodvQ2F",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "ubj4wCJbiRpC",
+              "_key": "8eM1vL6JPO9X",
               "text": "press@caldera.co",
               "_type": "span",
               "marks": [
-                "qMssxYrvzDvq"
+                "OL5vuMo44i8Z"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "qMssxYrvzDvq",
+              "_key": "OL5vuMo44i8Z",
               "href": "mailto:press@caldera.co",
               "_type": "link"
             }
@@ -3273,17 +3274,19 @@
       "format": "portable-text-1"
     },
     "pricing-subheading": "Workshop",
+    "teamgrid-link-href": "/careers",
     "features-subheading": "Fix it, don't replace it",
+    "features2-link-href": "/legal/warranty-returns",
     "features2-paragraph": {
       "html": "Poured on a Saturday in a borrowed foundry. It cracked. The second one didn&#x27;t.",
       "value": [
         {
-          "_key": "sHAmqmuPvsRo",
+          "_key": "P6HKP8uIoq23",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "G4juuaJ8jQK5",
+              "_key": "XZRN7r0y1Igw",
               "text": "Poured on a Saturday in a borrowed foundry. It cracked. The second one didn't.",
               "_type": "span",
               "marks": []
@@ -3299,12 +3302,12 @@
       "html": "We hire slowly and keep people for a long time. Every role below is open today.",
       "value": [
         {
-          "_key": "zMz1OeM8eTBO",
+          "_key": "t5BXKKvzqIix",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "EfcPuO9FvWQU",
+              "_key": "H2REXiXg5aNr",
               "text": "We hire slowly and keep people for a long time. Every role below is open today.",
               "_type": "span",
               "marks": []
@@ -3325,29 +3328,29 @@
       "html": "Read bio<span class=\"visually-hidden\" data-astro-cid-kctljn26=\"\"> of Helen Park</span>",
       "value": [
         {
-          "_key": "8OUbWSfr1nRk",
+          "_key": "dXqtt0ih4dfK",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "oZXzj6LcwZ2a",
+              "_key": "YnEW6fKYrmpb",
               "text": "Read bio",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "waDyMutpE5mg",
+              "_key": "S05ZqBJd1xm0",
               "text": " of Helen Park",
               "_type": "span",
               "marks": [
-                "8kckUCtdOdFP"
+                "EabywYPd3cOA"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "8kckUCtdOdFP",
+              "_key": "EabywYPd3cOA",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-kctljn26": ""
@@ -3363,12 +3366,12 @@
       "html": "<p>In practice: In 2025 we re-seasoned 3,100 customer pans for free instead of selling replacements.</p>",
       "value": [
         {
-          "_key": "fqP04K79siX3",
+          "_key": "RiR6ztklPJ1y",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "THkNLSfolUCy",
+              "_key": "fR4Nb97LZI4S",
               "text": "In practice: In 2025 we re-seasoned 3,100 customer pans for free instead of selling replacements.",
               "_type": "span",
               "marks": []
@@ -3383,12 +3386,12 @@
       "html": "Nothing ships until the team has cooked with it for a month, outdoors and at home.",
       "value": [
         {
-          "_key": "cSMDyEMP829W",
+          "_key": "V1yLRaQR9O12",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "m1KIM5xcZV0Q",
+              "_key": "Q6aqZdC8MupK",
               "text": "Nothing ships until the team has cooked with it for a month, outdoors and at home.",
               "_type": "span",
               "marks": []
@@ -3403,12 +3406,12 @@
       "html": "<p>In practice: The Cable Fold grate went through eleven prototypes and two camping trips.</p>",
       "value": [
         {
-          "_key": "VVKLUQxpj9qe",
+          "_key": "u070Z7JMmFI7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "5fP4gRQShmiy",
+              "_key": "otVF7rXYBTPZ",
               "text": "In practice: The Cable Fold grate went through eleven prototypes and two camping trips.",
               "_type": "span",
               "marks": []
@@ -3423,12 +3426,12 @@
       "html": "Customer care replies within a day, in plain words, from someone who&#x27;s used the pan.",
       "value": [
         {
-          "_key": "P0humMJDcFSw",
+          "_key": "US84yaofw6Rx",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "MjlS8RnhaEuV",
+              "_key": "QYCv7Sy8skrZ",
               "text": "Customer care replies within a day, in plain words, from someone who's used the pan.",
               "_type": "span",
               "marks": []
@@ -3443,12 +3446,12 @@
       "html": "Every year we cut scrap iron, packaging and shipping miles — and publish the numbers.",
       "value": [
         {
-          "_key": "GJXQ2N8PlaPU",
+          "_key": "iwdRehoykqFh",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "H8JnCnK3jhI8",
+              "_key": "eys1PZ9JQWTh",
               "text": "Every year we cut scrap iron, packaging and shipping miles — and publish the numbers.",
               "_type": "span",
               "marks": []
@@ -3463,12 +3466,12 @@
       "html": "<p>In practice: Our 2025 scrap rate was 2.1%, down from 4.8%.</p>",
       "value": [
         {
-          "_key": "knPjWLPzpT8B",
+          "_key": "3hQT2IX6eRRj",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "D5d8jb7CqDlu",
+              "_key": "PsQZSK3x1jlm",
               "text": "In practice: Our 2025 scrap rate was 2.1%, down from 4.8%.",
               "_type": "span",
               "marks": []
@@ -3488,16 +3491,17 @@
     "features-subheading-3": "Answer like a neighbour",
     "features-subheading-4": "Waste less than we did last year",
     "features-subheading-5": "Perks",
+    "features2-link-2-href": "/products/cable-fold",
     "features2-paragraph-2": {
       "html": "A 6,000 sq ft building on Empire Avenue and our first four hires.",
       "value": [
         {
-          "_key": "N4RS1jYyW31q",
+          "_key": "p5T3EZL0OoDQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ByipYrCBDFi7",
+              "_key": "WIaz9uQNuUH7",
               "text": "A 6,000 sq ft building on Empire Avenue and our first four hires.",
               "_type": "span",
               "marks": []
@@ -3512,12 +3516,12 @@
       "html": "Every pan, forever. We replaced 31 in the first year.",
       "value": [
         {
-          "_key": "rfS7ZOJBpvNv",
+          "_key": "nKYC1H6GMUI1",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "EVZuV4DJTBgC",
+              "_key": "8ymnbfqmB3Wn",
               "text": "Every pan, forever. We replaced 31 in the first year.",
               "_type": "span",
               "marks": []
@@ -3532,12 +3536,12 @@
       "html": "Eleven prototypes later, our first piece built for the fire itself.",
       "value": [
         {
-          "_key": "6bMOgzXQhe0q",
+          "_key": "qrSC7oF3uCdt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YqwV6yjp8zIT",
+              "_key": "QSoiNWlI1uWJ",
               "text": "Eleven prototypes later, our first piece built for the fire itself.",
               "_type": "span",
               "marks": []

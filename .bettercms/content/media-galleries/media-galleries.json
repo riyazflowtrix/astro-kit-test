@@ -1,85 +1,19 @@
 {
-  "id": "0052b1b8-6eae-4454-80ce-87a906b79e73",
+  "id": "4527760e-4568-43f8-ace0-e7572184b4bc",
   "model": "media-galleries",
   "slug": "media-galleries",
   "locale": null,
   "data": {
-    "faq-image": {
-      "id": "70b4cfcf-d1c0-4efe-9bbd-3188dd1abb87",
-      "url": "https://cdn.bettercms.ai/media/70b4cfcf-d1c0-4efe-9bbd-3188dd1abb87/1250.jpg?v=1",
-      "name": "1250.jpg",
-      "altText": "A tailgate camp kitchen with a Dutch oven, folding grill, skillet and kettle"
-    },
-    "faq-items": {
-      "repeatable": [
-        {
-          "_id": "n0-SuZC11C",
-          "_key": "m1oq9c3jdkmz",
-          "image": {
-            "id": "e2b26da0-3f52-4eac-afea-8a47791e0930",
-            "url": "https://cdn.bettercms.ai/media/e2b26da0-3f52-4eac-afea-8a47791e0930/240.jpg?v=1",
-            "name": "240.jpg",
-            "altText": "Ember Dutch Oven"
-          },
-          "answer": 189,
-          "button": {
-            "href": "/products/ember-dutch-oven",
-            "label": "Ember Dutch Oven"
-          }
-        },
-        {
-          "_id": "woJ1GNL1UN",
-          "_key": "m1gi7pxrjuk",
-          "image": {
-            "id": "350f99bf-573a-434e-97bc-c12b2a8199f1",
-            "url": "https://cdn.bettercms.ai/media/350f99bf-573a-434e-97bc-c12b2a8199f1/240.jpg?v=1",
-            "name": "240.jpg",
-            "altText": "Cable Fold Grill"
-          },
-          "answer": 149,
-          "button": {
-            "href": "/products/cable-fold-grill",
-            "label": "Cable Fold Grill"
-          }
-        },
-        {
-          "_id": "tAev0b6qAR",
-          "_key": "mq4yqkrhamb",
-          "image": {
-            "id": "455ee351-8f11-43eb-933b-235f18319a7c",
-            "url": "https://cdn.bettercms.ai/media/455ee351-8f11-43eb-933b-235f18319a7c/240.jpg?v=1",
-            "name": "240.jpg",
-            "altText": "Ridge Skillet 10 inch"
-          },
-          "answer": 95,
-          "button": {
-            "href": "/products/ridge-skillet",
-            "label": "Ridge Skillet 10 inch"
-          }
-        }
-      ]
-    },
-    "faq-answer": "Cook at hip height",
-    "faq-button": {
-      "href": "/journal/tailgate-kitchen",
-      "label": "Set up a tailgate kitchen →"
-    },
-    "tabs-image": {
-      "id": "e132f0b3-d9f3-4ba1-a9bc-e08e6de8d929",
-      "url": "https://cdn.bettercms.ai/media/e132f0b3-d9f3-4ba1-a9bc-e08e6de8d929/1067.jpg?v=1",
-      "name": "1067.jpg",
-      "altText": "The same kitchen opened to the rafters with white oak and a skylight"
-    },
     "tabs-intro": {
       "html": "Drag the handle to compare.",
       "value": [
         {
-          "_key": "oYvF0hX5XSbL",
+          "_key": "V8D1GHwey9Vv",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "UdxxQEolXZmX",
+              "_key": "oFaNFFNALiEB",
               "text": "Drag the handle to compare.",
               "_type": "span",
               "marks": []
@@ -93,83 +27,43 @@
     "tabs-items": {
       "repeatable": [
         {
-          "_id": "bVrvysMojv",
-          "_key": "m146niw82fsq",
-          "text": "Before",
+          "_id": "AHFT7DzQTf",
+          "_key": "m1juk46v6ffq",
+          "text": "",
           "image": {
-            "id": "a094fae6-945d-4e50-a37e-0c509cf06a39",
-            "url": "https://cdn.bettercms.ai/media/a094fae6-945d-4e50-a37e-0c509cf06a39/1067.jpg?v=1",
+            "id": "e2e06d5e-6613-461e-821f-9db3ff5de1da",
+            "url": "https://cdn.bettercms.ai/media/e2e06d5e-6613-461e-821f-9db3ff5de1da/1067.jpg?v=1",
             "name": "1067.jpg",
-            "altText": "Living room with polished concrete and a wide picture window"
+            "altText": "The same kitchen opened to the rafters with white oak and a skylight"
           },
-          "text-b": "After",
-          "text-c": "Photo: Lina Okafor",
+          "number": "1987",
           "caption": {
-            "html": "",
+            "html": "We removed the dropped ceiling and found the original fir rafters. <span class=\"credit\" data-astro-cid-gudy5m4q=\"\">Photo: Lina Okafor</span>",
             "value": [
               {
-                "_key": "GJJWVRv0Ajzw",
+                "_key": "mjmeil7BkT1w",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "3sH8yILAZxNC",
-                    "text": "",
-                    "_type": "span",
-                    "marks": []
-                  }
-                ],
-                "markDefs": []
-              }
-            ],
-            "format": "portable-text-1"
-          },
-          "image-b": {
-            "id": "7756029b-6f90-4fb3-a8bd-580e6518e013",
-            "url": "https://cdn.bettercms.ai/media/7756029b-6f90-4fb3-a8bd-580e6518e013/1067.jpg?v=1",
-            "name": "1067.jpg",
-            "altText": "Living room with carpet and a small window"
-          }
-        },
-        {
-          "_id": "r6HALh0k_x",
-          "_key": "mau7e73u01b",
-          "text": "Before",
-          "image": {
-            "id": "48741c3a-cea0-4aca-99d0-b2ede877a8fc",
-            "url": "https://cdn.bettercms.ai/media/48741c3a-cea0-4aca-99d0-b2ede877a8fc/1067.jpg?v=1",
-            "name": "1067.jpg",
-            "altText": "The same house clad in charred cedar"
-          },
-          "text-b": "After",
-          "text-c": "",
-          "caption": {
-            "html": "Shou sugi ban cedar over the original frame. <span class=\"credit\" data-astro-cid-gudy5m4q=\"\">Photo: Halden Studio</span>",
-            "value": [
-              {
-                "_key": "qabTK7FCm5cI",
-                "_type": "block",
-                "style": "normal",
-                "children": [
-                  {
-                    "_key": "4LXugDoky6al",
-                    "text": "Shou sugi ban cedar over the original frame. ",
+                    "_key": "v3HjTUrEx6nw",
+                    "text": "We removed the dropped ceiling and found the original fir rafters. ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "06biJO6a8kNy",
-                    "text": "Photo: Halden Studio",
+                    "_key": "7TQUEaNsHWMR",
+                    "text": "Photo: Lina Okafor",
                     "_type": "span",
                     "marks": [
-                      "j4n7lHKJipfU"
+                      "8HLijADojKTU"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "j4n7lHKJipfU",
+                    "_key": "8HLijADojKTU",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-gudy5m4q": ""
@@ -182,27 +76,122 @@
             "format": "portable-text-1"
           },
           "image-b": {
-            "id": "57a0eacf-9d49-497e-bf64-cbb44286ee7c",
-            "url": "https://cdn.bettercms.ai/media/57a0eacf-9d49-497e-bf64-cbb44286ee7c/1067.jpg?v=1",
+            "id": "24ea7cba-d47b-4ce8-8453-411d149e88db",
+            "url": "https://cdn.bettercms.ai/media/24ea7cba-d47b-4ce8-8453-411d149e88db/1067.jpg?v=1",
+            "name": "1067.jpg",
+            "altText": "Dated kitchen with oak cabinets and a dropped ceiling"
+          },
+          "number-b": "2025"
+        },
+        {
+          "_id": "h0bjcrkdLX",
+          "_key": "mifmf7u6avq",
+          "text": "Photo: Lina Okafor",
+          "image": {
+            "id": "85354e32-45e4-49e4-a107-75b418771f95",
+            "url": "https://cdn.bettercms.ai/media/85354e32-45e4-49e4-a107-75b418771f95/1067.jpg?v=1",
+            "name": "1067.jpg",
+            "altText": "Living room with polished concrete and a wide picture window"
+          },
+          "number": "Before",
+          "caption": {
+            "html": "",
+            "value": [
+              {
+                "_key": "VcyVI8RzRdN2",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "H9ZP2DwFVGEn",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image-b": {
+            "id": "1a91126d-d706-47f4-bdda-e013f604b820",
+            "url": "https://cdn.bettercms.ai/media/1a91126d-d706-47f4-bdda-e013f604b820/1067.jpg?v=1",
+            "name": "1067.jpg",
+            "altText": "Living room with carpet and a small window"
+          },
+          "number-b": "After"
+        },
+        {
+          "_id": "7V9fQyQaUZ",
+          "_key": "md5xrxb5fj4",
+          "text": "",
+          "image": {
+            "id": "5db73952-7f58-4385-8ec0-e5fee26040d7",
+            "url": "https://cdn.bettercms.ai/media/5db73952-7f58-4385-8ec0-e5fee26040d7/1067.jpg?v=1",
+            "name": "1067.jpg",
+            "altText": "The same house clad in charred cedar"
+          },
+          "number": "Before",
+          "caption": {
+            "html": "Shou sugi ban cedar over the original frame. <span class=\"credit\" data-astro-cid-gudy5m4q=\"\">Photo: Halden Studio</span>",
+            "value": [
+              {
+                "_key": "ugyOGiFVkWiL",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "uKWj9yLAep6J",
+                    "text": "Shou sugi ban cedar over the original frame. ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "I94aX4skeiDY",
+                    "text": "Photo: Halden Studio",
+                    "_type": "span",
+                    "marks": [
+                      "B707zijnoacs"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "B707zijnoacs",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-gudy5m4q": ""
+                    },
+                    "className": "credit"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image-b": {
+            "id": "aa592fd1-8093-4ff1-a472-eebb1faa529c",
+            "url": "https://cdn.bettercms.ai/media/aa592fd1-8093-4ff1-a472-eebb1faa529c/1067.jpg?v=1",
             "name": "1067.jpg",
             "altText": "Vinyl-sided house front"
-          }
+          },
+          "number-b": "After"
         }
       ]
     },
     "tabs-label": "Rooms",
-    "faq-eyebrow": "Shop the camp kitchen",
-    "faq-heading": "Everything on the tailgate, ready by sundown.",
     "intro-intro": {
       "html": "Nine ways to show photos, film and interactive media, each built as a plain section with sample content.",
       "value": [
         {
-          "_key": "HmCIL0EkRlfH",
+          "_key": "O1zPhT5ygkcw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "co5jscF8lejR",
+              "_key": "E0ZkMFuBIyUF",
               "text": "Nine ways to show photos, film and interactive media, each built as a plain section with sample content.",
               "_type": "span",
               "marks": []
@@ -216,66 +205,66 @@
     "logos-items": {
       "repeatable": [
         {
-          "_id": "_HDjJjVJno",
-          "_key": "mjgz78l3jkb",
+          "_id": "aTqAbaLESa",
+          "_key": "m12i9pru4d44",
           "logo": {
-            "id": "64a0777b-32d0-4f50-b91e-c23d4a420fdd",
-            "url": "https://cdn.bettercms.ai/media/64a0777b-32d0-4f50-b91e-c23d4a420fdd/1200.jpg?v=1",
+            "id": "ef3afcc1-2a8e-4079-832b-c200060ade2a",
+            "url": "https://cdn.bettercms.ai/media/ef3afcc1-2a8e-4079-832b-c200060ade2a/1200.jpg?v=1",
             "name": "1200.jpg",
             "altText": "King suite with linen bedding and a balcony over the bay"
           },
           "link-href": "https://picsum.photos/seed/tidewater-king-suite/1600/1200"
         },
         {
-          "_id": "uYEm0LC1-p",
-          "_key": "m151zife9fvp",
+          "_id": "3i6iQI8_3H",
+          "_key": "m2fp4m4mj5fu",
           "logo": {
-            "id": "858702de-ca49-4a0e-ad26-4d9438eeddc4",
-            "url": "https://cdn.bettercms.ai/media/858702de-ca49-4a0e-ad26-4d9438eeddc4/1200.jpg?v=1",
+            "id": "0339fad3-27b1-4a1e-8890-5107df344984",
+            "url": "https://cdn.bettercms.ai/media/0339fad3-27b1-4a1e-8890-5107df344984/1200.jpg?v=1",
             "name": "1200.jpg",
             "altText": "Oyster bar counter with a chef shucking oysters"
           },
           "link-href": "https://picsum.photos/seed/tidewater-oyster-bar/1600/1200"
         },
         {
-          "_id": "lZx-xH32it",
-          "_key": "m16garvjf1pm",
+          "_id": "UGW92xOQSX",
+          "_key": "m1q9i5l6zxg9",
           "logo": {
-            "id": "f494b504-e5b9-4839-b617-904ed8f47851",
-            "url": "https://cdn.bettercms.ai/media/f494b504-e5b9-4839-b617-904ed8f47851/1200.jpg?v=1",
+            "id": "313421ef-46b0-4f99-8e4a-c67b8a652c97",
+            "url": "https://cdn.bettercms.ai/media/313421ef-46b0-4f99-8e4a-c67b8a652c97/1200.jpg?v=1",
             "name": "1200.jpg",
             "altText": "Cedar steam room with soft light"
           },
           "link-href": "https://picsum.photos/seed/tidewater-steam-room/1600/1200"
         },
         {
-          "_id": "NbRu-usYBd",
-          "_key": "m2271e17j4r6",
+          "_id": "wzm1PsHKLv",
+          "_key": "m1qcpzrlhow",
           "logo": {
-            "id": "2dd71e15-c748-48fc-956c-15b1b9ef0a9a",
-            "url": "https://cdn.bettercms.ai/media/2dd71e15-c748-48fc-956c-15b1b9ef0a9a/1200.jpg?v=1",
+            "id": "c4fa566c-3553-42a2-94e6-3de22476b85e",
+            "url": "https://cdn.bettercms.ai/media/c4fa566c-3553-42a2-94e6-3de22476b85e/1200.jpg?v=1",
             "name": "1200.jpg",
             "altText": "Boardwalk through dunes to the beach at sunset"
           },
           "link-href": "https://picsum.photos/seed/tidewater-dunes/1600/1200"
         },
         {
-          "_id": "9cm0sBQI7e",
-          "_key": "m1ynw8830tqw",
+          "_id": "b6ZHkVsaiS",
+          "_key": "m24xbw32f9qv",
           "logo": {
-            "id": "24813f3f-feb6-49c0-a1fe-0370693e4c7c",
-            "url": "https://cdn.bettercms.ai/media/24813f3f-feb6-49c0-a1fe-0370693e4c7c/1200.jpg?v=1",
+            "id": "bb475f54-1568-4c0c-a490-964c65d16457",
+            "url": "https://cdn.bettercms.ai/media/bb475f54-1568-4c0c-a490-964c65d16457/1200.jpg?v=1",
             "name": "1200.jpg",
             "altText": "Breakfast on a terrace above the beach"
           },
           "link-href": "https://picsum.photos/seed/tidewater-terrace-breakfast/1600/1200"
         },
         {
-          "_id": "NzDw438ISl",
-          "_key": "m20s0bphbkp7",
+          "_id": "AOxmKDSnm9",
+          "_key": "m1zmcta0fet4",
           "logo": {
-            "id": "f9e0b66b-c6ec-4cfe-a8bc-9fcc4b97c3b0",
-            "url": "https://cdn.bettercms.ai/media/f9e0b66b-c6ec-4cfe-a8bc-9fcc4b97c3b0/1200.jpg?v=1",
+            "id": "99e858c9-76ba-43f7-b286-6dff2ec07c13",
+            "url": "https://cdn.bettercms.ai/media/99e858c9-76ba-43f7-b286-6dff2ec07c13/1200.jpg?v=1",
             "name": "1200.jpg",
             "altText": "Twin room with two double beds and a reading nook"
           },
@@ -285,8 +274,8 @@
     },
     "logos-label": "Filter photos",
     "media-image": {
-      "id": "5a855e48-267a-474a-8389-4177363a2621",
-      "url": "https://cdn.bettercms.ai/media/5a855e48-267a-474a-8389-4177363a2621/120.jpg?v=1",
+      "id": "e8950f7e-e329-454c-abce-c0d44e651f42",
+      "url": "https://cdn.bettercms.ai/media/e8950f7e-e329-454c-abce-c0d44e651f42/120.jpg?v=1",
       "name": "120.jpg",
       "altText": ""
     },
@@ -294,18 +283,18 @@
       "html": "<p>Drag to turn it. On an iPhone, tap <strong>View in your space</strong> to put it on your own table.</p>",
       "value": [
         {
-          "_key": "5cubURq6GsCc",
+          "_key": "mWJpeG8I88ub",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "8CR9BeduaPS3",
+              "_key": "HUfrkVJUwQOY",
               "text": "Drag to turn it. On an iPhone, tap ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "q8Z6IPpVKeNG",
+              "_key": "eeOu4YSH7t8J",
               "text": "View in your space",
               "_type": "span",
               "marks": [
@@ -313,7 +302,7 @@
               ]
             },
             {
-              "_key": "Ro7osMWxtfd1",
+              "_key": "jC4Xk4ZQtwTW",
               "text": " to put it on your own table.",
               "_type": "span",
               "marks": []
@@ -329,12 +318,12 @@
       "html": "<p>Check availability →</p>",
       "value": [
         {
-          "_key": "39kwu0nYE83F",
+          "_key": "qgknDETvLlEQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "mLj8haPIHoq0",
+              "_key": "SIzZlDtcDLBB",
               "text": "Check availability →",
               "_type": "span",
               "marks": []
@@ -346,37 +335,15 @@
       "format": "portable-text-1"
     },
     "modal-image": {
-      "id": "a33d89d4-623a-486d-9aa1-662649054c38",
-      "url": "https://cdn.bettercms.ai/media/a33d89d4-623a-486d-9aa1-662649054c38/1200.jpg?v=1",
+      "id": "a8ffde00-916e-4084-91a0-2ebbd7332c38",
+      "url": "https://cdn.bettercms.ai/media/a8ffde00-916e-4084-91a0-2ebbd7332c38/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": ""
     },
     "modal-label": "Photo viewer",
-    "tabs-number": 1987,
-    "faq-answer-2": {
-      "html": "A tailgate puts the grate at 34 inches — the same as a kitchen counter. Your back will thank you on day three.",
-      "value": [
-        {
-          "_key": "GAWfkmStM0SP",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "cyEOrt9CcSrB",
-              "text": "A tailgate puts the grate at 34 inches — the same as a kitchen counter. Your back will thank you on day three.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "faq-question": 1,
     "media2-image": {
-      "id": "f4ce4ca6-f24e-4aca-81ae-68ebff84e9c9",
-      "url": "https://cdn.bettercms.ai/media/f4ce4ca6-f24e-4aca-81ae-68ebff84e9c9/1200.jpg?v=1",
+      "id": "97e1c316-f2f7-4c72-a1a5-0cbe47ab6bd6",
+      "url": "https://cdn.bettercms.ai/media/97e1c316-f2f7-4c72-a1a5-0cbe47ab6bd6/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Aerial view of the hotel above a long empty beach at low tide"
     },
@@ -384,12 +351,12 @@
       "html": "Ninety rooms on a quiet stretch of the Oregon coast. No resort fee, no wristbands.",
       "value": [
         {
-          "_key": "bEutwMwhvoSG",
+          "_key": "ekVVq6BpbP6e",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "8Uu0ev57WLwS",
+              "_key": "qdJh4DtJxGlR",
               "text": "Ninety rooms on a quiet stretch of the Oregon coast. No resort fee, no wristbands.",
               "_type": "span",
               "marks": []
@@ -400,70 +367,63 @@
       ],
       "format": "portable-text-1"
     },
-    "tabs-caption": {
-      "html": "We removed the dropped ceiling and found the original fir rafters. <span class=\"credit\" data-astro-cid-gudy5m4q=\"\">Photo: Lina Okafor</span>",
-      "value": [
-        {
-          "_key": "8sZpu9KUnaVC",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "eGd8Srb7yagH",
-              "text": "We removed the dropped ceiling and found the original fir rafters. ",
-              "_type": "span",
-              "marks": []
-            },
-            {
-              "_key": "TAWGT9SlYNyW",
-              "text": "Photo: Lina Okafor",
-              "_type": "span",
-              "marks": [
-                "GQ0yER58aO36"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "GQ0yER58aO36",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-gudy5m4q": ""
-              },
-              "className": "credit"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
     "tabs-eyebrow": "Renovations",
     "tabs-heading": "Same walls, a different house.",
-    "tabs-image-2": {
-      "id": "25663d2e-57ad-4ad7-afb8-bceb296b9c3f",
-      "url": "https://cdn.bettercms.ai/media/25663d2e-57ad-4ad7-afb8-bceb296b9c3f/1067.jpg?v=1",
-      "name": "1067.jpg",
-      "altText": "Dated kitchen with oak cabinets and a dropped ceiling"
-    },
     "features-text": "Photo: Lina Okafor",
     "intro-eyebrow": "Kit library",
     "logos-heading": "Inside Tidewater",
     "media-eyebrow": "Spin it",
     "media-heading": "See how the Cable Fold folds.",
     "media-image-2": {
-      "id": "40da720b-e588-49ac-b6bc-ab7c88fb76f1",
-      "url": "https://cdn.bettercms.ai/media/40da720b-e588-49ac-b6bc-ab7c88fb76f1/1200.jpg?v=1",
+      "id": "d88eeabe-2cef-4e7f-8b6d-6e7260bdf042",
+      "url": "https://cdn.bettercms.ai/media/d88eeabe-2cef-4e7f-8b6d-6e7260bdf042/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "The Cable Fold Grill half unfolded on a white background"
     },
-    "tabs-number-2": 2025,
-    "faq-question-2": 2,
-    "faq-question-3": 3,
-    "faq-question-4": 4,
+    "pricing-image": {
+      "id": "35673e44-d011-4e3c-b98f-2b94fe7be5ef",
+      "url": "https://cdn.bettercms.ai/media/35673e44-d011-4e3c-b98f-2b94fe7be5ef/1250.jpg?v=1",
+      "name": "1250.jpg",
+      "altText": "A tailgate camp kitchen with a Dutch oven, folding grill, skillet and kettle"
+    },
+    "pricing-plans": {
+      "repeatable": [
+        {
+          "_id": "6kqLLGPQa8",
+          "_key": "m1g9o4j34o8n",
+          "image": {
+            "id": "4e2f0bed-bf21-48cb-892f-9905c8c5a513",
+            "url": "https://cdn.bettercms.ai/media/4e2f0bed-bf21-48cb-892f-9905c8c5a513/240.jpg?v=1",
+            "name": "240.jpg",
+            "altText": "Cable Fold Grill"
+          },
+          "button": {
+            "href": "/products/cable-fold-grill",
+            "label": "Cable Fold Grill"
+          },
+          "features": 149
+        },
+        {
+          "_id": "K4-uWwhD2L",
+          "_key": "m2cmhvivyrpx",
+          "image": {
+            "id": "59b0a6be-aa10-4a91-85b7-c65ca58d4824",
+            "url": "https://cdn.bettercms.ai/media/59b0a6be-aa10-4a91-85b7-c65ca58d4824/240.jpg?v=1",
+            "name": "240.jpg",
+            "altText": "Ridge Skillet 10 inch"
+          },
+          "button": {
+            "href": "/products/ridge-skillet",
+            "label": "Ridge Skillet 10 inch"
+          },
+          "features": 95
+        }
+      ]
+    },
+    "pricing-price": 1,
     "features-image": {
-      "id": "af2ac595-7c92-4f1f-825c-45effa150cdb",
-      "url": "https://cdn.bettercms.ai/media/af2ac595-7c92-4f1f-825c-45effa150cdb/1600.jpg?v=1",
+      "id": "e890cedf-58d0-44d5-bf87-dcce16c6fbd5",
+      "url": "https://cdn.bettercms.ai/media/e890cedf-58d0-44d5-bf87-dcce16c6fbd5/1600.jpg?v=1",
       "name": "1600.jpg",
       "altText": "Timber house with floor-to-ceiling glass among cedar trunks at dusk"
     },
@@ -471,12 +431,12 @@
       "html": "A 1,400 sq ft retreat built around three old-growth cedars. Completed 2025.",
       "value": [
         {
-          "_key": "K9nL8eR4sW3V",
+          "_key": "dRWce0Q5k3IV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "5OCRBHHt7pVu",
+              "_key": "MKNcGH1tEawp",
               "text": "A 1,400 sq ft retreat built around three old-growth cedars. Completed 2025.",
               "_type": "span",
               "marks": []
@@ -487,32 +447,25 @@
       ],
       "format": "portable-text-1"
     },
-    "features2-text": "@wintercamper",
     "intro-headline": "Media & galleries",
     "media2-eyebrow": "The coast",
     "media2-heading": "Where the tide sets the schedule.",
-    "features2-image": {
-      "id": "dd132a14-fd6f-4c87-b70f-05726dae752f",
-      "url": "https://cdn.bettercms.ai/media/dd132a14-fd6f-4c87-b70f-05726dae752f/1080.jpg?v=1",
-      "name": "1080.jpg",
-      "altText": "Dutch oven on coals in fresh snow"
-    },
     "features2-intro": {
       "html": "<p>Tag <strong>@calderaoutside</strong> and your cook could end up here.</p>",
       "value": [
         {
-          "_key": "uiyOSDAI1fR3",
+          "_key": "v5aEh4JRRooS",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2lFed6ez0oY6",
+              "_key": "3uK84Afeq8rK",
               "text": "Tag ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "JlmNURyrfMjW",
+              "_key": "qy0JJiJ0IvdZ",
               "text": "@calderaoutside",
               "_type": "span",
               "marks": [
@@ -520,7 +473,7 @@
               ]
             },
             {
-              "_key": "16ouO8vUl3bM",
+              "_key": "PFKLy9GmiiWw",
               "text": " and your cook could end up here.",
               "_type": "span",
               "marks": []
@@ -531,44 +484,119 @@
       ],
       "format": "portable-text-1"
     },
+    "features2-items": {
+      "repeatable": [
+        {
+          "_id": "LLQETTOk6B",
+          "_key": "mxve6a0s0ac",
+          "link": "Shop: Ember Dutch Oven",
+          "text": "@wintercamper",
+          "image": {
+            "id": "b65bd338-1d74-4a01-aaa5-f636d4229224",
+            "url": "https://cdn.bettercms.ai/media/b65bd338-1d74-4a01-aaa5-f636d4229224/1080.jpg?v=1",
+            "name": "1080.jpg",
+            "altText": "Dutch oven on coals in fresh snow"
+          },
+          "text-b": "View on Instagram ↗",
+          "link-href": "https://www.instagram.com/p/C8wq1LzS0aB/",
+          "link-b-href": "/products/ember-dutch-oven"
+        },
+        {
+          "_id": "kLWFTKBKLc",
+          "_key": "m18xpgpop75k",
+          "link": "Shop: Ridge Skillet",
+          "text": "@sierrasunday",
+          "image": {
+            "id": "db25f26b-2215-4444-928d-dfbd69e62824",
+            "url": "https://cdn.bettercms.ai/media/db25f26b-2215-4444-928d-dfbd69e62824/1080.jpg?v=1",
+            "name": "1080.jpg",
+            "altText": "Blueberry pancakes in a skillet on a camp stove"
+          },
+          "text-b": "View on Instagram ↗",
+          "link-href": "https://www.instagram.com/p/C8zT4mGJ9kQ/",
+          "link-b-href": "/products/ridge-skillet"
+        },
+        {
+          "_id": "nLicjwbEy_",
+          "_key": "m7b52k2pdk4",
+          "link": "Shop: Cable Fold Grill",
+          "text": "@coastcooks",
+          "image": {
+            "id": "bf077cf2-7c29-40a4-b776-edf261b62286",
+            "url": "https://cdn.bettercms.ai/media/bf077cf2-7c29-40a4-b776-edf261b62286/1080.jpg?v=1",
+            "name": "1080.jpg",
+            "altText": "Cable Fold grill on a beach fire at sunset"
+          },
+          "text-b": "View on Instagram ↗",
+          "link-href": "https://www.instagram.com/p/C90bR2nLx4e/",
+          "link-b-href": "/products/cable-fold-grill"
+        },
+        {
+          "_id": "DG9DZgTADL",
+          "_key": "ml6kd2jggzx",
+          "link": "",
+          "text": "@theohikes",
+          "image": {
+            "id": "f896d24e-1c28-47e8-8f97-91337b048fc4",
+            "url": "https://cdn.bettercms.ai/media/f896d24e-1c28-47e8-8f97-91337b048fc4/1080.jpg?v=1",
+            "name": "1080.jpg",
+            "altText": "Trail Kettle steaming on a summit rock"
+          },
+          "text-b": "View on Instagram ↗",
+          "link-href": "https://www.instagram.com/p/C92XvQ8Ln1s/",
+          "link-b-href": ""
+        }
+      ]
+    },
+    "pricing-eyebrow": "Shop the camp kitchen",
+    "pricing-heading": "Everything on the tailgate, ready by sundown.",
+    "pricing-image-2": {
+      "id": "0f3072d3-0266-403b-8626-f394de2b75e6",
+      "url": "https://cdn.bettercms.ai/media/0f3072d3-0266-403b-8626-f394de2b75e6/240.jpg?v=1",
+      "name": "240.jpg",
+      "altText": "Ember Dutch Oven"
+    },
+    "pricing-price-2": 2,
+    "pricing-price-3": 3,
+    "pricing-price-4": 4,
     "features-caption": {
       "html": "<span class=\"caption\" data-astro-cid-hlvvop4l=\"\">The north façade, glazed full height so the cedars read as part of the room.</span><span class=\"credit\" data-astro-cid-hlvvop4l=\"\">Photo: <a href=\"https://linaokafor.photo\" target=\"_blank\" rel=\"noopener noreferrer\">Lina Okafor</a></span>",
       "value": [
         {
-          "_key": "kXfcjF4olWNT",
+          "_key": "V50vKLSBVUfK",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "N9qCZAcG2qxB",
+              "_key": "bzVp9WyqpcEa",
               "text": "The north façade, glazed full height so the cedars read as part of the room.",
               "_type": "span",
               "marks": [
-                "cUllbMvSMM7y"
+                "x209IJx8vv6J"
               ]
             },
             {
-              "_key": "VHIrXGummZKS",
+              "_key": "7hvnB777oyqv",
               "text": "Photo: ",
               "_type": "span",
               "marks": [
-                "AWR4OC4FSV8k"
+                "EyQjTOuO9PIp"
               ]
             },
             {
-              "_key": "dNGyxYIrLCmS",
+              "_key": "UUDqpUC87NY2",
               "text": "Lina Okafor",
               "_type": "span",
               "marks": [
-                "AWR4OC4FSV8k",
-                "t1HDqTNpJHQq"
+                "EyQjTOuO9PIp",
+                "gSni8pLNbtM5"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "cUllbMvSMM7y",
+              "_key": "x209IJx8vv6J",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -576,14 +604,14 @@
               "className": "caption"
             },
             {
-              "_key": "t1HDqTNpJHQq",
+              "_key": "gSni8pLNbtM5",
               "href": "https://linaokafor.photo",
               "_type": "link",
               "target": "_blank"
             },
             {
               "tag": "span",
-              "_key": "AWR4OC4FSV8k",
+              "_key": "EyQjTOuO9PIp",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -597,32 +625,32 @@
     },
     "features-heading": "Cedar House, Whidbey Island",
     "features-image-2": {
-      "id": "af91a524-fbcd-41ec-b711-97c4766cc539",
-      "url": "https://cdn.bettercms.ai/media/af91a524-fbcd-41ec-b711-97c4766cc539/1067.jpg?v=1",
+      "id": "236dd623-e98f-4bb7-b91c-d661e31a50a9",
+      "url": "https://cdn.bettercms.ai/media/236dd623-e98f-4bb7-b91c-d661e31a50a9/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Kitchen with charred-oak cabinets and a concrete island"
     },
     "features-image-3": {
-      "id": "6a9f07bf-6f9f-48bb-9e52-d8795d7eb3fb",
-      "url": "https://cdn.bettercms.ai/media/6a9f07bf-6f9f-48bb-9e52-d8795d7eb3fb/1800.jpg?v=1",
+      "id": "f2d4cb6d-65ce-4c7c-8ee4-51945649a7f8",
+      "url": "https://cdn.bettercms.ai/media/f2d4cb6d-65ce-4c7c-8ee4-51945649a7f8/1800.jpg?v=1",
       "name": "1800.jpg",
       "altText": "A floating timber stair lit from a skylight"
     },
     "features-image-4": {
-      "id": "3ed38d73-5d6f-4932-bfb2-b70a3d96d8b0",
-      "url": "https://cdn.bettercms.ai/media/3ed38d73-5d6f-4932-bfb2-b70a3d96d8b0/1067.jpg?v=1",
+      "id": "8cc6da75-a7cf-486b-8c2b-93435caed818",
+      "url": "https://cdn.bettercms.ai/media/8cc6da75-a7cf-486b-8c2b-93435caed818/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Soaking tub facing a forest view"
     },
     "features-image-5": {
-      "id": "1fff8fd2-dded-4395-9cd8-04161bf550d1",
-      "url": "https://cdn.bettercms.ai/media/1fff8fd2-dded-4395-9cd8-04161bf550d1/1200.jpg?v=1",
+      "id": "ebb320f8-edc4-4338-ae94-dc92dc02f17c",
+      "url": "https://cdn.bettercms.ai/media/ebb320f8-edc4-4338-ae94-dc92dc02f17c/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Close-up of a hand-cut cedar shingle wall"
     },
     "features-image-6": {
-      "id": "d4119547-987e-480c-aca3-ade00c8dc10b",
-      "url": "https://cdn.bettercms.ai/media/d4119547-987e-480c-aca3-ade00c8dc10b/1067.jpg?v=1",
+      "id": "efaf29f2-1e04-4a16-8048-06fa60c18681",
+      "url": "https://cdn.bettercms.ai/media/efaf29f2-1e04-4a16-8048-06fa60c18681/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Deck wrapped around a cedar trunk at sunrise"
     },
@@ -630,23 +658,17 @@
       "href": "https://www.instagram.com/calderaoutside",
       "label": "Follow @calderaoutside"
     },
-    "features2-text-2": "View on Instagram ↗",
-    "features2-text-3": "@sierrasunday",
-    "features2-text-4": "View on Instagram ↗",
-    "features2-text-5": "@coastcooks",
-    "features2-text-6": "View on Instagram ↗",
-    "features2-text-7": "@theohikes",
-    "features2-text-8": "View on Instagram ↗",
+    "media2-link-href": "/book",
     "media2-paragraph": {
       "html": "Photo: Jonah Reyes",
       "value": [
         {
-          "_key": "AWORRJdQuzqu",
+          "_key": "WPLsOZenGp7d",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "xzo8G0P2AvV5",
+              "_key": "yCCtng4Hvdng",
               "text": "Photo: Jonah Reyes",
               "_type": "span",
               "marks": []
@@ -657,37 +679,20 @@
       ],
       "format": "portable-text-1"
     },
+    "pricing-features": 189,
     "tabs-field-label": "Kitchen: drag to compare 1987 and 2025",
     "features2-heading": "#cookedoncaldera",
-    "features2-image-2": {
-      "id": "0254f4bb-563c-497e-aedc-50327cce062d",
-      "url": "https://cdn.bettercms.ai/media/0254f4bb-563c-497e-aedc-50327cce062d/1080.jpg?v=1",
-      "name": "1080.jpg",
-      "altText": "Blueberry pancakes in a skillet on a camp stove"
-    },
-    "features2-image-3": {
-      "id": "c54fe607-f5f4-4839-bcdf-e57d451d0eae",
-      "url": "https://cdn.bettercms.ai/media/c54fe607-f5f4-4839-bcdf-e57d451d0eae/1080.jpg?v=1",
-      "name": "1080.jpg",
-      "altText": "Cable Fold grill on a beach fire at sunset"
-    },
-    "features2-image-4": {
-      "id": "f861fe90-04e1-4f2c-9a4d-02f243ff2826",
-      "url": "https://cdn.bettercms.ai/media/f861fe90-04e1-4f2c-9a4d-02f243ff2826/1080.jpg?v=1",
-      "name": "1080.jpg",
-      "altText": "Trail Kettle steaming on a summit rock"
-    },
     "tabs-button-label": "Kitchen",
     "testimonials-text": {
       "html": "<strong>Maya Reyes</strong><br/>Backcountry guide, Montana",
       "value": [
         {
-          "_key": "08MfkmdwJ1tf",
+          "_key": "KNlHRT633CAV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "BslRlsKdHFJy",
+              "_key": "hr3FqH8tVP7c",
               "text": "Maya Reyes",
               "_type": "span",
               "marks": [
@@ -695,13 +700,13 @@
               ]
             },
             {
-              "_key": "u84OUq2QSwlL",
+              "_key": "TaDUQtdCpT8C",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "r8bRpkOX3Rlx",
+              "_key": "yRh6ADHAqhxs",
               "text": "Backcountry guide, Montana",
               "_type": "span",
               "marks": []
@@ -716,31 +721,31 @@
       "html": "<span class=\"caption\" data-astro-cid-hlvvop4l=\"\">Charred oak and board-formed concrete in the kitchen.</span><span class=\"credit\" data-astro-cid-hlvvop4l=\"\">Photo: Lina Okafor</span>",
       "value": [
         {
-          "_key": "LB6yOMOlbYhx",
+          "_key": "gdLugcELeL0K",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "B28eMfiNQsq9",
+              "_key": "mOEjId0r88aU",
               "text": "Charred oak and board-formed concrete in the kitchen.",
               "_type": "span",
               "marks": [
-                "Mcger0FUkSvr"
+                "VOaTOckIKcxL"
               ]
             },
             {
-              "_key": "erl0AOWjOsNc",
+              "_key": "uWRswqMlPTqF",
               "text": "Photo: Lina Okafor",
               "_type": "span",
               "marks": [
-                "N7uHW2LlDyK8"
+                "n7wPnfBDage0"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "Mcger0FUkSvr",
+              "_key": "VOaTOckIKcxL",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -749,7 +754,7 @@
             },
             {
               "tag": "span",
-              "_key": "N7uHW2LlDyK8",
+              "_key": "n7wPnfBDage0",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -765,31 +770,31 @@
       "html": "<span class=\"caption\" data-astro-cid-hlvvop4l=\"\">The stair hangs from a single steel spine.</span><span class=\"credit\" data-astro-cid-hlvvop4l=\"\">Photo: Lina Okafor</span>",
       "value": [
         {
-          "_key": "mASsI602w1BD",
+          "_key": "8YF6MMt0NHN8",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "mS6I9bESwDck",
+              "_key": "cUhguPq4UDtS",
               "text": "The stair hangs from a single steel spine.",
               "_type": "span",
               "marks": [
-                "KqxZwVLGpOwQ"
+                "YKu9C61YIc5l"
               ]
             },
             {
-              "_key": "V7jwAHsTg7pB",
+              "_key": "qcaNDVew2EF8",
               "text": "Photo: Lina Okafor",
               "_type": "span",
               "marks": [
-                "eaYXC71ktm9u"
+                "3aatE4hOoliY"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "KqxZwVLGpOwQ",
+              "_key": "YKu9C61YIc5l",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -798,7 +803,7 @@
             },
             {
               "tag": "span",
-              "_key": "eaYXC71ktm9u",
+              "_key": "3aatE4hOoliY",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -814,31 +819,31 @@
       "html": "<span class=\"caption\" data-astro-cid-hlvvop4l=\"\">Hand-split shingles from fallen site trees.</span><span class=\"credit\" data-astro-cid-hlvvop4l=\"\">Photo: Halden Studio</span>",
       "value": [
         {
-          "_key": "5laTGstLPGgp",
+          "_key": "bDcYfMa7v7Nj",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "I079VnV8M0WS",
+              "_key": "RlNqTI5foUd7",
               "text": "Hand-split shingles from fallen site trees.",
               "_type": "span",
               "marks": [
-                "DFfrX5n7k5qW"
+                "aICCTDuIVbsa"
               ]
             },
             {
-              "_key": "jdQ9kEJLgwp9",
+              "_key": "VwgsUWgk2ivo",
               "text": "Photo: Halden Studio",
               "_type": "span",
               "marks": [
-                "01kpsVm8s1tw"
+                "2XE3ZY0ehMok"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "DFfrX5n7k5qW",
+              "_key": "aICCTDuIVbsa",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -847,7 +852,7 @@
             },
             {
               "tag": "span",
-              "_key": "01kpsVm8s1tw",
+              "_key": "2XE3ZY0ehMok",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -863,31 +868,31 @@
       "html": "<span class=\"caption\" data-astro-cid-hlvvop4l=\"\">The deck steps around the oldest cedar rather than through it.</span><span class=\"credit\" data-astro-cid-hlvvop4l=\"\">Photo: Lina Okafor</span>",
       "value": [
         {
-          "_key": "12EoxvlhkRx4",
+          "_key": "DNmfwvIC2YT4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4T7nFyO3zNiR",
+              "_key": "szCSbzKEljsx",
               "text": "The deck steps around the oldest cedar rather than through it.",
               "_type": "span",
               "marks": [
-                "lC7z1z9DuriO"
+                "kayHWacnsZte"
               ]
             },
             {
-              "_key": "bDRtXuGTWDtk",
+              "_key": "KFHgG1AXudR8",
               "text": "Photo: Lina Okafor",
               "_type": "span",
               "marks": [
-                "CwIQWDsyVejY"
+                "yK7bJkeopach"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "lC7z1z9DuriO",
+              "_key": "kayHWacnsZte",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -896,7 +901,7 @@
             },
             {
               "tag": "span",
-              "_key": "CwIQWDsyVejY",
+              "_key": "yK7bJkeopach",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-hlvvop4l": ""
@@ -909,24 +914,33 @@
       "format": "portable-text-1"
     },
     "features-link-href": "https://picsum.photos/seed/halden-cedar-exterior/1200/1600",
-    "features2-button-2": {
-      "href": "/products/ember-dutch-oven",
-      "label": "Shop: Ember Dutch Oven"
-    },
-    "features2-button-3": {
-      "href": "/products/ridge-skillet",
-      "label": "Shop: Ridge Skillet"
-    },
-    "features2-button-4": {
-      "href": "/products/cable-fold-grill",
-      "label": "Shop: Cable Fold Grill"
-    },
     "logos-button-label": "All",
+    "pricing-features-2": "Cook at hip height",
+    "pricing-features-3": {
+      "html": "A tailgate puts the grate at 34 inches — the same as a kitchen counter. Your back will thank you on day three.",
+      "value": [
+        {
+          "_key": "kegoyxTqq73I",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "R826ZTThv66F",
+              "text": "A tailgate puts the grate at 34 inches — the same as a kitchen counter. Your back will thank you on day three.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
     "tabs-field-label-2": "Living room: drag to compare before and after",
     "tabs-field-label-3": "Façade: drag to compare before and after",
     "testimonials-image": {
-      "id": "974588dd-cdc9-4ec8-bdd8-de7cf239aa6a",
-      "url": "https://cdn.bettercms.ai/media/974588dd-cdc9-4ec8-bdd8-de7cf239aa6a/1067.jpg?v=1",
+      "id": "149c5c67-025b-4e22-9dff-19748172d04c",
+      "url": "https://cdn.bettercms.ai/media/149c5c67-025b-4e22-9dff-19748172d04c/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Tent and campfire on a riverbank at dawn"
     },
@@ -934,12 +948,12 @@
       "html": "“We packed one skillet for four people and three days. It was the only pan we needed.”",
       "value": [
         {
-          "_key": "Drp5XUoTsXaN",
+          "_key": "qHQ7L42YM3WQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "8nendSbE4dlS",
+              "_key": "bHUSeJO0fFlv",
               "text": "“We packed one skillet for four people and three days. It was the only pan we needed.”",
               "_type": "span",
               "marks": []
@@ -957,12 +971,12 @@
       "html": "Follow one Ridge Skillet from scrap iron to seasoned pan — the pour, the machining and the three-coat seasoning.",
       "value": [
         {
-          "_key": "YBobzwXY655i",
+          "_key": "FSGQUgoGaddt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "p9hC12O9ecML",
+              "_key": "vDMWpnexumWD",
               "text": "Follow one Ridge Skillet from scrap iron to seasoned pan — the pour, the machining and the three-coat seasoning.",
               "_type": "span",
               "marks": []
@@ -975,7 +989,6 @@
     },
     "videosection-label": "How we pour a skillet: a day at the Bend foundry",
     "videosection-video": "https://cdn.caldera.co/film/foundry-day-1080p.mp4",
-    "features2-link-href": "https://www.instagram.com/p/C8wq1LzS0aB/",
     "tabs-button-label-2": "Living room",
     "tabs-button-label-3": "Façade",
     "testimonials-text-2": "In this trip",
@@ -1001,26 +1014,26 @@
     "testimonials-eyebrow": "Field notes",
     "testimonials-heading": "A weekend on the Deschutes.",
     "testimonials-image-2": {
-      "id": "e2436d4e-b572-4400-a447-efdc730f0b7c",
-      "url": "https://cdn.bettercms.ai/media/e2436d4e-b572-4400-a447-efdc730f0b7c/1067.jpg?v=1",
+      "id": "7bf2aab1-46c2-4d8a-b3a4-d85d11ff07f3",
+      "url": "https://cdn.bettercms.ai/media/7bf2aab1-46c2-4d8a-b3a4-d85d11ff07f3/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "River canyon at dusk"
     },
     "testimonials-image-3": {
-      "id": "b6eccda0-b2d5-45d7-a8dc-2e1415ff4e70",
-      "url": "https://cdn.bettercms.ai/media/b6eccda0-b2d5-45d7-a8dc-2e1415ff4e70/192.jpg?v=1",
+      "id": "8b382913-31c6-4a84-ba88-163df73501c0",
+      "url": "https://cdn.bettercms.ai/media/8b382913-31c6-4a84-ba88-163df73501c0/192.jpg?v=1",
       "name": "192.jpg",
       "altText": ""
     },
     "testimonials-image-4": {
-      "id": "799e8d17-11bd-42be-9611-e6210bb909c9",
-      "url": "https://cdn.bettercms.ai/media/799e8d17-11bd-42be-9611-e6210bb909c9/1067.jpg?v=1",
+      "id": "f8b6929b-3de2-475a-bbc9-50a34c939b84",
+      "url": "https://cdn.bettercms.ai/media/f8b6929b-3de2-475a-bbc9-50a34c939b84/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Ridge Skillet resting on a river stone"
     },
     "testimonials-image-5": {
-      "id": "7840cca5-f000-4e6b-ab8e-06f0c8c20a37",
-      "url": "https://cdn.bettercms.ai/media/7840cca5-f000-4e6b-ab8e-06f0c8c20a37/1067.jpg?v=1",
+      "id": "8d9faad4-3e51-4be9-879c-3dcc038a6581",
+      "url": "https://cdn.bettercms.ai/media/8d9faad4-3e51-4be9-879c-3dcc038a6581/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Two rafts pulled up on a gravel bar"
     },
@@ -1032,40 +1045,41 @@
     "videosection-eyebrow": "The film",
     "videosection-heading": "How we pour a skillet: a day at the Bend foundry",
     "videosection-summary": "Read the transcript",
-    "features2-link-2-href": "https://www.instagram.com/p/C8zT4mGJ9kQ/",
-    "features2-link-3-href": "https://www.instagram.com/p/C90bR2nLx4e/",
-    "features2-link-4-href": "https://www.instagram.com/p/C92XvQ8Ln1s/",
     "media-secondary-button": {
       "label": "Load 3D model (5.8 MB)",
       "action": "code"
+    },
+    "pricing-primary-button": {
+      "href": "/products/ember-dutch-oven",
+      "label": "Ember Dutch Oven"
     },
     "testimonials-caption-2": "Trout, butter, coals. That's the recipe.",
     "testimonials-caption-3": {
       "html": "Lunch stop at Whitehorse Rapids. <a href=\"/journal/deschutes-float\">Read the trip →</a>",
       "value": [
         {
-          "_key": "TDBNT0wNjfom",
+          "_key": "DsmH2YXTxtsU",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "u9avmXErb7Ms",
+              "_key": "SONXFHHKvhGI",
               "text": "Lunch stop at Whitehorse Rapids. ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "8NrUEkXKZ1H3",
+              "_key": "Pxo5ECjflxeR",
               "text": "Read the trip →",
               "_type": "span",
               "marks": [
-                "BiByEzfdSPbM"
+                "L4vaw5ctqze7"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "BiByEzfdSPbM",
+              "_key": "L4vaw5ctqze7",
               "href": "/journal/deschutes-float",
               "_type": "link"
             }
@@ -1079,34 +1093,34 @@
       "html": "<p><span data-astro-cid-j6uuc3g4=\"\">6:48</span> · <time datetime=\"2026-03-02\" data-astro-cid-j6uuc3g4=\"\">2 March 2026</time> · Captions in English and Español</p>",
       "value": [
         {
-          "_key": "eJCpqAbXb72W",
+          "_key": "wRjcrZCvNdef",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "A656GCbJ6kpu",
+              "_key": "kupwh2zm4FaC",
               "text": "6:48",
               "_type": "span",
               "marks": [
-                "mbHFrYctmIQS"
+                "8CVXnx7Er79n"
               ]
             },
             {
-              "_key": "ei7hQiFDwBUu",
+              "_key": "UfVZMYGHfYWY",
               "text": " · ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "DWwULVtwH7bo",
+              "_key": "UpMECmsq5ZrG",
               "text": "2 March 2026",
               "_type": "span",
               "marks": [
-                "StmD8o93lxva"
+                "fMYZShqSB4qh"
               ]
             },
             {
-              "_key": "JfweL5Qsui02",
+              "_key": "86MiyIXntyOp",
               "text": " · Captions in English and Español",
               "_type": "span",
               "marks": []
@@ -1115,7 +1129,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "mbHFrYctmIQS",
+              "_key": "8CVXnx7Er79n",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j6uuc3g4": ""
@@ -1123,7 +1137,7 @@
             },
             {
               "tag": "time",
-              "_key": "StmD8o93lxva",
+              "_key": "fMYZShqSB4qh",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-03-02",
@@ -1136,17 +1150,21 @@
       "format": "portable-text-1"
     },
     "videosection-subheading": "Chapters",
+    "pricing-secondary-button": {
+      "href": "/journal/tailgate-kitchen",
+      "label": "Set up a tailgate kitchen →"
+    },
     "testimonials-link-2-href": "/journal/deschutes-float",
     "videosection-paragraph-2": {
       "html": "<p><strong>Ana Ruiz:</strong> Every pan starts as something else — an engine block, a radiator, a fence post. We melt it down at about 2,600 degrees…</p>",
       "value": [
         {
-          "_key": "wXgjknCJozs0",
+          "_key": "bfM7QSKuwqjL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ExFGGJeN4m9f",
+              "_key": "UJXE35nVigua",
               "text": "Ana Ruiz:",
               "_type": "span",
               "marks": [
@@ -1154,7 +1172,7 @@
               ]
             },
             {
-              "_key": "9xn30vXWxlO5",
+              "_key": "N0McIZoWBhzR",
               "text": " Every pan starts as something else — an engine block, a radiator, a fence post. We melt it down at about 2,600 degrees…",
               "_type": "span",
               "marks": []
@@ -1166,8 +1184,8 @@
       "format": "portable-text-1"
     },
     "testimonials-video-poster": {
-      "id": "d9ed9a32-6cbb-4061-a5f6-0c19cbf8c364",
-      "url": "https://cdn.bettercms.ai/media/d9ed9a32-6cbb-4061-a5f6-0c19cbf8c364/1067.jpg?v=1",
+      "id": "5f44204d-43ed-445e-9611-badd23574116",
+      "url": "https://cdn.bettercms.ai/media/5f44204d-43ed-445e-9611-badd23574116/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": ""
     },
@@ -1175,20 +1193,20 @@
       "html": "<span class=\"time\" data-astro-cid-j6uuc3g4=\"\">0:00</span> Scrap iron in",
       "value": [
         {
-          "_key": "WogJMhg6ZvVK",
+          "_key": "2sWmWHcVf6Z9",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0ygpjPqyUuI7",
+              "_key": "1pfBZTl34DjQ",
               "text": "0:00",
               "_type": "span",
               "marks": [
-                "cvt5iRXqtraF"
+                "xuNKbm4fZD0Y"
               ]
             },
             {
-              "_key": "riOJ90fjnW1V",
+              "_key": "qYMJfdhBZaod",
               "text": " Scrap iron in",
               "_type": "span",
               "marks": []
@@ -1197,7 +1215,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "cvt5iRXqtraF",
+              "_key": "xuNKbm4fZD0Y",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j6uuc3g4": ""
@@ -1210,8 +1228,8 @@
       "format": "portable-text-1"
     },
     "videosection-video-poster": {
-      "id": "e95a4849-90c5-48ec-852e-35c0f173f0e6",
-      "url": "https://cdn.bettercms.ai/media/e95a4849-90c5-48ec-852e-35c0f173f0e6/1080.jpg?v=1",
+      "id": "e94bd038-9fbd-4281-a8f6-d380cb08883e",
+      "url": "https://cdn.bettercms.ai/media/e94bd038-9fbd-4281-a8f6-d380cb08883e/1080.jpg?v=1",
       "name": "1080.jpg",
       "altText": ""
     },
@@ -1220,20 +1238,20 @@
       "html": "<span class=\"time\" data-astro-cid-j6uuc3g4=\"\">1:12</span> Making the sand moulds",
       "value": [
         {
-          "_key": "5nNCA9qvu6wV",
+          "_key": "CRxdVaUlk43B",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WerWhBgtqpyl",
+              "_key": "WLf9gd5yPxEH",
               "text": "1:12",
               "_type": "span",
               "marks": [
-                "2ve88uCcKN8x"
+                "INRLojomlAuE"
               ]
             },
             {
-              "_key": "LZ0sRAlrs2tw",
+              "_key": "TuYjG2264Ivw",
               "text": " Making the sand moulds",
               "_type": "span",
               "marks": []
@@ -1242,7 +1260,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "2ve88uCcKN8x",
+              "_key": "INRLojomlAuE",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j6uuc3g4": ""
@@ -1258,20 +1276,20 @@
       "html": "<span class=\"time\" data-astro-cid-j6uuc3g4=\"\">2:40</span> The pour at 2,600°F",
       "value": [
         {
-          "_key": "pod9k9qjNEoX",
+          "_key": "NcNdmPAYFrA7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Q9NMilhk4c8N",
+              "_key": "updGtMFHZ8mU",
               "text": "2:40",
               "_type": "span",
               "marks": [
-                "FQRgkOa6zFns"
+                "5wvb6lT0kHsP"
               ]
             },
             {
-              "_key": "XLaVsNv9spDT",
+              "_key": "ecejJS7IJFlh",
               "text": " The pour at 2,600°F",
               "_type": "span",
               "marks": []
@@ -1280,7 +1298,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "FQRgkOa6zFns",
+              "_key": "5wvb6lT0kHsP",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j6uuc3g4": ""
@@ -1296,20 +1314,20 @@
       "html": "<span class=\"time\" data-astro-cid-j6uuc3g4=\"\">4:05</span> Machining the surface",
       "value": [
         {
-          "_key": "ZDrLl62j8kaY",
+          "_key": "LRqFsaWe12UY",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0vGyd5OJPluo",
+              "_key": "3ejMB6eK7HCh",
               "text": "4:05",
               "_type": "span",
               "marks": [
-                "7cXSXYnLVAUq"
+                "IXNjp3OUdtkT"
               ]
             },
             {
-              "_key": "pJY9dt2RO6Cp",
+              "_key": "CZxqf5dnyLk8",
               "text": " Machining the surface",
               "_type": "span",
               "marks": []
@@ -1318,7 +1336,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "7cXSXYnLVAUq",
+              "_key": "IXNjp3OUdtkT",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j6uuc3g4": ""
@@ -1334,20 +1352,20 @@
       "html": "<span class=\"time\" data-astro-cid-j6uuc3g4=\"\">5:30</span> Three coats of seasoning",
       "value": [
         {
-          "_key": "UjKP4mLusRvJ",
+          "_key": "vlLuRUaTdg2P",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "K4uZ49V7V9I8",
+              "_key": "9Z97BWSuovVE",
               "text": "5:30",
               "_type": "span",
               "marks": [
-                "pMiguNwLXVjT"
+                "307GdhCJJT7a"
               ]
             },
             {
-              "_key": "s0zy0XCPd9YS",
+              "_key": "c5QKggYMHdvW",
               "text": " Three coats of seasoning",
               "_type": "span",
               "marks": []
@@ -1356,7 +1374,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "pMiguNwLXVjT",
+              "_key": "307GdhCJJT7a",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j6uuc3g4": ""

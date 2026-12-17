@@ -1,5 +1,5 @@
 {
-  "id": "c990c186-3cd7-4ff3-a45a-7600b3298e9e",
+  "id": "d9834b64-a9c6-45db-90bf-cd28e951ed64",
   "model": "location-page",
   "slug": "location-page",
   "locale": null,
@@ -8,8 +8,8 @@
     "locationpage-text": "Giulia Ferraro",
     "locationpage-embed": "https://www.openstreetmap.org/export/embed.html?bbox=-122.4266%2C37.7579%2C-122.4166%2C37.7639&layer=mapnik&marker=37.7609%2C-122.4216",
     "locationpage-image": {
-      "id": "fdf8d020-f149-4b9c-ae04-43f22d3f961c",
-      "url": "https://cdn.bettercms.ai/media/fdf8d020-f149-4b9c-ae04-43f22d3f961c/1000.jpg?v=1",
+      "id": "e5d06193-af4b-46be-88fc-b9315cdd99a5",
+      "url": "https://cdn.bettercms.ai/media/e5d06193-af4b-46be-88fc-b9315cdd99a5/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "The dining room at Fiamma Mission, a tiled wood oven glowing at the back"
     },
@@ -17,12 +17,12 @@
       "html": "Wood-fired pizza and Ligurian seafood on Valencia Street.",
       "value": [
         {
-          "_key": "DcCtOGWVF0O1",
+          "_key": "28wl074HrI5i",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4uFVfp60wGxB",
+              "_key": "TWnsIeJ1wfM3",
               "text": "Wood-fired pizza and Ligurian seafood on Valencia Street.",
               "_type": "span",
               "marks": []
@@ -36,18 +36,18 @@
     "locationpage-items": {
       "repeatable": [
         {
-          "_id": "n3uf0JD2UB",
-          "_key": "m2b8ifwxhf5d",
+          "_id": "DQ2nhL8BO1",
+          "_key": "mnaktxk4s9p",
           "table-cell": {
             "html": "Closed",
             "value": [
               {
-                "_key": "FOz4uxOu6MYi",
+                "_key": "LI3RtRzOlsrJ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "khSYhB9gNvJ1",
+                    "_key": "WJHCOx0WnwMo",
                     "text": "Closed",
                     "_type": "span",
                     "marks": []
@@ -61,18 +61,18 @@
           "table-heading": "Monday"
         },
         {
-          "_id": "XtcNsgMyhQ",
-          "_key": "m2eyj9d3sftr",
+          "_id": "hkm2HdyhsN",
+          "_key": "m27hmqw2h476",
           "table-cell": {
             "html": "Dinner 17:00–22:00",
             "value": [
               {
-                "_key": "AJ4gamK1AMt0",
+                "_key": "2wgnt2t4e5KY",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "q0jda6aptKdM",
+                    "_key": "Gje8c5cJgbJT",
                     "text": "Dinner 17:00–22:00",
                     "_type": "span",
                     "marks": []
@@ -86,18 +86,18 @@
           "table-heading": "Tuesday"
         },
         {
-          "_id": "nj78Tsqvbf",
-          "_key": "m1gopqmui2ih",
+          "_id": "uILkde6WZh",
+          "_key": "m1zvlbvowdc8",
           "table-cell": {
             "html": "Dinner 17:00–22:00",
             "value": [
               {
-                "_key": "o4c12EztfJef",
+                "_key": "i3WzBIRLQkUJ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "xzrXG2XTcbEd",
+                    "_key": "VpvLid3HNNUQ",
                     "text": "Dinner 17:00–22:00",
                     "_type": "span",
                     "marks": []
@@ -111,18 +111,18 @@
           "table-heading": "Wednesday"
         },
         {
-          "_id": "ptuwtp7_tN",
-          "_key": "m6s9mf2k267",
+          "_id": "LEWSUsnT2d",
+          "_key": "m9widr7ieyb",
           "table-cell": {
             "html": "Dinner 17:00–22:00",
             "value": [
               {
-                "_key": "0KUqD3oEVrfo",
+                "_key": "hgsToDqNnBHj",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "UjPUOt9Ay6rX",
+                    "_key": "Kq3Sc2ALPygC",
                     "text": "Dinner 17:00–22:00",
                     "_type": "span",
                     "marks": []
@@ -152,36 +152,36 @@
       "html": "742 Valencia St<br/>San Francisco, CA 94110<br/>United States",
       "value": [
         {
-          "_key": "YkYYw9aGtohE",
+          "_key": "JMRNBZGZfeAp",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "NWjgPqcIoe3K",
+              "_key": "7WWOz6MSpXSS",
               "text": "742 Valencia St",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "HNDB0m0ftlRl",
+              "_key": "32w4ZQatVgHv",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "iujKyGg0t3vC",
+              "_key": "L50SQq2aHrjm",
               "text": "San Francisco, CA 94110",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "wMv7tiTZXhD3",
+              "_key": "ktQQDicP4pdf",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "Kk31I86Y85K3",
+              "_key": "3lKe62QKt8NM",
               "text": "United States",
               "_type": "span",
               "marks": []
@@ -196,20 +196,20 @@
       "html": "<p><a href=\"/locations\">Locations</a> / Mission</p>",
       "value": [
         {
-          "_key": "glJo6uucGCfg",
+          "_key": "pKrIBkoRUkHw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2WT98sfMlOHm",
+              "_key": "HEMJltSVLzYV",
               "text": "Locations",
               "_type": "span",
               "marks": [
-                "17odakHiWf0Z"
+                "ybMhORKDMLRD"
               ]
             },
             {
-              "_key": "OHD7lKWJZuif",
+              "_key": "hzjhaCIjNv32",
               "text": " / Mission",
               "_type": "span",
               "marks": []
@@ -217,7 +217,7 @@
           ],
           "markDefs": [
             {
-              "_key": "17odakHiWf0Z",
+              "_key": "ybMhORKDMLRD",
               "href": "/locations",
               "_type": "link"
             }
@@ -227,8 +227,8 @@
       "format": "portable-text-1"
     },
     "locationpage-image-2": {
-      "id": "fdf3f911-e3d1-4ae7-a113-2f7f6d41ffea",
-      "url": "https://cdn.bettercms.ai/media/fdf3f911-e3d1-4ae7-a113-2f7f6d41ffea/240.jpg?v=1",
+      "id": "848b42cc-75f8-425d-9ee0-515cc3479355",
+      "url": "https://cdn.bettercms.ai/media/848b42cc-75f8-425d-9ee0-515cc3479355/240.jpg?v=1",
       "name": "240.jpg",
       "altText": "Portrait of Chef Giulia Ferraro"
     },
@@ -246,12 +246,12 @@
       "html": "Dine-in",
       "value": [
         {
-          "_key": "w0MEJIYcmThQ",
+          "_key": "9pk97IdbXB0r",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "DwztkMV2pu4K",
+              "_key": "CsC8zb7dcn0K",
               "text": "Dine-in",
               "_type": "span",
               "marks": []
@@ -266,12 +266,12 @@
       "html": "Our first restaurant, opened in 2016 around a 4-ton oven built by hand in Naples. Chef Giulia Ferraro cooks almost everything over oak.",
       "value": [
         {
-          "_key": "ozkrnccZyBKh",
+          "_key": "IxWjM4VkJY51",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4Og2WSnkRA1X",
+              "_key": "qM1zVNJe8IVD",
               "text": "Our first restaurant, opened in 2016 around a 4-ton oven built by hand in Naples. Chef Giulia Ferraro cooks almost everything over oak.",
               "_type": "span",
               "marks": []
@@ -287,24 +287,24 @@
       "html": "<p>Lunch 11:30–14:30<br/>Dinner 17:00–23:00</p>",
       "value": [
         {
-          "_key": "qduIGIFYAeeP",
+          "_key": "i4CnHHbUM95s",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "GU4R7KuegRdG",
+              "_key": "ASZti2xpdZas",
               "text": "Lunch 11:30–14:30",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "hZS1UA9NCPJc",
+              "_key": "KPcXRUL78Vgn",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "AgIBObXnKjef",
+              "_key": "XJXoaRbc5bHb",
               "text": "Dinner 17:00–23:00",
               "_type": "span",
               "marks": []
@@ -321,12 +321,12 @@
       "html": "Takeout",
       "value": [
         {
-          "_key": "0WTOaDxZu2d5",
+          "_key": "IGfgqYhtFBUJ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "1xx9BUdWkrAB",
+              "_key": "2IqYHns1bBnU",
               "text": "Takeout",
               "_type": "span",
               "marks": []
@@ -341,12 +341,12 @@
       "html": "Bar",
       "value": [
         {
-          "_key": "W9a5axSOui7z",
+          "_key": "RyKNuaoIOGrC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZRdnyD7LlQ96",
+              "_key": "jkAESWz3MSwO",
               "text": "Bar",
               "_type": "span",
               "marks": []
@@ -361,12 +361,12 @@
       "html": "Private dining",
       "value": [
         {
-          "_key": "D3dycPV6HQAV",
+          "_key": "xTtw0jp6W7c5",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "81HP0V6lVVDC",
+              "_key": "eVh6WKT42SB7",
               "text": "Private dining",
               "_type": "span",
               "marks": []
@@ -381,37 +381,37 @@
       "html": "<p><time datetime=\"2026-11-26\" data-astro-cid-j5zge4rk=\"\">26 Nov</time> · Thanksgiving · <strong data-astro-cid-j5zge4rk=\"\">Closed</strong></p>",
       "value": [
         {
-          "_key": "uso7c3KeHsLA",
+          "_key": "3oJ2LTQ8Auwl",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ku7ic40vPdkB",
+              "_key": "haT807ib0ELL",
               "text": "26 Nov",
               "_type": "span",
               "marks": [
-                "jjnugPWkmbe8"
+                "utKpQ2KOTd3N"
               ]
             },
             {
-              "_key": "MG6PwQqkjW9o",
+              "_key": "G9hkdVflErXF",
               "text": " · Thanksgiving · ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "7ikamWPa1O9R",
+              "_key": "AfmjDmqv89tg",
               "text": "Closed",
               "_type": "span",
               "marks": [
-                "lSsSKFVPixWJ"
+                "1zK84SskYmZ9"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "time",
-              "_key": "jjnugPWkmbe8",
+              "_key": "utKpQ2KOTd3N",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-11-26",
@@ -420,7 +420,7 @@
             },
             {
               "tag": "strong",
-              "_key": "lSsSKFVPixWJ",
+              "_key": "1zK84SskYmZ9",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-j5zge4rk": ""
@@ -435,20 +435,20 @@
       "html": "<p><time datetime=\"2026-12-31\" data-astro-cid-j5zge4rk=\"\">31 Dec</time> · New Year&#x27;s Eve · 17:00–01:00</p>",
       "value": [
         {
-          "_key": "ulknleutiL1Z",
+          "_key": "VA1oTpE2Hf7a",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wCyC4SQt2NRv",
+              "_key": "MLfNcwrmzGs4",
               "text": "31 Dec",
               "_type": "span",
               "marks": [
-                "cekV2pTBwi4k"
+                "gq82f67VBlTS"
               ]
             },
             {
-              "_key": "Ydm0bCT5A5Ad",
+              "_key": "zazSyS4vcAAl",
               "text": " · New Year's Eve · 17:00–01:00",
               "_type": "span",
               "marks": []
@@ -457,7 +457,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "cekV2pTBwi4k",
+              "_key": "gq82f67VBlTS",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-12-31",
@@ -470,35 +470,15 @@
       "format": "portable-text-1"
     },
     "locationpage-paragraph-2": {
-      "html": "Reservations by Resy. The bar and the counter by the oven are always kept for walk-ins.",
-      "value": [
-        {
-          "_key": "JknqSJbHenLZ",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "y2PRHtZfYV4e",
-              "text": "Reservations by Resy. The bar and the counter by the oven are always kept for walk-ins.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "locationpage-paragraph-3": {
       "html": "Birthdays, rehearsal dinners and team suppers, with a set menu cooked over the oak fire.",
       "value": [
         {
-          "_key": "GW70672pgRPv",
+          "_key": "GVPScZft1y86",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wkJlVKvNHRik",
+              "_key": "Ejep7YzblIG7",
               "text": "Birthdays, rehearsal dinners and team suppers, with a set menu cooked over the oak fire.",
               "_type": "span",
               "marks": []
@@ -509,45 +489,45 @@
       ],
       "format": "portable-text-1"
     },
-    "locationpage-paragraph-4": {
+    "locationpage-paragraph-3": {
       "html": "<p><a href=\"tel:+14155550173\">+1 415 555 0173</a><br/><a href=\"mailto:mission@fiamma.co\">mission@fiamma.co</a></p>",
       "value": [
         {
-          "_key": "rrpCLycIOPys",
+          "_key": "DTIpog00N9tV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "8S6hMD5Yao77",
+              "_key": "1NZuS1KdiR5u",
               "text": "+1 415 555 0173",
               "_type": "span",
               "marks": [
-                "RrPglLUV8ciz"
+                "mquDTyFI8OrS"
               ]
             },
             {
-              "_key": "UDcJRltk9ZWc",
+              "_key": "9739CRgI6WaE",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "JsmjFgR0wWTa",
+              "_key": "VLS3axL5NxQX",
               "text": "mission@fiamma.co",
               "_type": "span",
               "marks": [
-                "xPrtSmte7dZD"
+                "DGmYAwjzIpMT"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "RrPglLUV8ciz",
+              "_key": "mquDTyFI8OrS",
               "href": "tel:+14155550173",
               "_type": "link"
             },
             {
-              "_key": "xPrtSmte7dZD",
+              "_key": "DGmYAwjzIpMT",
               "href": "mailto:mission@fiamma.co",
               "_type": "link"
             }
@@ -556,16 +536,16 @@
       ],
       "format": "portable-text-1"
     },
-    "locationpage-paragraph-5": {
+    "locationpage-paragraph-4": {
       "html": "Step-free entrance on Valencia St, accessible restroom at the back of the dining room, high chairs on request.",
       "value": [
         {
-          "_key": "dEMFg1TmLPif",
+          "_key": "Y5Licui9KFhQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2hMSA8kxc7WV",
+              "_key": "2wfRNCVKE7Kz",
               "text": "Step-free entrance on Valencia St, accessible restroom at the back of the dining room, high chairs on request.",
               "_type": "span",
               "marks": []
@@ -576,16 +556,16 @@
       ],
       "format": "portable-text-1"
     },
-    "locationpage-paragraph-6": {
+    "locationpage-paragraph-5": {
       "html": "Street parking is tight after 6pm. 16th St BART is a 6-minute walk; bike racks out front.",
       "value": [
         {
-          "_key": "z0xQGfDE7SO6",
+          "_key": "MwKcmEcg65D3",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "MW0Nj96Z1r5b",
+              "_key": "yD5tXGRZmDEX",
               "text": "Street parking is tight after 6pm. 16th St BART is a 6-minute walk; bike racks out front.",
               "_type": "span",
               "marks": []
@@ -608,24 +588,24 @@
       "html": "<p>Lunch 11:30–14:30<br/>Dinner 17:00–23:00</p>",
       "value": [
         {
-          "_key": "GgVAzkPtE4DK",
+          "_key": "yVCRPR0sybge",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "jc6KVQMI5mMp",
+              "_key": "UkrycCdnjcBC",
               "text": "Lunch 11:30–14:30",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "zYROBe8zaWvL",
+              "_key": "asR19K4sZ21q",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "RkjsrhVnybDX",
+              "_key": "yW4JdVffZERU",
               "text": "Dinner 17:00–23:00",
               "_type": "span",
               "marks": []
@@ -640,12 +620,12 @@
       "html": "All day 12:00–21:00",
       "value": [
         {
-          "_key": "HvKHcH2imthe",
+          "_key": "DOYZxXdYekOY",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WSdUUOuIu4Yh",
+              "_key": "2EkGBr5ATzKQ",
               "text": "All day 12:00–21:00",
               "_type": "span",
               "marks": []

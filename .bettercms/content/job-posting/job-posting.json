@@ -1,5 +1,5 @@
 {
-  "id": "e3f184e1-dba5-46a5-9ed1-eb20b10f256c",
+  "id": "1caea2e4-8e6c-4f45-8e6c-fc829918a588",
   "model": "job-posting",
   "slug": "job-posting",
   "locale": null,
@@ -8,8 +8,8 @@
     "hero-term": "Apply by",
     "hero-text": "Hiring manager",
     "hero-image": {
-      "id": "2cf4edd5-2dcf-46ef-b892-602da45cdb09",
-      "url": "https://cdn.bettercms.ai/media/2cf4edd5-2dcf-46ef-b892-602da45cdb09/192.jpg?v=1",
+      "id": "d892c0d3-7ab9-4d62-b4b1-4adc3a5f35b9",
+      "url": "https://cdn.bettercms.ai/media/d892c0d3-7ab9-4d62-b4b1-4adc3a5f35b9/192.jpg?v=1",
       "name": "192.jpg",
       "altText": "Luis Ortega"
     },
@@ -17,12 +17,12 @@
       "html": "Turn rough castings into pans people keep for fifty years. You&#x27;ll own grinding, machining and the first seasoning coat, and within a year you&#x27;ll train the next technician.",
       "value": [
         {
-          "_key": "ZkZDeJWKDqFH",
+          "_key": "kwuo05jvdjUH",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "sPk84aIpju4r",
+              "_key": "JpQwa1eF5ggq",
               "text": "Turn rough castings into pans people keep for fifty years. You'll own grinding, machining and the first seasoning coat, and within a year you'll train the next technician.",
               "_type": "span",
               "marks": []
@@ -36,32 +36,32 @@
     "hero-items": {
       "repeatable": [
         {
-          "_id": "_iGx9LO2eq",
-          "_key": "mbx4hwgjn5t",
+          "_id": "rxFKGG5hth",
+          "_key": "m1s5iottlfkd",
           "term": "Department",
           "definition": "Workshop"
         },
         {
-          "_id": "hkh_KB6fFD",
-          "_key": "m1irikbp3u9r",
+          "_id": "7V7k2lcYhk",
+          "_key": "m248agkh45if",
           "term": "Employment",
           "definition": "Full-time"
         },
         {
-          "_id": "BDn3PMYanf",
-          "_key": "m2aulxthqiws",
+          "_id": "Un2DwurIbr",
+          "_key": "m24tyxebgsla",
           "term": "Workplace",
           "definition": "On-site"
         },
         {
-          "_id": "muFzJbbC1G",
-          "_key": "m2fkn855nlf0",
+          "_id": "diVVuoWjSU",
+          "_key": "m1w71npom9iu",
           "term": "Location",
           "definition": "Bend Foundry, Bend, Oregon"
         },
         {
-          "_id": "QUBLo8SlV7",
-          "_key": "maw3sfltn33",
+          "_id": "_YRgQotTqm",
+          "_key": "mauy7ufdbxc",
           "term": "Salary",
           "definition": "$52,000–$61,000 USD per year"
         }
@@ -80,12 +80,12 @@
       "html": "We read every application and reply within a week, whatever the answer.",
       "value": [
         {
-          "_key": "sSx7DrSfA5In",
+          "_key": "WiYlikZF1rF4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "8fdFCSQan5YI",
+              "_key": "G2rTNOIqtg7s",
               "text": "We read every application and reply within a week, whatever the answer.",
               "_type": "span",
               "marks": []
@@ -100,23 +100,23 @@
       "html": "<time datetime=\"2026-11-30\" data-astro-cid-x3fzh4ip=\"\">30 November 2026</time>",
       "value": [
         {
-          "_key": "4lJgOV6Kdk4R",
+          "_key": "ZtPbdTeCY9WV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "TA7z0ECfxJ1o",
+              "_key": "4Wb1WDvjGSts",
               "text": "30 November 2026",
               "_type": "span",
               "marks": [
-                "2cVaVmqFOMVG"
+                "ZTdXwH1D5ej2"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "time",
-              "_key": "2cVaVmqFOMVG",
+              "_key": "ZTdXwH1D5ej2",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-11-30",
@@ -129,10 +129,6 @@
       "format": "portable-text-1"
     },
     "hero-subheading": "Apply for this role",
-    "hero-aside-label": "Role details",
-    "jobposting-button": {
-      "href": "/company-people/#careers-list",
-      "label": "Careers"
-    }
+    "hero-aside-label": "Role details"
   }
 }

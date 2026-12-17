@@ -1,5 +1,5 @@
 {
-  "id": "cdf0e7e0-2034-4af2-948a-e7af3a04b390",
+  "id": "6d83dacd-d004-446a-bf4c-0b0b91a3fc9c",
   "model": "legal-policy",
   "slug": "legal-policy",
   "locale": null,
@@ -8,12 +8,12 @@
       "html": "<p>1. Lifetime warranty</p>",
       "value": [
         {
-          "_key": "qqBcR3WBRx1n",
+          "_key": "g4k7fCFcUjvY",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "myitdrNSTzQH",
+              "_key": "CCUlAcqHXTBg",
               "text": "1. Lifetime warranty",
               "_type": "span",
               "marks": []
@@ -27,18 +27,18 @@
     "legalpolicy-cards": {
       "repeatable": [
         {
-          "_id": "lf5W2xsW3H",
-          "_key": "mxa313whepl",
+          "_id": "pkr9IxzvQ5",
+          "_key": "m1nayp43ty5g",
           "text": {
             "html": "In plain English",
             "value": [
               {
-                "_key": "TWwAOKh9yvGn",
+                "_key": "oD5AppaqIeTv",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "osWdf2Y2pmqv",
+                    "_key": "XOSoZJBHkixR",
                     "text": "In plain English",
                     "_type": "span",
                     "marks": []
@@ -53,20 +53,20 @@
             "html": "<h3><span class=\"num\" data-astro-cid-htweecef=\"\">1.1</span> What&#x27;s covered</h3>",
             "value": [
               {
-                "_key": "6X2ydPeftmMT",
+                "_key": "z4qyGfJiCuuc",
                 "_type": "block",
                 "style": "h3",
                 "children": [
                   {
-                    "_key": "X5Rk3E9TP3xx",
+                    "_key": "P4wORivnM0O0",
                     "text": "1.1",
                     "_type": "span",
                     "marks": [
-                      "pYOJRbvM7N6d"
+                      "lyH8mpRZL7Ib"
                     ]
                   },
                   {
-                    "_key": "RnzUaSSuVk0O",
+                    "_key": "h516Upg7VH1M",
                     "text": " What's covered",
                     "_type": "span",
                     "marks": []
@@ -75,7 +75,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "pYOJRbvM7N6d",
+                    "_key": "lyH8mpRZL7Ib",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-htweecef": ""
@@ -91,12 +91,12 @@
             "html": "If it cracks, warps or a weld fails, we replace it. Forever.",
             "value": [
               {
-                "_key": "mcxRgzVH4jmO",
+                "_key": "QqctWPRP3nqC",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "mVTQOvqViD5K",
+                    "_key": "O2QAU7CkFZcX",
                     "text": "If it cracks, warps or a weld fails, we replace it. Forever.",
                     "_type": "span",
                     "marks": []
@@ -111,12 +111,12 @@
             "html": "Caldera warrants every cast iron and carbon steel product against defects in materials and workmanship, including cracking, warping beyond 1.5 mm and weld failure, for the life of the product.",
             "value": [
               {
-                "_key": "Zi9AcKp7FVL7",
+                "_key": "BXgt3fPmCl8n",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "B8w4nGmzOOth",
+                    "_key": "d5EsDWXonsWk",
                     "text": "Caldera warrants every cast iron and carbon steel product against defects in materials and workmanship, including cracking, warping beyond 1.5 mm and weld failure, for the life of the product.",
                     "_type": "span",
                     "marks": []
@@ -129,18 +129,18 @@
           }
         },
         {
-          "_id": "idwoCfSCdF",
-          "_key": "m26p32nk0pr",
+          "_id": "WABH3p0gIl",
+          "_key": "mcd1kbvkl6b",
           "text": {
             "html": "In plain English",
             "value": [
               {
-                "_key": "ssJz2bx0uWqV",
+                "_key": "hOvNlQh60M90",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Zy0DnrjZLfY3",
+                    "_key": "4nHH6qifByzy",
                     "text": "In plain English",
                     "_type": "span",
                     "marks": []
@@ -155,20 +155,20 @@
             "html": "<h3><span class=\"num\" data-astro-cid-htweecef=\"\">1.2</span> What isn&#x27;t</h3>",
             "value": [
               {
-                "_key": "mudrRdPMqSIi",
+                "_key": "wpRACJRQ1rQB",
                 "_type": "block",
                 "style": "h3",
                 "children": [
                   {
-                    "_key": "evKGy1E8hvCX",
+                    "_key": "qxzNQFYbUlcN",
                     "text": "1.2",
                     "_type": "span",
                     "marks": [
-                      "JNply7ARPjia"
+                      "WYhsWJ0Oq3GD"
                     ]
                   },
                   {
-                    "_key": "saK6zmBOECA4",
+                    "_key": "bBdLdbT4pOIV",
                     "text": " What isn't",
                     "_type": "span",
                     "marks": []
@@ -177,7 +177,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "JNply7ARPjia",
+                    "_key": "WYhsWJ0Oq3GD",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-htweecef": ""
@@ -193,12 +193,12 @@
             "html": "Rust and worn seasoning are fixable, not faults. We&#x27;ll show you how.",
             "value": [
               {
-                "_key": "HGmQaX2ncqG5",
+                "_key": "jgFmgknd7yzr",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "BLjMXQvK4Cf1",
+                    "_key": "NpFqD85lk04O",
                     "text": "Rust and worn seasoning are fixable, not faults. We'll show you how.",
                     "_type": "span",
                     "marks": []
@@ -213,12 +213,12 @@
             "html": "Rust, seasoning loss, discolouration and damage from misuse — including thermal shock from cold water on a hot pan — are not defects.",
             "value": [
               {
-                "_key": "TWr2LPcCAPPz",
+                "_key": "8rrDTviVFusd",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "MTjQz2ZZRF9l",
+                    "_key": "G5tbBOewaWnV",
                     "text": "Rust, seasoning loss, discolouration and damage from misuse — including thermal shock from cold water on a hot pan — are not defects.",
                     "_type": "span",
                     "marks": []
@@ -235,8 +235,8 @@
     "legalpolicy-items": {
       "repeatable": [
         {
-          "_id": "84_9G3IwdD",
-          "_key": "m17epidqzmqg",
+          "_id": "qlbWb52aRG",
+          "_key": "mbrlx5ciihz",
           "button": {
             "href": "https://caldera.bettercms.site/media/legal/warranty-returns-v2-1.pdf",
             "label": "PDF, 186 KB"
@@ -246,23 +246,23 @@
             "html": "<p><time datetime=\"2025-03-01\" data-astro-cid-htweecef=\"\">1 Mar 2025</time></p>",
             "value": [
               {
-                "_key": "29KWbblph6tL",
+                "_key": "97CmqMzRCcUX",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "mczDZ0eROTcB",
+                    "_key": "m3TVCwHrMtyo",
                     "text": "1 Mar 2025",
                     "_type": "span",
                     "marks": [
-                      "w3ZciKy4O3ZJ"
+                      "5AwgjDPDKSp3"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "w3ZciKy4O3ZJ",
+                    "_key": "5AwgjDPDKSp3",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2025-03-01",
@@ -278,12 +278,12 @@
             "html": "Returns window extended from 30 to 45 days.",
             "value": [
               {
-                "_key": "4xAV7mNOe4gB",
+                "_key": "LTxLBY23NOio",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "9U3s0g3dnTGo",
+                    "_key": "ruwbPsAmVZRQ",
                     "text": "Returns window extended from 30 to 45 days.",
                     "_type": "span",
                     "marks": []
@@ -296,8 +296,8 @@
           }
         },
         {
-          "_id": "XmOPbFt8r_",
-          "_key": "m31eyhvu82c",
+          "_id": "Uwmlg2J0xD",
+          "_key": "mldo2cfsmim",
           "button": {
             "href": "https://caldera.bettercms.site/media/legal/warranty-returns-v2-0.pdf",
             "label": "PDF, 171 KB"
@@ -307,23 +307,23 @@
             "html": "<p><time datetime=\"2024-01-15\" data-astro-cid-htweecef=\"\">15 Jan 2024</time></p>",
             "value": [
               {
-                "_key": "CRIrMTud9SXf",
+                "_key": "Z3lESFZlCz4A",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "4JvhdxxyBvWC",
+                    "_key": "S9Kwr5dmSNmg",
                     "text": "15 Jan 2024",
                     "_type": "span",
                     "marks": [
-                      "ZwzqfjwotUUe"
+                      "zuutI2NqRpRl"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "time",
-                    "_key": "ZwzqfjwotUUe",
+                    "_key": "zuutI2NqRpRl",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2024-01-15",
@@ -339,12 +339,12 @@
             "html": "Carbon steel added to the lifetime warranty.",
             "value": [
               {
-                "_key": "Rh8XHhHEtAKN",
+                "_key": "SOkDREyRXxYw",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "5HmwZnNrKTgt",
+                    "_key": "DuoMnMr17ymE",
                     "text": "Carbon steel added to the lifetime warranty.",
                     "_type": "span",
                     "marks": []
@@ -362,12 +362,12 @@
       "html": "<p>2. Returns</p>",
       "value": [
         {
-          "_key": "iTVniFQxHco7",
+          "_key": "tBiBr0m6IROK",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "E0Kok0OnHYaq",
+              "_key": "0p2ofZ8FlZ2n",
               "text": "2. Returns",
               "_type": "span",
               "marks": []
@@ -382,12 +382,12 @@
       "html": "<p>3. Version history</p>",
       "value": [
         {
-          "_key": "42YUebxtxHp6",
+          "_key": "1gNqUQUFLn8h",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "DRdy51RSmrHg",
+              "_key": "NY2CYOeiTl6x",
               "text": "3. Version history",
               "_type": "span",
               "marks": []
@@ -404,12 +404,12 @@
       "html": "<strong>Updated 1 October 2026.</strong> This is version 3.0 of our warranty and returns policy. <a href=\"#legal-versions\">See what changed</a>",
       "value": [
         {
-          "_key": "zuEoEKi4G12Z",
+          "_key": "l4o3DrWtCGA1",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "55PGPd0XWZWm",
+              "_key": "wGJRuNBbiikc",
               "text": "Updated 1 October 2026.",
               "_type": "span",
               "marks": [
@@ -417,23 +417,23 @@
               ]
             },
             {
-              "_key": "5bvzsV6hMzoe",
+              "_key": "iCmrWLsaH56Y",
               "text": " This is version 3.0 of our warranty and returns policy. ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "1ZalIIYjSaah",
+              "_key": "fxQYxN2juDO6",
               "text": "See what changed",
               "_type": "span",
               "marks": [
-                "zottBGMVj5Pk"
+                "avVIZ3TcIUfN"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "zottBGMVj5Pk",
+              "_key": "avVIZ3TcIUfN",
               "href": "#legal-versions",
               "_type": "link"
             }
@@ -446,20 +446,20 @@
       "html": "<h2><span class=\"num\" data-astro-cid-htweecef=\"\">1.</span> Lifetime warranty</h2>",
       "value": [
         {
-          "_key": "NBjbCnA4G4ub",
+          "_key": "pClaTwEvIk9o",
           "_type": "block",
           "style": "h2",
           "children": [
             {
-              "_key": "arFiMsEt2GN7",
+              "_key": "twqW03ZHOVaY",
               "text": "1.",
               "_type": "span",
               "marks": [
-                "o56pgabTsTnM"
+                "3gx2J77n9CoN"
               ]
             },
             {
-              "_key": "xXieHvb3wdJw",
+              "_key": "wKN9OLcURFrY",
               "text": " Lifetime warranty",
               "_type": "span",
               "marks": []
@@ -468,7 +468,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "o56pgabTsTnM",
+              "_key": "3gx2J77n9CoN",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-htweecef": ""
@@ -486,26 +486,26 @@
       "html": "<p>Effective <time datetime=\"2026-10-01\" data-astro-cid-htweecef=\"\">1 October 2026</time> · Version 3.0</p>",
       "value": [
         {
-          "_key": "0rmwgypFEiuY",
+          "_key": "v7L3SoyhGi9e",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "lP0djyUgPoj7",
+              "_key": "3doi3bi4sf4n",
               "text": "Effective ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "mOjh9cgKkxX5",
+              "_key": "PMQNKAMJicQx",
               "text": "1 October 2026",
               "_type": "span",
               "marks": [
-                "40hn5fj8nHZK"
+                "sA6LfdqqSBgV"
               ]
             },
             {
-              "_key": "S0nFiyv9sOuJ",
+              "_key": "6nAUeuGKP682",
               "text": " · Version 3.0",
               "_type": "span",
               "marks": []
@@ -514,7 +514,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "40hn5fj8nHZK",
+              "_key": "sA6LfdqqSBgV",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-01",
@@ -530,12 +530,12 @@
       "html": "Cast iron and carbon steel are covered for life against cracks, warps and failed welds. Unused items can come back within 60 days for a full refund. Seasoning wear isn&#x27;t a defect.",
       "value": [
         {
-          "_key": "5yCEsUTP4OPH",
+          "_key": "pv7RpUnuq6io",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "dpx43F0OpMvs",
+              "_key": "EVnX9sQpdDCP",
               "text": "Cast iron and carbon steel are covered for life against cracks, warps and failed welds. Unused items can come back within 60 days for a full refund. Seasoning wear isn't a defect.",
               "_type": "span",
               "marks": []
@@ -550,12 +550,12 @@
       "html": "Contents",
       "value": [
         {
-          "_key": "XaLofQUqaArK",
+          "_key": "ytQMlLvHq7Fp",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "U5ZncMMjHfpv",
+              "_key": "Xmw01SkCEDbO",
               "text": "Contents",
               "_type": "span",
               "marks": []
@@ -570,12 +570,12 @@
       "html": "Unused items in original packaging may be returned within 60 days of delivery for a full refund to the original payment method.",
       "value": [
         {
-          "_key": "VUBbtXIUNwXL",
+          "_key": "BqSkE0wgISZt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0p8FwUedN7cs",
+              "_key": "wBCsH8XqvPLh",
               "text": "Unused items in original packaging may be returned within 60 days of delivery for a full refund to the original payment method.",
               "_type": "span",
               "marks": []
@@ -590,26 +590,26 @@
       "html": "<p>Start a return at <a href=\"/returns\">caldera.bettercms.site/returns</a> with your order number. We email a prepaid label within one business day.</p>",
       "value": [
         {
-          "_key": "1aBQE3E1L0j0",
+          "_key": "19oGFpB38bOc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "hMpPqpQtUf9r",
+              "_key": "CojKBJQUdQh4",
               "text": "Start a return at ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "G53AbSzFMYwb",
+              "_key": "f3GePSxVlK3N",
               "text": "caldera.bettercms.site/returns",
               "_type": "span",
               "marks": [
-                "G7Jgt1Oe33V3"
+                "Za4ll78XesMR"
               ]
             },
             {
-              "_key": "zdnutFNhSB0w",
+              "_key": "I1bM6wFEjKrY",
               "text": " with your order number. We email a prepaid label within one business day.",
               "_type": "span",
               "marks": []
@@ -617,7 +617,7 @@
           ],
           "markDefs": [
             {
-              "_key": "G7Jgt1Oe33V3",
+              "_key": "Za4ll78XesMR",
               "href": "/returns",
               "_type": "link"
             }
@@ -630,26 +630,26 @@
       "html": "<p>Questions about this policy? Email <a href=\"mailto:care@caldera.co\">care@caldera.co</a>.</p>",
       "value": [
         {
-          "_key": "Lm2BUCREMWXk",
+          "_key": "BikVgfkMrl3E",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wRIRkXVaD1RX",
+              "_key": "LGnVzFCm2a46",
               "text": "Questions about this policy? Email ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "ycu6OPqEgY4k",
+              "_key": "I8UeKTCl0xxF",
               "text": "care@caldera.co",
               "_type": "span",
               "marks": [
-                "Tf5FWvdqXfTA"
+                "pC9cDEWU4UP1"
               ]
             },
             {
-              "_key": "54xb1bubBpLO",
+              "_key": "w8oqwxFs0u4F",
               "text": ".",
               "_type": "span",
               "marks": []
@@ -657,7 +657,7 @@
           ],
           "markDefs": [
             {
-              "_key": "Tf5FWvdqXfTA",
+              "_key": "pC9cDEWU4UP1",
               "href": "mailto:care@caldera.co",
               "_type": "link"
             }
@@ -670,20 +670,20 @@
       "html": "<h2><span class=\"num\" data-astro-cid-htweecef=\"\">2.</span> Returns</h2>",
       "value": [
         {
-          "_key": "3GZeVOInuC8y",
+          "_key": "8PQTRX3XQFnF",
           "_type": "block",
           "style": "h2",
           "children": [
             {
-              "_key": "Qd3fPROFhqv2",
+              "_key": "cCdE7M3y9xPU",
               "text": "2.",
               "_type": "span",
               "marks": [
-                "DimAO5Al0hRH"
+                "RDIC1AuESOCQ"
               ]
             },
             {
-              "_key": "xk7CUETVRcAZ",
+              "_key": "daNsIjgK6fdo",
               "text": " Returns",
               "_type": "span",
               "marks": []
@@ -692,7 +692,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "DimAO5Al0hRH",
+              "_key": "RDIC1AuESOCQ",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-htweecef": ""
@@ -708,20 +708,20 @@
       "html": "<h3><span class=\"num\" data-astro-cid-htweecef=\"\">2.1</span> 60-day window</h3>",
       "value": [
         {
-          "_key": "QCcMnTR5Sicw",
+          "_key": "oiI0vz51AEnf",
           "_type": "block",
           "style": "h3",
           "children": [
             {
-              "_key": "Eohp2PGiPuuo",
+              "_key": "48E40LRJmUoD",
               "text": "2.1",
               "_type": "span",
               "marks": [
-                "QaLYy1w41geO"
+                "1GsOlpDpOjzl"
               ]
             },
             {
-              "_key": "ZcFbkU3CqZUZ",
+              "_key": "avfabuMgxfjz",
               "text": " 60-day window",
               "_type": "span",
               "marks": []
@@ -730,7 +730,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "QaLYy1w41geO",
+              "_key": "1GsOlpDpOjzl",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-htweecef": ""
@@ -746,20 +746,20 @@
       "html": "<h3><span class=\"num\" data-astro-cid-htweecef=\"\">2.2</span> How to start a return</h3>",
       "value": [
         {
-          "_key": "hi0aVzRH6u6k",
+          "_key": "L13Pj770DH6W",
           "_type": "block",
           "style": "h3",
           "children": [
             {
-              "_key": "lzFypLKMokWk",
+              "_key": "CBBcoWI5Gic1",
               "text": "2.2",
               "_type": "span",
               "marks": [
-                "QwGMBcPSZj5A"
+                "p4SRmjCbq3BS"
               ]
             },
             {
-              "_key": "v1zUwX2LMzmn",
+              "_key": "N5EPTyrR6M2k",
               "text": " How to start a return",
               "_type": "span",
               "marks": []
@@ -768,7 +768,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "QwGMBcPSZj5A",
+              "_key": "p4SRmjCbq3BS",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-htweecef": ""
@@ -784,20 +784,20 @@
       "html": "<h2><span class=\"num\" data-astro-cid-htweecef=\"\">3.</span> Version history</h2>",
       "value": [
         {
-          "_key": "MiQJR52oE4Hn",
+          "_key": "o1zuOLYP7KN2",
           "_type": "block",
           "style": "h2",
           "children": [
             {
-              "_key": "pLNJeQitcxZE",
+              "_key": "e30p0vfYojcu",
               "text": "3.",
               "_type": "span",
               "marks": [
-                "mgIiX6v1wHzj"
+                "84Zz3AD7BPns"
               ]
             },
             {
-              "_key": "s6MTOBXmvcRg",
+              "_key": "EFtyRk8dv1aJ",
               "text": " Version history",
               "_type": "span",
               "marks": []
@@ -806,7 +806,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "mgIiX6v1wHzj",
+              "_key": "84Zz3AD7BPns",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-htweecef": ""
@@ -822,23 +822,23 @@
       "html": "<p><time datetime=\"2026-10-01\" data-astro-cid-htweecef=\"\">1 Oct 2026</time></p>",
       "value": [
         {
-          "_key": "tdS4eD1LMkD1",
+          "_key": "7lvGToHkliYe",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "lcFKRY4mN5Iw",
+              "_key": "NFLuWM97KYqM",
               "text": "1 Oct 2026",
               "_type": "span",
               "marks": [
-                "1tq3FgTOZMPh"
+                "vcG9MGvMJciz"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "time",
-              "_key": "1tq3FgTOZMPh",
+              "_key": "vcG9MGvMJciz",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-01",
@@ -854,12 +854,12 @@
       "html": "Current version.",
       "value": [
         {
-          "_key": "yqToWAZInpZn",
+          "_key": "MBHb8Kyh3ZQK",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "3VUgufFHhoHD",
+              "_key": "j6ZB2UzpztKh",
               "text": "Current version.",
               "_type": "span",
               "marks": []

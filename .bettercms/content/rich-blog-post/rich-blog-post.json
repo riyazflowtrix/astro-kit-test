@@ -1,5 +1,5 @@
 {
-  "id": "19f1495e-d0d1-45a4-8379-22394774deb9",
+  "id": "80fe753d-0202-495b-9e14-ee5f17c0cc8f",
   "model": "rich-blog-post",
   "slug": "rich-blog-post",
   "locale": null,
@@ -8,8 +8,8 @@
     "faq-text": "Gear for one 900 g loaf",
     "faq-embed": "https://www.youtube-nocookie.com/embed/Kc7sqbW3f8Y",
     "faq-image": {
-      "id": "3f47ecd2-463a-4414-b720-e439e9ad5721",
-      "url": "https://cdn.bettercms.ai/media/3f47ecd2-463a-4414-b720-e439e9ad5721/160.jpg?v=1",
+      "id": "92b98189-4c35-412c-92ab-a403e584b140",
+      "url": "https://cdn.bettercms.ai/media/92b98189-4c35-412c-92ab-a403e584b140/160.jpg?v=1",
       "name": "160.jpg",
       "altText": "Portrait of Priya Nair"
     },
@@ -17,12 +17,12 @@
       "html": "No starter, no oven, no proofing basket. A Dutch oven, a bag of coals and a dough you mix at lunch.",
       "value": [
         {
-          "_key": "BXHImOQ3Z1zN",
+          "_key": "4YvM1Duq9z5W",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "B5sZI3MLnSFy",
+              "_key": "Pnha1ouY0OaP",
               "text": "No starter, no oven, no proofing basket. A Dutch oven, a bag of coals and a dough you mix at lunch.",
               "_type": "span",
               "marks": []
@@ -36,20 +36,20 @@
     "faq-items": {
       "repeatable": [
         {
-          "_id": "GwES0ynzff",
-          "_key": "mrzvto8kxnq",
+          "_id": "MfAw-gjsbI",
+          "_key": "m19xer1lnocl",
           "link": "What you need",
           "link-b": ""
         },
         {
-          "_id": "21j-y2DaoX",
-          "_key": "mkv10cszr3z",
+          "_id": "uDT7scCRpR",
+          "_key": "mq5i5n5dyrw",
           "link": "Mix at lunch, bake at dusk",
           "link-b": "Shaping without a counter"
         },
         {
-          "_id": "yp3-07wx3m",
-          "_key": "m4uuyudeod",
+          "_id": "l1tjtl4FSR",
+          "_key": "m1yrysgcood4",
           "link": "Bake",
           "link-b": ""
         }
@@ -59,24 +59,24 @@
     "faq-links": {
       "repeatable": [
         {
-          "_id": "d83B1S7aJt",
-          "_key": "m1fk3zdkldxc",
+          "_id": "tjQlZQYaeP",
+          "_key": "m1ka706wn7g4",
           "button": {
             "href": "/journal/topics/recipes",
             "label": "Recipes"
           }
         },
         {
-          "_id": "5yCla6LT_x",
-          "_key": "mdu3q0hguqh",
+          "_id": "qWAVATUqQq",
+          "_key": "me2p756udh8",
           "button": {
             "href": "/journal/topics/camp",
             "label": "Camp cooking"
           }
         },
         {
-          "_id": "3L144UoXBg",
-          "_key": "m2bxbsz4l02u",
+          "_id": "YcmqqViiLp",
+          "_key": "m248ppi5vpqy",
           "button": {
             "href": "/journal/topics/cast-iron",
             "label": "Cast iron"
@@ -89,12 +89,12 @@
       "html": "Swap up to 150 g. Add 20 g more water, the bran drinks it.",
       "value": [
         {
-          "_key": "ZXgOmUrY9Eh4",
+          "_key": "3PT2G5ws5tIM",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "3EBwQxMewllk",
+              "_key": "rYOvsu0Yi9h6",
               "text": "Swap up to 150 g. Add 20 g more water, the bran drinks it.",
               "_type": "span",
               "marks": []
@@ -109,12 +109,12 @@
       "html": "<p>Shop the Dutch oven →</p>",
       "value": [
         {
-          "_key": "hVtDufENyRdT",
+          "_key": "SwaYk8xyumxp",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "hFValEmyyOJa",
+              "_key": "Gn46Q0GQKzHy",
               "text": "Shop the Dutch oven →",
               "_type": "span",
               "marks": []
@@ -135,36 +135,38 @@
     "faq-caption": "Loaf number three of the trip, Deschutes National Forest.",
     "faq-eyebrow": "Featured",
     "faq-image-2": {
-      "id": "b4fccb43-1fa0-4d8e-8065-7c4a64248ac3",
-      "url": "https://cdn.bettercms.ai/media/b4fccb43-1fa0-4d8e-8065-7c4a64248ac3/1000.jpg?v=1",
+      "id": "7d7d0051-6042-447a-9a06-7bd6d916e5fd",
+      "url": "https://cdn.bettercms.ai/media/7d7d0051-6042-447a-9a06-7bd6d916e5fd/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "A crusty round loaf on a parchment sling beside a smoking Dutch oven"
     },
     "faq-image-3": {
-      "url": "https://cdn.bettercms.ai/media/6c7a175f-762f-4883-b95d-0df197d7b808/1000.jpg?v=1",
+      "id": "b0a6618d-7cb7-4279-bd04-ff85e7096ef2",
+      "url": "https://cdn.bettercms.ai/media/b0a6618d-7cb7-4279-bd04-ff85e7096ef2/1000.jpg?v=1",
+      "name": "1000.jpg",
       "altText": "A shaggy dough in a steel bowl on a camp table"
     },
     "faq-image-4": {
-      "id": "9be40602-755f-464f-a682-60ed7da2c694",
-      "url": "https://cdn.bettercms.ai/media/9be40602-755f-464f-a682-60ed7da2c694/400.jpg?v=1",
+      "id": "71356249-91ba-4d28-a21e-4430157682fb",
+      "url": "https://cdn.bettercms.ai/media/71356249-91ba-4d28-a21e-4430157682fb/400.jpg?v=1",
       "name": "400.jpg",
       "altText": "Ember Dutch Oven 5.5qt"
     },
     "faq-items-2": {
       "repeatable": [
         {
-          "_id": "ZdHQImYsrf",
-          "_key": "m3h0jp16c0j",
+          "_id": "K2UYh6INC7",
+          "_key": "m1bvux7kf4ry",
           "table-cell": {
             "html": "5.5 qt Dutch oven",
             "value": [
               {
-                "_key": "0OP1G3mI43dB",
+                "_key": "I19RV3HlfH38",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "iJDVfNDgaNel",
+                    "_key": "JOcTiDEQ5NKx",
                     "text": "5.5 qt Dutch oven",
                     "_type": "span",
                     "marks": []
@@ -179,12 +181,12 @@
             "html": "Holds steam for the first 15 minutes",
             "value": [
               {
-                "_key": "u0Co97rAJNP1",
+                "_key": "p031eGyvgNHW",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "V9ydqwEKjdex",
+                    "_key": "7lAZ97KVplXA",
                     "text": "Holds steam for the first 15 minutes",
                     "_type": "span",
                     "marks": []
@@ -197,18 +199,18 @@
           }
         },
         {
-          "_id": "Em2cMgLmuX",
-          "_key": "m1sx8xde7ypy",
+          "_id": "gOEpNWM9fa",
+          "_key": "m1vxlowabqw0",
           "table-cell": {
             "html": "18 charcoal briquettes",
             "value": [
               {
-                "_key": "O7kcyusHIzmV",
+                "_key": "KYo9emBydTCk",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "c9JIC9kFRKUH",
+                    "_key": "DxYwXjceIGYT",
                     "text": "18 charcoal briquettes",
                     "_type": "span",
                     "marks": []
@@ -223,12 +225,12 @@
             "html": "About 220°C with 12 on the lid, 6 under",
             "value": [
               {
-                "_key": "x5HrFrBKiEv3",
+                "_key": "2rNiqRwaNBZA",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "n63bFXOC6YAZ",
+                    "_key": "7bzjgkzembSl",
                     "text": "About 220°C with 12 on the lid, 6 under",
                     "_type": "span",
                     "marks": []
@@ -241,18 +243,18 @@
           }
         },
         {
-          "_id": "DA-AwgBCx8",
-          "_key": "m1sy0ig96ek6",
+          "_id": "G8cyN1H61S",
+          "_key": "mwkusqi36b8",
           "table-cell": {
             "html": "Parchment sling",
             "value": [
               {
-                "_key": "jRn7V8656aKm",
+                "_key": "2aRDiUOmMCnM",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "lwwLo8Fb7Wq4",
+                    "_key": "zfiZOGFnJx6y",
                     "text": "Parchment sling",
                     "_type": "span",
                     "marks": []
@@ -267,12 +269,12 @@
             "html": "Lowers the dough in without burnt knuckles",
             "value": [
               {
-                "_key": "LW5ru6xMj51S",
+                "_key": "ZTbfJDW3WHrf",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "0zczYqpkcKSr",
+                    "_key": "NaWhoYXbZjfD",
                     "text": "Lowers the dough in without burnt knuckles",
                     "_type": "span",
                     "marks": []
@@ -291,12 +293,12 @@
       "html": "The lid keeps rain off the dough. Keep the coals under a tarp until you need them.",
       "value": [
         {
-          "_key": "L1B9dnOOMOWV",
+          "_key": "uAeXGzbPwV4Z",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WHjE4IAfuVq9",
+              "_key": "tQJ7q6sWYSbZ",
               "text": "The lid keeps rain off the dough. Keep the coals under a tarp until you need them.",
               "_type": "span",
               "marks": []
@@ -314,37 +316,37 @@
       "html": "<span class=\"pq-name\" data-astro-cid-maqrhmad=\"\">Priya Nair</span>, <span data-astro-cid-maqrhmad=\"\">Caldera product engineering</span>",
       "value": [
         {
-          "_key": "aIbBJtqBbqSv",
+          "_key": "oNDA3haZABzL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Y84L1bQT4naa",
+              "_key": "MlrjDA9TXzu8",
               "text": "Priya Nair",
               "_type": "span",
               "marks": [
-                "BznRyaQIJxvn"
+                "In59ywWhxDdz"
               ]
             },
             {
-              "_key": "tFS1esgfvdPS",
+              "_key": "sFqPJ6YUB1kD",
               "text": ", ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "FKrJF467xTsy",
+              "_key": "E6BdhIZJ9HLi",
               "text": "Caldera product engineering",
               "_type": "span",
               "marks": [
-                "FdlACH9oL4Gu"
+                "BERvGFFxnuNL"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "BznRyaQIJxvn",
+              "_key": "In59ywWhxDdz",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-maqrhmad": ""
@@ -353,7 +355,7 @@
             },
             {
               "tag": "span",
-              "_key": "FdlACH9oL4Gu",
+              "_key": "BERvGFFxnuNL",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-maqrhmad": ""
@@ -369,28 +371,28 @@
       "html": "<p>At the centre of the loaf, with an instant-read probe pushed in from the side. <a href=\"#fnref-1\">↩</a></p>",
       "value": [
         {
-          "_key": "kmmUkmAcqYl3",
+          "_key": "7US63Z4F8RI7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "KFrZ99b0ygoS",
+              "_key": "h1hIWaUKFnHw",
               "text": "At the centre of the loaf, with an instant-read probe pushed in from the side. ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "gFMqPcM2xjPx",
+              "_key": "X1plSxDDg8ts",
               "text": "↩",
               "_type": "span",
               "marks": [
-                "N1pONOO1FbSz"
+                "sTTNyvKHIL4S"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "N1pONOO1FbSz",
+              "_key": "sTTNyvKHIL4S",
               "href": "#fnref-1",
               "_type": "link"
             }
@@ -403,34 +405,34 @@
       "html": "<p><time datetime=\"2026-09-24T09:00:00-07:00\" data-astro-cid-maqrhmad=\"\">24 September 2026</time>· Updated <time datetime=\"2026-09-30T16:20:00-07:00\" data-astro-cid-maqrhmad=\"\">30 September 2026</time>· 7 min read</p>",
       "value": [
         {
-          "_key": "FtAcST6mQVox",
+          "_key": "vUtsLpNqbmxM",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "UjfpbXiDB5aA",
+              "_key": "4y6haVNqDYbI",
               "text": "24 September 2026",
               "_type": "span",
               "marks": [
-                "MptszIwIk0fE"
+                "zm98V3oWnb3I"
               ]
             },
             {
-              "_key": "PMxD2vOVd29U",
+              "_key": "i78sxNFR3UYZ",
               "text": "· Updated ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "03cTBS75KG9b",
+              "_key": "v6VhThG8xImR",
               "text": "30 September 2026",
               "_type": "span",
               "marks": [
-                "Lrf63agE5NEn"
+                "kjabsgGSqF3M"
               ]
             },
             {
-              "_key": "uJ0Uhe01zZGJ",
+              "_key": "Cc4AIXvPIGs4",
               "text": "· 7 min read",
               "_type": "span",
               "marks": []
@@ -439,7 +441,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "MptszIwIk0fE",
+              "_key": "zm98V3oWnb3I",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-09-24T09:00:00-07:00",
@@ -448,7 +450,7 @@
             },
             {
               "tag": "time",
-              "_key": "Lrf63agE5NEn",
+              "_key": "kjabsgGSqF3M",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-09-30T16:20:00-07:00",
@@ -467,12 +469,12 @@
       "html": "Contents",
       "value": [
         {
-          "_key": "Dve3qr23GBaR",
+          "_key": "AeCUM6gzjFPw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "TuMLC6TvhqA4",
+              "_key": "v0skOgv3xKpT",
               "text": "Contents",
               "_type": "span",
               "marks": []
@@ -487,12 +489,12 @@
       "html": "Bread is the thing people assume you can&#x27;t make outside. You can, and it&#x27;s easier over coals than in most home ovens: a cast-iron Dutch oven is a steam oven with a lid.",
       "value": [
         {
-          "_key": "9MGx2XCLqyCT",
+          "_key": "oWz3O4J46BMu",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wkXsKkzlF1id",
+              "_key": "XBsuMvpGTWoc",
               "text": "Bread is the thing people assume you can't make outside. You can, and it's easier over coals than in most home ovens: a cast-iron Dutch oven is a steam oven with a lid.",
               "_type": "span",
               "marks": []
@@ -507,12 +509,12 @@
       "html": "Key takeaways",
       "value": [
         {
-          "_key": "TMEgVL9bu6Ji",
+          "_key": "01BmcIWbNQDR",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "OVoHFXOtA91I",
+              "_key": "qVXG6vNYl7rD",
               "text": "Key takeaways",
               "_type": "span",
               "marks": []
@@ -527,12 +529,12 @@
       "html": "Count your coals",
       "value": [
         {
-          "_key": "fWVmGtf8Obaq",
+          "_key": "bzmjkLGGN40M",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "kzLP40uoepse",
+              "_key": "Wh08MoUIbLzZ",
               "text": "Count your coals",
               "_type": "span",
               "marks": []
@@ -547,12 +549,12 @@
       "html": "Two-thirds on the lid, one-third underneath. Bread burns from the bottom first.",
       "value": [
         {
-          "_key": "jBURCxwyCaNf",
+          "_key": "JtnXg8TZNLhe",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "MtKhg35tF5Gm",
+              "_key": "Nz2auwuZ23Va",
               "text": "Two-thirds on the lid, one-third underneath. Bread burns from the bottom first.",
               "_type": "span",
               "marks": []
@@ -567,12 +569,12 @@
       "html": "Stir 500 g flour, 360 g warm water, 10 g salt and 4 g instant yeast until shaggy. Cover it and forget it for four hours.",
       "value": [
         {
-          "_key": "pjZqebw18vvN",
+          "_key": "GiSOkLxlakiG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wo4Ovkn1mN0Y",
+              "_key": "KF6EHdt9rxYA",
               "text": "Stir 500 g flour, 360 g warm water, 10 g salt and 4 g instant yeast until shaggy. Cover it and forget it for four hours.",
               "_type": "span",
               "marks": []
@@ -587,12 +589,12 @@
       "html": "Flour the parchment, tip the dough out and fold the four edges into the middle. Flip it seam-down and let it sit while the coals catch.",
       "value": [
         {
-          "_key": "0IAfYXR2glgT",
+          "_key": "q53mmhiQYeP7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "hbyg2234JI3z",
+              "_key": "yUxzbWEpdAy4",
               "text": "Flour the parchment, tip the dough out and fold the four edges into the middle. Flip it seam-down and let it sit while the coals catch.",
               "_type": "span",
               "marks": []
@@ -607,12 +609,12 @@
       "html": "Thin coals, patient lid. Lift it once at 20 minutes and never again.",
       "value": [
         {
-          "_key": "zdbxImWr700B",
+          "_key": "ShDWVw1Snkno",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZcCBXljw4mBG",
+              "_key": "yNjDJPK0i3PA",
               "text": "Thin coals, patient lid. Lift it once at 20 minutes and never again.",
               "_type": "span",
               "marks": []
@@ -627,12 +629,12 @@
       "html": "Baking this weekend? The Ember Dutch Oven ships in two days.",
       "value": [
         {
-          "_key": "PBDtqh4ZLofz",
+          "_key": "292PUxTsv9sY",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "dWbxskgrbmpN",
+              "_key": "LMdRmAtuIgC9",
               "text": "Baking this weekend? The Ember Dutch Oven ships in two days.",
               "_type": "span",
               "marks": []
@@ -644,38 +646,38 @@
       "format": "portable-text-1"
     },
     "faq-paragraph-11": {
-      "html": "<p>Lid on for 20 minutes, lid off for 10. Knock the base: hollow means done. A probe should read 96°C.<a href=\"#fn-1\"><sup data-astro-cid-maqrhmad=\"\">1</sup></a></p>",
+      "html": "<p>Lid on for 20 minutes, lid off for 10. Knock the base: hollow means done. A probe should read 96°C.<sup data-astro-cid-maqrhmad=\"\"><a href=\"#fn-1\">1</a></sup></p>",
       "value": [
         {
-          "_key": "uCqu6L133bFi",
+          "_key": "9ArYN9GeRrlL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YHY7I9AjuRQQ",
+              "_key": "Kll3jodJj6n6",
               "text": "Lid on for 20 minutes, lid off for 10. Knock the base: hollow means done. A probe should read 96°C.",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "vsEvYHRBLTg3",
+              "_key": "Z7NcMBMMhsdV",
               "text": "1",
               "_type": "span",
               "marks": [
-                "mH0u9DxaVcIB",
-                "gmjQCGqlt2lS"
+                "165MsycemN63",
+                "oAGSZY4vP7db"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "gmjQCGqlt2lS",
+              "_key": "oAGSZY4vP7db",
               "href": "#fn-1",
               "_type": "link"
             },
             {
               "tag": "sup",
-              "_key": "mH0u9DxaVcIB",
+              "_key": "165MsycemN63",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-maqrhmad": ""
@@ -690,12 +692,12 @@
       "html": "Never on a picnic table",
       "value": [
         {
-          "_key": "lBRLKib3x6w0",
+          "_key": "oHbTHzQjDvgV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "gQ8LwSdIGYD9",
+              "_key": "ncKUzRoGoXSo",
               "text": "Never on a picnic table",
               "_type": "span",
               "marks": []
@@ -710,12 +712,12 @@
       "html": "A loaded Dutch oven over coals scorches wood. Use the Cable Fold grate or bare ground.",
       "value": [
         {
-          "_key": "2Ial9kfYgb29",
+          "_key": "qYilCsHotcWQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "cQ3w50oUArHj",
+              "_key": "SDqp3BoSiTmB",
               "text": "A loaded Dutch oven over coals scorches wood. Use the Cable Fold grate or bare ground.",
               "_type": "span",
               "marks": []

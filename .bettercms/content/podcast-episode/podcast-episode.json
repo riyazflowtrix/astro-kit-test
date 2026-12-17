@@ -1,5 +1,5 @@
 {
-  "id": "d1620b85-4607-4048-8987-33325f951225",
+  "id": "6a730fbf-d847-400c-a722-30cebc4614d9",
   "model": "podcast-episode",
   "slug": "podcast-episode",
   "locale": null,
@@ -8,34 +8,34 @@
       "html": "<p class=\"ep-meta\"><span class=\"badge\" data-astro-cid-n4jooff2=\"\">Season 3 · Episode 42</span> <time datetime=\"2026-09-29T05:00:00-07:00\" data-astro-cid-n4jooff2=\"\">29 September 2026</time> · 48 min</p><h1>Cooking at 3,000 metres</h1><p class=\"ep-meta\">Mountain guide Inés Calderón on why water boils at 90°C up high, the one pan she carries up Aconcagua, and dinner for twelve in a snowstorm.</p><ul class=\"people\"><li><span data-astro-cid-n4jooff2=\"\">Host</span> Mei Chen</li><li><span data-astro-cid-n4jooff2=\"\">Guest</span> <a href=\"/people/ines-calderon\">Inés Calderón</a></li></ul>",
       "value": [
         {
-          "_key": "fnowCqOCZa5R",
+          "_key": "mf5dmvdFfmOU",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "W7eH6e8rDw7Q",
+              "_key": "gkSsWSqIc9zk",
               "text": "Season 3 · Episode 42",
               "_type": "span",
               "marks": [
-                "m1HAXjB9R1w5"
+                "OwOAde8vyQEL"
               ]
             },
             {
-              "_key": "lJkg8AloMLDV",
+              "_key": "HHUIDES1ynK8",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "kKINYyj9PyDD",
+              "_key": "uCNPu4iPcUnW",
               "text": "29 September 2026",
               "_type": "span",
               "marks": [
-                "MAaBvvJcQzbI"
+                "9qLkIYUMKWEX"
               ]
             },
             {
-              "_key": "v5BamFd1h4fi",
+              "_key": "iih5xBZiZy5L",
               "text": " · 48 min",
               "_type": "span",
               "marks": []
@@ -44,7 +44,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "m1HAXjB9R1w5",
+              "_key": "OwOAde8vyQEL",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""
@@ -53,7 +53,7 @@
             },
             {
               "tag": "time",
-              "_key": "MAaBvvJcQzbI",
+              "_key": "9qLkIYUMKWEX",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-09-29T05:00:00-07:00",
@@ -63,12 +63,12 @@
           ]
         },
         {
-          "_key": "adOakQlqav2m",
+          "_key": "J5ntRc3AeBDs",
           "_type": "block",
           "style": "h1",
           "children": [
             {
-              "_key": "xUEuPEeRAtgn",
+              "_key": "6216ueUfyh3b",
               "text": "Cooking at 3,000 metres",
               "_type": "span",
               "marks": []
@@ -77,12 +77,12 @@
           "markDefs": []
         },
         {
-          "_key": "MQklPR6W1j5E",
+          "_key": "ty2a3IsZM2F9",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "fbK4CoUkKLVY",
+              "_key": "n54u0RCk0NWS",
               "text": "Mountain guide Inés Calderón on why water boils at 90°C up high, the one pan she carries up Aconcagua, and dinner for twelve in a snowstorm.",
               "_type": "span",
               "marks": []
@@ -91,21 +91,21 @@
           "markDefs": []
         },
         {
-          "_key": "7e0iPyKcd9xa",
+          "_key": "c0kpO8viFAUE",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "6w1LJ6KbStKY",
+              "_key": "tawNpQI5XmDH",
               "text": "Host",
               "_type": "span",
               "marks": [
-                "a96ntm0xQL2B"
+                "fWha7lTtYQVu"
               ]
             },
             {
-              "_key": "kZFv7k0sIBsl",
+              "_key": "xX07nV93p6on",
               "text": " Mei Chen",
               "_type": "span",
               "marks": []
@@ -115,7 +115,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "a96ntm0xQL2B",
+              "_key": "fWha7lTtYQVu",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""
@@ -124,31 +124,31 @@
           ]
         },
         {
-          "_key": "LUloHbSb02Zi",
+          "_key": "GxxXAyzRvZV5",
           "_type": "block",
           "level": 1,
           "style": "normal",
           "children": [
             {
-              "_key": "Yspcoo1STuND",
+              "_key": "qN1q73PNPNSG",
               "text": "Guest",
               "_type": "span",
               "marks": [
-                "ofrb0mPneRBj"
+                "yqIBDOzQs3dv"
               ]
             },
             {
-              "_key": "vDsoxXt44Q47",
+              "_key": "WrpgPZw4Lnf9",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "FXUTfaiQgFeT",
+              "_key": "Px3xsNTANQgO",
               "text": "Inés Calderón",
               "_type": "span",
               "marks": [
-                "0gkPzmvjpVbC"
+                "UXrbF0cZCbFm"
               ]
             }
           ],
@@ -156,14 +156,14 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "ofrb0mPneRBj",
+              "_key": "yqIBDOzQs3dv",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""
               }
             },
             {
-              "_key": "0gkPzmvjpVbC",
+              "_key": "UXrbF0cZCbFm",
               "href": "/people/ines-calderon",
               "_type": "link"
             }
@@ -178,12 +178,12 @@
       "html": "Inés guides on Aconcagua and in the Cordillera Blanca. We talk altitude, fuel and feeding a team at the end of a 14-hour day.",
       "value": [
         {
-          "_key": "VQxI4pze4ETv",
+          "_key": "rBIsOiFdg66z",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ALOhYBT5chHp",
+              "_key": "eejk22I6L5pQ",
               "text": "Inés guides on Aconcagua and in the Cordillera Blanca. We talk altitude, fuel and feeding a team at the end of a 14-hour day.",
               "_type": "span",
               "marks": []
@@ -198,24 +198,24 @@
     "podcastepisode-links": {
       "repeatable": [
         {
-          "_id": "kuei35ZML4",
-          "_key": "m1sfy8lneb4",
+          "_id": "pqxceb1SZf",
+          "_key": "m2by6p8zj37g",
           "button": {
             "href": "/products/carbon-pan-8",
             "label": "Carbon Steel Pan 8\""
           }
         },
         {
-          "_id": "uAG8rkhYA7",
-          "_key": "m1be7scrj76g",
+          "_id": "BQgIgponX2",
+          "_key": "m2c9olvdf018",
           "button": {
             "href": "/recipes/one-pot-lentils",
             "label": "One-pot lentils with chorizo"
           }
         },
         {
-          "_id": "u3PZL9Mngs",
-          "_key": "mdfv8a4czp7",
+          "_id": "AxrMlNUWRt",
+          "_key": "m5a5ynleioh",
           "button": {
             "href": "https://www.ineshighaltitude.com",
             "label": "Inés's guiding company"
@@ -242,12 +242,12 @@
       "html": "<p><strong>Mei:</strong> Inés, you&#x27;ve cooked on more summits than anyone I know. What surprises people first?</p>",
       "value": [
         {
-          "_key": "jFI0yVpIu2I6",
+          "_key": "Wr0CGlOC7xbg",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "gtKYcnEqzZpk",
+              "_key": "A4xnkpLmzePo",
               "text": "Mei:",
               "_type": "span",
               "marks": [
@@ -255,7 +255,7 @@
               ]
             },
             {
-              "_key": "AfO1LhyhsF6W",
+              "_key": "jlT5CdjvoN1I",
               "text": " Inés, you've cooked on more summits than anyone I know. What surprises people first?",
               "_type": "span",
               "marks": []
@@ -271,12 +271,12 @@
       "html": "<p><strong>Inés:</strong> That pasta never cooks. Water boils at about ninety degrees up there, so everything takes twice as long and you burn twice the fuel.</p>",
       "value": [
         {
-          "_key": "6jPKTzATN7UU",
+          "_key": "Yz7rrND9owAL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "q5sJIjpWihrL",
+              "_key": "aYuUYwS1kj75",
               "text": "Inés:",
               "_type": "span",
               "marks": [
@@ -284,28 +284,8 @@
               ]
             },
             {
-              "_key": "Qzy8zCbx33Gd",
+              "_key": "3YhRQ8lwIIbG",
               "text": " That pasta never cooks. Water boils at about ninety degrees up there, so everything takes twice as long and you burn twice the fuel.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "podcastepisode-paragraph-3": {
-      "html": "Inés guides on Aconcagua and in the Cordillera Blanca. We talk altitude, fuel and feeding a team at the end of a 14-hour day.",
-      "value": [
-        {
-          "_key": "VQxI4pze4ETv",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "ALOhYBT5chHp",
-              "text": "Inés guides on Aconcagua and in the Cordillera Blanca. We talk altitude, fuel and feeding a team at the end of a 14-hour day.",
               "_type": "span",
               "marks": []
             }
@@ -319,20 +299,20 @@
       "html": "<span class=\"time\" data-astro-cid-n4jooff2=\"\">0:00</span> Intro",
       "value": [
         {
-          "_key": "fAFOVu6I7ROD",
+          "_key": "l5bkJa6hGWmB",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "UHSU7NwODhH6",
+              "_key": "OLJeJsDXR0UB",
               "text": "0:00",
               "_type": "span",
               "marks": [
-                "BT8zxfbgyXCi"
+                "NjPUsCfnbYxh"
               ]
             },
             {
-              "_key": "TvDkOGpO4KkT",
+              "_key": "ThBaErKQDq1f",
               "text": " Intro",
               "_type": "span",
               "marks": []
@@ -341,7 +321,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "BT8zxfbgyXCi",
+              "_key": "NjPUsCfnbYxh",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""
@@ -358,20 +338,20 @@
       "html": "<span class=\"time\" data-astro-cid-n4jooff2=\"\">3:12</span> Why water boils at 90°C",
       "value": [
         {
-          "_key": "p0JxwI8LLeKi",
+          "_key": "haXTxvthYaVO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4uqTF2BRgdMV",
+              "_key": "ybeb2VANv5Fk",
               "text": "3:12",
               "_type": "span",
               "marks": [
-                "WBaVrLcuL1oF"
+                "Qq6A23NhVfK3"
               ]
             },
             {
-              "_key": "CDBkoe2FyCsi",
+              "_key": "DgUMXjE0oRtk",
               "text": " Why water boils at 90°C",
               "_type": "span",
               "marks": []
@@ -380,7 +360,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "WBaVrLcuL1oF",
+              "_key": "Qq6A23NhVfK3",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""
@@ -396,20 +376,20 @@
       "html": "<span class=\"time\" data-astro-cid-n4jooff2=\"\">17:45</span> The one-pan kit list",
       "value": [
         {
-          "_key": "811LNDPcBbzs",
+          "_key": "paZbD8KZIbIf",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "e4ISuEusRIAG",
+              "_key": "uEhA0EZa1Yhp",
               "text": "17:45",
               "_type": "span",
               "marks": [
-                "Di5JMm6uUGXO"
+                "COeNGrKZVCtY"
               ]
             },
             {
-              "_key": "ftSVEdO9zBKu",
+              "_key": "KTwBV1tEIQEX",
               "text": " The one-pan kit list",
               "_type": "span",
               "marks": []
@@ -418,7 +398,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "Di5JMm6uUGXO",
+              "_key": "COeNGrKZVCtY",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""
@@ -434,20 +414,20 @@
       "html": "<span class=\"time\" data-astro-cid-n4jooff2=\"\">34:20</span> Dinner for twelve in a storm",
       "value": [
         {
-          "_key": "psKgxAxqAxBJ",
+          "_key": "Wu6xc3p0H5X4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "gftSLMW0Mrmu",
+              "_key": "W4GLZrixXM61",
               "text": "34:20",
               "_type": "span",
               "marks": [
-                "nrwmGuy2ySZA"
+                "FLff8hpvadwM"
               ]
             },
             {
-              "_key": "4J9nKqVMsGP9",
+              "_key": "vzrNMeovmKQx",
               "text": " Dinner for twelve in a storm",
               "_type": "span",
               "marks": []
@@ -456,7 +436,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "nrwmGuy2ySZA",
+              "_key": "FLff8hpvadwM",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-n4jooff2": ""

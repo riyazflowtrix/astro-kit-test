@@ -1,29 +1,25 @@
 {
-  "id": "1e0866d6-557a-4889-a72c-fae031465dd0",
+  "id": "94ae58cf-9c08-42f7-bd8f-90dfd3fa3f35",
   "model": "listings-feeds",
   "slug": "listings-feeds",
   "locale": null,
   "data": {
-    "faq-icon": {
-      "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgYXJpYS1oaWRkZW49InRydWUiIGRhdGEtYXN0cm8tY2lkLWt0Y2g3c283PSIiPjxjaXJjbGUgY3g9IjExIiBjeT0iMTEiIHI9IjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIGRhdGEtYXN0cm8tY2lkLWt0Y2g3c283PSIiPjwvY2lyY2xlPjxwYXRoIGQ9Ik0yMCAyMGwtNC00IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGRhdGEtYXN0cm8tY2lkLWt0Y2g3c283PSIiPjwvcGF0aD48L3N2Zz4=",
-      "altText": ""
-    },
     "faq-link": {
       "html": "<p>Flaxseed <mark>Seasoning</mark> Oil</p>",
       "value": [
         {
-          "_key": "fQ8NV6uBbDiJ",
+          "_key": "HU6rmeAzBpLf",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wyHZIeX6hniQ",
+              "_key": "flygbkCUP4nb",
               "text": "Flaxseed ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "AfWSt00z5i2T",
+              "_key": "TVFMSSoErh6m",
               "text": "Seasoning",
               "_type": "span",
               "marks": [
@@ -31,7 +27,7 @@
               ]
             },
             {
-              "_key": "77LRlurujYo4",
+              "_key": "d6w6IjNi9V4t",
               "text": " Oil",
               "_type": "span",
               "marks": []
@@ -42,21 +38,21 @@
       ],
       "format": "portable-text-1"
     },
-    "faq-text": "Popular:",
+    "faq-text": "Top result",
     "faq-image": {
-      "id": "52e44898-444f-411f-9073-6edc0c6da0a0",
-      "url": "https://cdn.bettercms.ai/media/52e44898-444f-411f-9073-6edc0c6da0a0/200.jpg?v=1",
+      "id": "f7e169f6-cd11-428b-a34c-c5e99ad7a131",
+      "url": "https://cdn.bettercms.ai/media/f7e169f6-cd11-428b-a34c-c5e99ad7a131/200.jpg?v=1",
       "name": "200.jpg",
       "altText": "A bottle of Caldera flaxseed seasoning oil"
     },
     "faq-items": {
       "repeatable": [
         {
-          "_id": "u6PyM_El7A",
-          "_key": "m1drq1d8obon",
+          "_id": "Bx2iSa5H3y",
+          "_key": "mt9ohdaqqit",
           "image": {
-            "id": "2566d33a-4227-45c0-9449-b626dc7ba7aa",
-            "url": "https://cdn.bettercms.ai/media/2566d33a-4227-45c0-9449-b626dc7ba7aa/200.jpg?v=1",
+            "id": "7f4411bb-39e2-48d6-8169-dc9bd1579109",
+            "url": "https://cdn.bettercms.ai/media/7f4411bb-39e2-48d6-8169-dc9bd1579109/200.jpg?v=1",
             "name": "200.jpg",
             "altText": "Ember Dutch Oven in coals"
           },
@@ -69,18 +65,18 @@
             "html": "<p>Pre-<mark>seasoned</mark> three times with flaxseed oil.</p>",
             "value": [
               {
-                "_key": "6cLuZJcHkZLq",
+                "_key": "8dcaKjvgB9cB",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "3NrFHJYFjCkk",
+                    "_key": "dPiefHrcxrsq",
                     "text": "Pre-",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "GTvvPI1hlWjO",
+                    "_key": "E3Bezw50HcFC",
                     "text": "seasoned",
                     "_type": "span",
                     "marks": [
@@ -88,7 +84,7 @@
                     ]
                   },
                   {
-                    "_key": "c8ShnWyK6dyC",
+                    "_key": "iDGpLqcRtAaQ",
                     "text": " three times with flaxseed oil.",
                     "_type": "span",
                     "marks": []
@@ -101,11 +97,11 @@
           }
         },
         {
-          "_id": "YVdoVW8sjS",
-          "_key": "m2al1js2ahr1",
+          "_id": "VPBcQ6wfd7",
+          "_key": "mdxgoln1v1c",
           "image": {
-            "id": "c6208b51-333a-43fe-bf08-24e4a3243891",
-            "url": "https://cdn.bettercms.ai/media/c6208b51-333a-43fe-bf08-24e4a3243891/200.jpg?v=1",
+            "id": "d34ab64b-c4c9-4782-ba53-e3fe972b8db2",
+            "url": "https://cdn.bettercms.ai/media/d34ab64b-c4c9-4782-ba53-e3fe972b8db2/200.jpg?v=1",
             "name": "200.jpg",
             "altText": "A chainmail scrubber on a skillet"
           },
@@ -118,18 +114,18 @@
             "html": "<p>Lifts stuck food without stripping your <mark>seasoning</mark>.</p>",
             "value": [
               {
-                "_key": "hmT7JmdBFOb3",
+                "_key": "ASJIVZZD6xbG",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "VItfJI5FIvUb",
+                    "_key": "Dsiki3gsSGPW",
                     "text": "Lifts stuck food without stripping your ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "8zttH4q8a9oh",
+                    "_key": "HKqGdYzfBx6n",
                     "text": "seasoning",
                     "_type": "span",
                     "marks": [
@@ -137,7 +133,7 @@
                     ]
                   },
                   {
-                    "_key": "ejVyDcIc1STq",
+                    "_key": "WAu0fWIJTQaI",
                     "text": ".",
                     "_type": "span",
                     "marks": []
@@ -157,34 +153,34 @@
       "html": "<p class=\"blog-index__meta\"><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Cast iron</span> <time datetime=\"2026-10-22\" data-astro-cid-zrfxgrcn=\"\">Oct 22, 2026</time> · 9 min read</p><h3 id=\"how-we-season-cast-iron-and-why-it-s-flaxseed\"><a href=\"/journal/how-to-season-cast-iron\">How we season cast iron, and why it&#x27;s flaxseed</a></h3><p class=\"blog-index__meta\">Three thin coats, three hours at 500°F, and a lot of failed batches. Here&#x27;s the process we use in the foundry and the shortcut that works at home.</p><p class=\"blog-index__meta\">By Mei Tanaka, foundry lead</p>",
       "value": [
         {
-          "_key": "B4kPwu9jb9JD",
+          "_key": "0fp1OtWxdIxQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "hoidrfMOh9yP",
+              "_key": "KUMcBaebBdbk",
               "text": "Cast iron",
               "_type": "span",
               "marks": [
-                "Ptk7LFjiQYty"
+                "BBWfxQDSAZlV"
               ]
             },
             {
-              "_key": "dyWwQLYQcw2Z",
+              "_key": "cllC9FTZK2Qx",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "qPevn0qI9Mfw",
+              "_key": "pZQlCHRP8fG1",
               "text": "Oct 22, 2026",
               "_type": "span",
               "marks": [
-                "1ZpzB9lIbDmd"
+                "dyPM5PeVXAaZ"
               ]
             },
             {
-              "_key": "a4SQkDiA3Kx5",
+              "_key": "hgB8xoeijXpG",
               "text": " · 9 min read",
               "_type": "span",
               "marks": []
@@ -193,7 +189,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "Ptk7LFjiQYty",
+              "_key": "BBWfxQDSAZlV",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-zrfxgrcn": ""
@@ -202,7 +198,7 @@
             },
             {
               "tag": "time",
-              "_key": "1ZpzB9lIbDmd",
+              "_key": "dyPM5PeVXAaZ",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-22",
@@ -212,34 +208,34 @@
           ]
         },
         {
-          "_key": "8S74L90xFXXs",
+          "_key": "r2ZjexxeHPWN",
           "_type": "block",
           "style": "h3",
           "children": [
             {
-              "_key": "3a8XcQLcnqdW",
+              "_key": "HQnvszDS8H8F",
               "text": "How we season cast iron, and why it's flaxseed",
               "_type": "span",
               "marks": [
-                "RI3om2pJQoYI"
+                "m2BeqThwkukr"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "RI3om2pJQoYI",
+              "_key": "m2BeqThwkukr",
               "href": "/journal/how-to-season-cast-iron",
               "_type": "link"
             }
           ]
         },
         {
-          "_key": "ydGMyT9cSQAN",
+          "_key": "h9hwparo6fmd",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "8r2szGzKKesa",
+              "_key": "dQ5l5uPox6Og",
               "text": "Three thin coats, three hours at 500°F, and a lot of failed batches. Here's the process we use in the foundry and the shortcut that works at home.",
               "_type": "span",
               "marks": []
@@ -248,12 +244,12 @@
           "markDefs": []
         },
         {
-          "_key": "APPRWEZkd01N",
+          "_key": "yZpI49WFWTIO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "GpIgKTbLkaxc",
+              "_key": "rLxxlDrHMhz3",
               "text": "By Mei Tanaka, foundry lead",
               "_type": "span",
               "marks": []
@@ -268,18 +264,18 @@
       "html": "<p>Yes. Bring it to a store or send it in and we&#x27;ll re-<mark>season</mark> it free.</p>",
       "value": [
         {
-          "_key": "p0HSKM76B2Vk",
+          "_key": "tO4CaTQi8RzL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Qd0Sm22kKEZr",
+              "_key": "vxoP0moDdgfd",
               "text": "Yes. Bring it to a store or send it in and we'll re-",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "vjdGsFeJQ36j",
+              "_key": "WX4nzfswLlR5",
               "text": "season",
               "_type": "span",
               "marks": [
@@ -287,7 +283,7 @@
               ]
             },
             {
-              "_key": "9xXQYCnvzEhw",
+              "_key": "8BUq5ULlQulb",
               "text": " it free.",
               "_type": "span",
               "marks": []
@@ -302,17 +298,16 @@
       "href": "/journal/how-to-season-cast-iron",
       "label": "How we season cast iron, and why it's flaxseed"
     },
-    "faq-text-2": "Top result",
     "hero-intro": {
       "html": "Blog indexes, topic filters, resource libraries, podcast feeds, changelogs, roadmaps and search results.",
       "value": [
         {
-          "_key": "UuDwyZxPGAEz",
+          "_key": "OQzrNPtrm4kG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YTTg4RwI2HKA",
+              "_key": "k2pHzzL4rnUk",
               "text": "Blog indexes, topic filters, resource libraries, podcast feeds, changelogs, roadmaps and search results.",
               "_type": "span",
               "marks": []
@@ -324,8 +319,8 @@
       "format": "portable-text-1"
     },
     "cards-image": {
-      "id": "4cf8238e-9c54-493d-bc28-fc0ff0d5b8e1",
-      "url": "https://cdn.bettercms.ai/media/4cf8238e-9c54-493d-bc28-fc0ff0d5b8e1/1200.jpg?v=1",
+      "id": "1e25d9c6-8509-40c1-a14b-5dfc864c8c32",
+      "url": "https://cdn.bettercms.ai/media/1e25d9c6-8509-40c1-a14b-5dfc864c8c32/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Hands wiping a thin layer of oil into a warm cast iron skillet"
     },
@@ -333,12 +328,12 @@
       "html": "Field tests, recipes and the long way round to a well-seasoned pan. New stories every Thursday.",
       "value": [
         {
-          "_key": "oWifGfiheTQj",
+          "_key": "fqbg13BhIru4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "JLOjVv5OyV8p",
+              "_key": "5muPaviUZTzj",
               "text": "Field tests, recipes and the long way round to a well-seasoned pan. New stories every Thursday.",
               "_type": "span",
               "marks": []
@@ -352,18 +347,18 @@
     "cards-items": {
       "repeatable": [
         {
-          "_id": "gw9FIgSGXJ",
-          "_key": "mumi3xx3b8m",
+          "_id": "Wvtzokd3Mv",
+          "_key": "m2akn26a4hpk",
           "text": {
             "html": "Twelve coals on the lid, eight underneath, and a loaf with a crust you can hear.",
             "value": [
               {
-                "_key": "b39H7bdFdgAt",
+                "_key": "nDa9iUHj0UUa",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "MXYGxFoZNmYx",
+                    "_key": "qbuPnFJeB7Od",
                     "text": "Twelve coals on the lid, eight underneath, and a loaf with a crust you can hear.",
                     "_type": "span",
                     "marks": []
@@ -375,8 +370,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "366797f6-c094-45d8-b3ce-18e961917566",
-            "url": "https://cdn.bettercms.ai/media/366797f6-c094-45d8-b3ce-18e961917566/600.jpg?v=1",
+            "id": "b81c8f78-fef0-42d9-8526-8f05b5dea67c",
+            "url": "https://cdn.bettercms.ai/media/b81c8f78-fef0-42d9-8526-8f05b5dea67c/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "A round loaf in a Dutch oven surrounded by coals"
           },
@@ -389,34 +384,34 @@
             "html": "<p><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Recipes</span> <time datetime=\"2026-10-15\" data-astro-cid-zrfxgrcn=\"\">Oct 15, 2026</time> · 6 min read</p>",
             "value": [
               {
-                "_key": "s9oxSMwmHpSt",
+                "_key": "PornahfldNia",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "dGGTgXWqno2f",
+                    "_key": "iOYTH1BQgZUr",
                     "text": "Recipes",
                     "_type": "span",
                     "marks": [
-                      "gMNs1ARkAvsa"
+                      "jbSdDblNJD77"
                     ]
                   },
                   {
-                    "_key": "TACZItF2eTCE",
+                    "_key": "0MY2kX26wdMU",
                     "text": " ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "zqe6c4tco6Er",
+                    "_key": "zNaKMoPZrhG7",
                     "text": "Oct 15, 2026",
                     "_type": "span",
                     "marks": [
-                      "x5wKW5XCAutE"
+                      "CdfOE0QJEM35"
                     ]
                   },
                   {
-                    "_key": "dV0u1dNMOk9w",
+                    "_key": "SDinwDN1YmAs",
                     "text": " · 6 min read",
                     "_type": "span",
                     "marks": []
@@ -425,7 +420,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "gMNs1ARkAvsa",
+                    "_key": "jbSdDblNJD77",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-zrfxgrcn": ""
@@ -434,7 +429,7 @@
                   },
                   {
                     "tag": "time",
-                    "_key": "x5wKW5XCAutE",
+                    "_key": "CdfOE0QJEM35",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-10-15",
@@ -448,18 +443,18 @@
           }
         },
         {
-          "_id": "PcmWipyf1U",
-          "_key": "m1vi20ddsa8e",
+          "_id": "jtO58H3w62",
+          "_key": "m1qu9bkp0jis",
           "text": {
             "html": "We packed a single skillet for a river trip. What we cooked, and what we&#x27;d bring next time.",
             "value": [
               {
-                "_key": "sZ9IHLitP3v8",
+                "_key": "7ivpt2KkbJug",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Bh67AwUo4PGO",
+                    "_key": "xrWhnib0qavV",
                     "text": "We packed a single skillet for a river trip. What we cooked, and what we'd bring next time.",
                     "_type": "span",
                     "marks": []
@@ -471,8 +466,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "1e5df69c-becb-47c5-b736-241691c9494c",
-            "url": "https://cdn.bettercms.ai/media/1e5df69c-becb-47c5-b736-241691c9494c/600.jpg?v=1",
+            "id": "b3776b2d-bbba-4e56-94d1-6c0a78b425c9",
+            "url": "https://cdn.bettercms.ai/media/b3776b2d-bbba-4e56-94d1-6c0a78b425c9/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "Canoes pulled up on a riverbank at dusk with a small fire"
           },
@@ -485,34 +480,34 @@
             "html": "<p><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Camp</span> <time datetime=\"2026-10-08\" data-astro-cid-zrfxgrcn=\"\">Oct 8, 2026</time> · 11 min read</p>",
             "value": [
               {
-                "_key": "Sr8dg0IUQhSc",
+                "_key": "RoXodetiSAiY",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "cAoskldtqL35",
+                    "_key": "o82le95xDUiv",
                     "text": "Camp",
                     "_type": "span",
                     "marks": [
-                      "RSdpZKi0aJCp"
+                      "CsMFaLleJacq"
                     ]
                   },
                   {
-                    "_key": "JeM1UyVGA1zx",
+                    "_key": "V3Vfx2c9TcOW",
                     "text": " ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "uVO23Wf3dT0k",
+                    "_key": "4rRJnNnk5zHY",
                     "text": "Oct 8, 2026",
                     "_type": "span",
                     "marks": [
-                      "7WoNvIhCGThD"
+                      "2ZTjjSw3q4jl"
                     ]
                   },
                   {
-                    "_key": "2l07YtjEXyU8",
+                    "_key": "2gk9puww1Jkm",
                     "text": " · 11 min read",
                     "_type": "span",
                     "marks": []
@@ -521,7 +516,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "RSdpZKi0aJCp",
+                    "_key": "CsMFaLleJacq",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-zrfxgrcn": ""
@@ -530,7 +525,7 @@
                   },
                   {
                     "tag": "time",
-                    "_key": "7WoNvIhCGThD",
+                    "_key": "2ZTjjSw3q4jl",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-10-08",
@@ -544,18 +539,18 @@
           }
         },
         {
-          "_id": "nmOhJzUHnZ",
-          "_key": "m23l5owbj8e0",
+          "_id": "7amHMhRnR2",
+          "_key": "m2378tla5wz",
           "text": {
             "html": "Rust is cosmetic. Twenty minutes, a scrub pad and a hot oven bring it back.",
             "value": [
               {
-                "_key": "MHUBBvr7siXt",
+                "_key": "O0NNFG5LxpvS",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "z8mAJsKSnZUL",
+                    "_key": "kBvpQwEbhTSc",
                     "text": "Rust is cosmetic. Twenty minutes, a scrub pad and a hot oven bring it back.",
                     "_type": "span",
                     "marks": []
@@ -567,8 +562,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "da5db02e-be4f-436d-8ee9-eca3d8910037",
-            "url": "https://cdn.bettercms.ai/media/da5db02e-be4f-436d-8ee9-eca3d8910037/600.jpg?v=1",
+            "id": "a50e34bf-d115-40a1-9fee-c4bd7229794d",
+            "url": "https://cdn.bettercms.ai/media/a50e34bf-d115-40a1-9fee-c4bd7229794d/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "A rusty skillet next to steel wool and a bottle of oil"
           },
@@ -581,34 +576,34 @@
             "html": "<p><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Cast iron</span> <time datetime=\"2026-10-01\" data-astro-cid-zrfxgrcn=\"\">Oct 1, 2026</time> · 5 min read</p>",
             "value": [
               {
-                "_key": "nyXFfs2nJlfO",
+                "_key": "XE7wbPdKVVMK",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "KgPPC7SW9hlK",
+                    "_key": "NzuCrKlsa4qa",
                     "text": "Cast iron",
                     "_type": "span",
                     "marks": [
-                      "YNZbM1Klsh2n"
+                      "C538Ir9NDSwV"
                     ]
                   },
                   {
-                    "_key": "wQtWYv56Uuqe",
+                    "_key": "vv6Fd2M5IHHR",
                     "text": " ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "IK4c8AijC9s5",
+                    "_key": "73aoH7L2FGlP",
                     "text": "Oct 1, 2026",
                     "_type": "span",
                     "marks": [
-                      "xd2RDGyQDWer"
+                      "BLp5Cp18qLPN"
                     ]
                   },
                   {
-                    "_key": "m9ZpjKjzirw2",
+                    "_key": "sscqe0anOmYg",
                     "text": " · 5 min read",
                     "_type": "span",
                     "marks": []
@@ -617,7 +612,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "YNZbM1Klsh2n",
+                    "_key": "C538Ir9NDSwV",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-zrfxgrcn": ""
@@ -626,7 +621,7 @@
                   },
                   {
                     "tag": "time",
-                    "_key": "xd2RDGyQDWer",
+                    "_key": "BLp5Cp18qLPN",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-10-01",
@@ -640,18 +635,18 @@
           }
         },
         {
-          "_id": "jQpLzDVd5j",
-          "_key": "m7l5nmj6060",
+          "_id": "v8oFF1KuiT",
+          "_key": "m28xj58e0681",
           "text": {
             "html": "The socarrat comes from the fire, not the pan. Spread the coals wide and wait.",
             "value": [
               {
-                "_key": "39GbRvjbYTRr",
+                "_key": "vsiWvcFWrt2D",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "qPxc4JxjTxgR",
+                    "_key": "ymPD2yQeulip",
                     "text": "The socarrat comes from the fire, not the pan. Spread the coals wide and wait.",
                     "_type": "span",
                     "marks": []
@@ -663,8 +658,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "b9f5b63b-1002-43c6-a9e9-088e7f43de9f",
-            "url": "https://cdn.bettercms.ai/media/b9f5b63b-1002-43c6-a9e9-088e7f43de9f/600.jpg?v=1",
+            "id": "1bacef1e-ea88-4144-9ec4-073d153f9349",
+            "url": "https://cdn.bettercms.ai/media/1bacef1e-ea88-4144-9ec4-073d153f9349/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "A wide pan of paella over a fire ring"
           },
@@ -677,34 +672,34 @@
             "html": "<p><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Recipes</span> <time datetime=\"2026-09-24\" data-astro-cid-zrfxgrcn=\"\">Sep 24, 2026</time> · 7 min read</p>",
             "value": [
               {
-                "_key": "QUU9idHbdYrx",
+                "_key": "blBeCgy7RELr",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "60z4yzvgL9YU",
+                    "_key": "lCLwC2QG5bLD",
                     "text": "Recipes",
                     "_type": "span",
                     "marks": [
-                      "AN86vW2mgUAe"
+                      "SUeEECf5aPgh"
                     ]
                   },
                   {
-                    "_key": "oYNwcf6uMGwL",
+                    "_key": "ARKJqVTZLmzI",
                     "text": " ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "pYsmR194rgIy",
+                    "_key": "vQF0UKSgaJu2",
                     "text": "Sep 24, 2026",
                     "_type": "span",
                     "marks": [
-                      "kHdW39P5ftYi"
+                      "X4SVchdHhJd3"
                     ]
                   },
                   {
-                    "_key": "jJG3XhzGN2ND",
+                    "_key": "9YsTwRUoEkEP",
                     "text": " · 7 min read",
                     "_type": "span",
                     "marks": []
@@ -713,7 +708,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "AN86vW2mgUAe",
+                    "_key": "SUeEECf5aPgh",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-zrfxgrcn": ""
@@ -722,7 +717,7 @@
                   },
                   {
                     "tag": "time",
-                    "_key": "kHdW39P5ftYi",
+                    "_key": "X4SVchdHhJd3",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-09-24",
@@ -736,18 +731,18 @@
           }
         },
         {
-          "_id": "rYoX00QSKb",
-          "_key": "m1uekklxgnno",
+          "_id": "a56E3QC4uL",
+          "_key": "m24k72n3v5ma",
           "text": {
             "html": "We cooked the same burger on five grates. Weight, heat and cleanup, measured.",
             "value": [
               {
-                "_key": "Go0h1TZj5EkI",
+                "_key": "JbNKYJ1GXq5k",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "A2Yf6EQf5Xnk",
+                    "_key": "EiWeeXL1Z6WX",
                     "text": "We cooked the same burger on five grates. Weight, heat and cleanup, measured.",
                     "_type": "span",
                     "marks": []
@@ -759,8 +754,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "8167ee27-9bb7-42c5-89d9-6c4fc71d86cf",
-            "url": "https://cdn.bettercms.ai/media/8167ee27-9bb7-42c5-89d9-6c4fc71d86cf/600.jpg?v=1",
+            "id": "fee409a2-88e8-417a-b439-6e8f2d46430f",
+            "url": "https://cdn.bettercms.ai/media/fee409a2-88e8-417a-b439-6e8f2d46430f/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "Five grill grates lined up over a long fire ring"
           },
@@ -773,34 +768,34 @@
             "html": "<p><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Camp</span> <time datetime=\"2026-09-17\" data-astro-cid-zrfxgrcn=\"\">Sep 17, 2026</time> · 8 min read</p>",
             "value": [
               {
-                "_key": "ekcGYmiDHfuH",
+                "_key": "i9XKPtz93bdp",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "peZYgzU6VOwz",
+                    "_key": "oZJLPAwlVov8",
                     "text": "Camp",
                     "_type": "span",
                     "marks": [
-                      "Xg9in6euD5hB"
+                      "IEyy3PSYCLA6"
                     ]
                   },
                   {
-                    "_key": "813sehDpThlV",
+                    "_key": "N1DHBePXlivz",
                     "text": " ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "3V34hufJ0KN9",
+                    "_key": "vJ67A8w7QJA4",
                     "text": "Sep 17, 2026",
                     "_type": "span",
                     "marks": [
-                      "oc3GNt6AADvX"
+                      "30KDvXvozzaV"
                     ]
                   },
                   {
-                    "_key": "Gb5PmDHMAEPG",
+                    "_key": "Q8Fs62TGI4as",
                     "text": " · 8 min read",
                     "_type": "span",
                     "marks": []
@@ -809,7 +804,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "Xg9in6euD5hB",
+                    "_key": "IEyy3PSYCLA6",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-zrfxgrcn": ""
@@ -818,7 +813,7 @@
                   },
                   {
                     "tag": "time",
-                    "_key": "oc3GNt6AADvX",
+                    "_key": "30KDvXvozzaV",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-09-17",
@@ -832,18 +827,18 @@
           }
         },
         {
-          "_id": "K2q0srri_Y",
-          "_key": "m1w3eli7xmps",
+          "_id": "DlQ3BQeVmC",
+          "_key": "m1k2drod9d8a",
           "text": {
             "html": "Wall thickness, cooling time and a sand recipe we&#x27;ve been tuning since 2014.",
             "value": [
               {
-                "_key": "5t1z5MD6hrok",
+                "_key": "X5faiMpDWlkm",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "tcSrdnGHkn8k",
+                    "_key": "5Y9WfYK0xyzt",
                     "text": "Wall thickness, cooling time and a sand recipe we've been tuning since 2014.",
                     "_type": "span",
                     "marks": []
@@ -855,8 +850,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "9a740302-f38f-42da-b77e-c30d00a8d5cf",
-            "url": "https://cdn.bettercms.ai/media/9a740302-f38f-42da-b77e-c30d00a8d5cf/600.jpg?v=1",
+            "id": "c9ecef3f-5c42-4873-85e4-8ed204270294",
+            "url": "https://cdn.bettercms.ai/media/c9ecef3f-5c42-4873-85e4-8ed204270294/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "Molten iron being poured into sand moulds at the foundry"
           },
@@ -869,34 +864,34 @@
             "html": "<p><span class=\"badge\" data-astro-cid-zrfxgrcn=\"\">Cast iron</span> <time datetime=\"2026-09-10\" data-astro-cid-zrfxgrcn=\"\">Sep 10, 2026</time> · 6 min read</p>",
             "value": [
               {
-                "_key": "lftMBmuZRPm3",
+                "_key": "PzvQBAxMMPPQ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "VICHcTLPoDtI",
+                    "_key": "Cn4F443Q2eq3",
                     "text": "Cast iron",
                     "_type": "span",
                     "marks": [
-                      "MTfow5QBnatX"
+                      "IKwBWkuPG5KZ"
                     ]
                   },
                   {
-                    "_key": "MDSoWNFCtuex",
+                    "_key": "xfCg80P7PEQM",
                     "text": " ",
                     "_type": "span",
                     "marks": []
                   },
                   {
-                    "_key": "rUSPLslhXWm4",
+                    "_key": "2CmXaQ2RvdEj",
                     "text": "Sep 10, 2026",
                     "_type": "span",
                     "marks": [
-                      "TWtG5jb650x1"
+                      "F7Wrm8kzLSTZ"
                     ]
                   },
                   {
-                    "_key": "mQTK9eO3aziU",
+                    "_key": "RtDg1elNuPpn",
                     "text": " · 6 min read",
                     "_type": "span",
                     "marks": []
@@ -905,7 +900,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "MTfow5QBnatX",
+                    "_key": "IKwBWkuPG5KZ",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-zrfxgrcn": ""
@@ -914,7 +909,7 @@
                   },
                   {
                     "tag": "time",
-                    "_key": "TWtG5jb650x1",
+                    "_key": "F7Wrm8kzLSTZ",
                     "_type": "styled",
                     "attrs": {
                       "datetime": "2026-09-10",
@@ -932,32 +927,32 @@
     "cards-links": {
       "repeatable": [
         {
-          "_id": "4TJOyh_JO9",
-          "_key": "m1akay60xtxl",
+          "_id": "daCQmkmV4U",
+          "_key": "m1j5frivtf4i",
           "button": {
             "href": "/journal?page=1",
             "label": "1"
           }
         },
         {
-          "_id": "Wsgkyeu3yK",
-          "_key": "mr1eff5if2f",
+          "_id": "8qtlsjNceS",
+          "_key": "m8y62ou37zs",
           "button": {
             "href": "/journal?page=2",
             "label": "2"
           }
         },
         {
-          "_id": "bW5a3NWt2_",
-          "_key": "muqzjcg88z5",
+          "_id": "18kpoS_RrE",
+          "_key": "m10r2fjlylb1",
           "button": {
             "href": "/journal?page=3",
             "label": "3"
           }
         },
         {
-          "_id": "9SniRjKO8T",
-          "_key": "m81jitey5d2",
+          "_id": "okWlY0B_r-",
+          "_key": "m7uajws3t8i",
           "button": {
             "href": "/journal?page=2",
             "label": "Next"
@@ -970,12 +965,12 @@
       "html": "Enter your work email so we can tell you when it ships. One vote per person.",
       "value": [
         {
-          "_key": "Wq0bUWroejhN",
+          "_key": "5fO4ma2w6YUH",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "oll2pDiXSoKA",
+              "_key": "mTfVqyIgQtdD",
               "text": "Enter your work email so we can tell you when it ships. One vote per person.",
               "_type": "span",
               "marks": []
@@ -987,8 +982,8 @@
       "format": "portable-text-1"
     },
     "cards2-image": {
-      "id": "55a8e46a-b6ec-47b3-856b-64498c1d29a3",
-      "url": "https://cdn.bettercms.ai/media/55a8e46a-b6ec-47b3-856b-64498c1d29a3/600.jpg?v=1",
+      "id": "b00fb541-2978-48b6-a9e8-f1daa6c08758",
+      "url": "https://cdn.bettercms.ai/media/b00fb541-2978-48b6-a9e8-f1daa6c08758/600.jpg?v=1",
       "name": "600.jpg",
       "altText": "A round loaf in a Dutch oven surrounded by coals"
     },
@@ -996,12 +991,12 @@
       "html": "Story · Recipes",
       "value": [
         {
-          "_key": "tfFJFXoA5JDf",
+          "_key": "mLB39iTVLIbH",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tSwOMUkaFoBp",
+              "_key": "K6nmCzrWD5hb",
               "text": "Story · Recipes",
               "_type": "span",
               "marks": []
@@ -1013,8 +1008,8 @@
       "format": "portable-text-1"
     },
     "cards3-image": {
-      "id": "c60117b5-0499-4b58-89de-be94fee8e206",
-      "url": "https://cdn.bettercms.ai/media/c60117b5-0499-4b58-89de-be94fee8e206/630.jpg?v=1",
+      "id": "643f3ea9-df10-474f-9a7c-4cf65323a68f",
+      "url": "https://cdn.bettercms.ai/media/643f3ea9-df10-474f-9a7c-4cf65323a68f/630.jpg?v=1",
       "name": "630.jpg",
       "altText": "Bar chart cover of the 2026 close benchmark report"
     },
@@ -1022,12 +1017,12 @@
       "html": "Playbooks, benchmarks and templates from 1,400 finance teams on Ledgerline.",
       "value": [
         {
-          "_key": "dXeGJgoubNG4",
+          "_key": "4Fpo07aKzSRQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vXfTzgyAFdIw",
+              "_key": "YfA6U6rn2WnA",
               "text": "Playbooks, benchmarks and templates from 1,400 finance teams on Ledgerline.",
               "_type": "span",
               "marks": []
@@ -1041,26 +1036,26 @@
     "cards3-items": {
       "repeatable": [
         {
-          "_id": "oorfooJFhj",
-          "_key": "ma7showktvy",
+          "_id": "wdZ7ZJNcx3",
+          "_key": "m147ug341es9",
           "text": 18,
           "label": "Guide"
         },
         {
-          "_id": "fDj3dC71IG",
-          "_key": "m18rjp3nz1qb",
+          "_id": "8GWTUld_sV",
+          "_key": "m1yan77806f",
           "text": 9,
           "label": "Report"
         },
         {
-          "_id": "8qdGeUjBlo",
-          "_key": "mdhbkf8p2e7",
+          "_id": "5R2QTGqq2b",
+          "_key": "m2e2iz6hosv5",
           "text": 7,
           "label": "Template"
         },
         {
-          "_id": "RDqvM5-htv",
-          "_key": "m5f7xpepxp6",
+          "_id": "5C9xQOChHx",
+          "_key": "m1zmmxgxowg7",
           "text": 4,
           "label": "Webinar"
         }
@@ -1071,12 +1066,12 @@
       "html": "At Caldera Bend and Portland, while you wait or by mail.",
       "value": [
         {
-          "_key": "3U2alk1AaKbP",
+          "_key": "qh6jUn1bYV87",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "1t0cS3dd6jG2",
+              "_key": "QrikAXzcyvgk",
               "text": "At Caldera Bend and Portland, while you wait or by mail.",
               "_type": "span",
               "marks": []
@@ -1103,18 +1098,18 @@
       "html": "<p>My <mark>seasoning</mark> is flaking. Is that covered?</p>",
       "value": [
         {
-          "_key": "LTz7iffLd3kF",
+          "_key": "0duobqNy6pBy",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "67dRxUVIqYSh",
+              "_key": "BUQhHOhH9MQm",
               "text": "My ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "J8gcC2b2WvYV",
+              "_key": "MWQGmuewOSEj",
               "text": "seasoning",
               "_type": "span",
               "marks": [
@@ -1122,7 +1117,7 @@
               ]
             },
             {
-              "_key": "jLj1LOn4gmoI",
+              "_key": "G1mFy241m3rL",
               "text": " is flaking. Is that covered?",
               "_type": "span",
               "marks": []
@@ -1150,22 +1145,23 @@
     "cards3-text-5": "Reconciliation",
     "cards3-text-6": "Revenue",
     "cards3-text-7": "Spend",
+    "faq-link-href": "/products/seasoning-oil",
     "faq-paragraph": {
       "html": "<p>11 results for <strong>“seasoning”</strong></p>",
       "value": [
         {
-          "_key": "dTYCZvBSU0Ie",
+          "_key": "xTikYa4aeGEb",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LPS6tnDAgehe",
+              "_key": "C0QThi6KRvQi",
               "text": "11 results for ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "vDGSh5DYzUC6",
+              "_key": "5FLXcZ8PHcHA",
               "text": "“seasoning”",
               "_type": "span",
               "marks": [
@@ -1183,57 +1179,253 @@
     "modal-heading": "Confirm your vote",
     "cards2-heading": "Keep reading",
     "cards2-image-2": {
-      "id": "d08467a1-0eff-4961-ac47-dcad38566c9c",
-      "url": "https://cdn.bettercms.ai/media/d08467a1-0eff-4961-ac47-dcad38566c9c/600.jpg?v=1",
+      "id": "0e276154-6c52-44a6-a6e2-4b824b1fd816",
+      "url": "https://cdn.bettercms.ai/media/0e276154-6c52-44a6-a6e2-4b824b1fd816/600.jpg?v=1",
       "name": "600.jpg",
       "altText": "Braised short ribs in a Dutch oven with carrots"
     },
     "cards2-image-3": {
-      "id": "e2e41076-8470-4860-b2d1-75ad161990a3",
-      "url": "https://cdn.bettercms.ai/media/e2e41076-8470-4860-b2d1-75ad161990a3/600.jpg?v=1",
+      "id": "e1ba1eae-2dd6-4e2a-9b91-ccf31c910bb3",
+      "url": "https://cdn.bettercms.ai/media/e1ba1eae-2dd6-4e2a-9b91-ccf31c910bb3/600.jpg?v=1",
       "name": "600.jpg",
       "altText": "A rusty skillet next to steel wool and a bottle of oil"
     },
     "cards3-heading": "Guides for finance teams that close fast",
-    "cards3-image-2": {
-      "id": "bb9eabf8-cdb3-44ff-b6a0-b0ff65d89e2d",
-      "url": "https://cdn.bettercms.ai/media/bb9eabf8-cdb3-44ff-b6a0-b0ff65d89e2d/450.jpg?v=1",
-      "name": "450.jpg",
-      "altText": "A calendar with five days highlighted"
-    },
-    "cards3-image-3": {
-      "id": "d9299f0d-3afd-4ed5-94c7-3129f4643bb9",
-      "url": "https://cdn.bettercms.ai/media/d9299f0d-3afd-4ed5-94c7-3129f4643bb9/450.jpg?v=1",
-      "name": "450.jpg",
-      "altText": "A spreadsheet with reconciliation columns"
-    },
-    "cards3-image-4": {
-      "id": "c24685d6-ed61-48eb-aabd-72c122cf8ff3",
-      "url": "https://cdn.bettercms.ai/media/c24685d6-ed61-48eb-aabd-72c122cf8ff3/450.jpg?v=1",
-      "name": "450.jpg",
-      "altText": "A folder of documents labelled audit"
-    },
-    "cards3-image-5": {
-      "id": "7d9cdf4b-6a6f-4925-8530-a7c5261c499c",
-      "url": "https://cdn.bettercms.ai/media/7d9cdf4b-6a6f-4925-8530-a7c5261c499c/450.jpg?v=1",
-      "name": "450.jpg",
-      "altText": "Two speakers on a webinar screen"
-    },
     "cards3-items-2": {
       "repeatable": [
         {
-          "_id": "CAXgDw5y1G",
-          "_key": "m6cao0pz7sl",
+          "_id": "jjY3uHBDEd",
+          "_key": "m2a7cqt36xqs",
           "text": {
-            "html": "What 600 teams pay for their stack, and which tools they cut in 2026.",
+            "html": "A day-by-day checklist for getting from 12 days to five without hiring.",
             "value": [
               {
-                "_key": "QkKZ4pss4H5q",
+                "_key": "vvzhJPaiPsLO",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "3CdQ8tA1BZf1",
+                    "_key": "w97hxwguMaM9",
+                    "text": "A day-by-day checklist for getting from 12 days to five without hiring.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image": {
+            "id": "fcf5e151-8bbe-4430-b323-4f6fa12a00b1",
+            "url": "https://cdn.bettercms.ai/media/fcf5e151-8bbe-4430-b323-4f6fa12a00b1/450.jpg?v=1",
+            "name": "450.jpg",
+            "altText": "A calendar with five days highlighted"
+          },
+          "button": {
+            "href": "/resources/five-day-close",
+            "label": "The five-day close playbook"
+          },
+          "text-b": "",
+          "description": {
+            "html": "Guide · Month-end close",
+            "value": [
+              {
+                "_key": "pONlbng7CwBC",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "JZG2zghQ26mc",
+                    "text": "Guide · Month-end close",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "1-4pPiamWv",
+          "_key": "m204dv43fsfl",
+          "text": {
+            "html": "The workbook our customers&#x27; controllers use before they switch to auto-matching.",
+            "value": [
+              {
+                "_key": "Jv6CDPjdyjkj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "wGvGKVzOAp9F",
+                    "text": "The workbook our customers' controllers use before they switch to auto-matching.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image": {
+            "id": "6aaaf642-5824-4600-9e96-c03da26f9728",
+            "url": "https://cdn.bettercms.ai/media/6aaaf642-5824-4600-9e96-c03da26f9728/450.jpg?v=1",
+            "name": "450.jpg",
+            "altText": "A spreadsheet with reconciliation columns"
+          },
+          "button": {
+            "href": "/resources/bank-reconciliation-template",
+            "label": "Bank reconciliation template"
+          },
+          "text-b": "Free download",
+          "description": {
+            "html": "Template · Reconciliation",
+            "value": [
+              {
+                "_key": "Qm3aCmnvsqJf",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "q4NSCWxOWD0d",
+                    "text": "Template · Reconciliation",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "Udw83p1NFL",
+          "_key": "m12kl4qav6d2",
+          "text": {
+            "html": "Evidence, approvals and a PBC list your auditors will actually thank you for.",
+            "value": [
+              {
+                "_key": "s0iSjz1SWXGc",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "MKrrzwRnmOnO",
+                    "text": "Evidence, approvals and a PBC list your auditors will actually thank you for.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image": {
+            "id": "6dc10356-e212-4832-82d2-fe643716a2f2",
+            "url": "https://cdn.bettercms.ai/media/6dc10356-e212-4832-82d2-fe643716a2f2/450.jpg?v=1",
+            "name": "450.jpg",
+            "altText": "A folder of documents labelled audit"
+          },
+          "button": {
+            "href": "/resources/audit-ready-all-year",
+            "label": "Stay audit-ready all year"
+          },
+          "text-b": "",
+          "description": {
+            "html": "Guide · Audit",
+            "value": [
+              {
+                "_key": "OXA9NdTQPx63",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "r6LjwLqrbqbK",
+                    "text": "Guide · Audit",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "Cr84vIaoXF",
+          "_key": "m1zzxjulmes6",
+          "text": {
+            "html": "45 minutes with two SaaS controllers on ASC 606 when every invoice is different.",
+            "value": [
+              {
+                "_key": "81LfYvQwTO51",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "xk4MowjrF58I",
+                    "text": "45 minutes with two SaaS controllers on ASC 606 when every invoice is different.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image": {
+            "id": "1178c6e2-9d1e-4099-bc01-6cc7ec67b8e3",
+            "url": "https://cdn.bettercms.ai/media/1178c6e2-9d1e-4099-bc01-6cc7ec67b8e3/450.jpg?v=1",
+            "name": "450.jpg",
+            "altText": "Two speakers on a webinar screen"
+          },
+          "button": {
+            "href": "/resources/rev-rec-for-usage-pricing",
+            "label": "Revenue recognition for usage pricing"
+          },
+          "text-b": "",
+          "description": {
+            "html": "Webinar · Revenue",
+            "value": [
+              {
+                "_key": "ejNAFCYLhUOY",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "xArE7KbObrdi",
+                    "text": "Webinar · Revenue",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "mrCHnfurMZ",
+          "_key": "m139hswc6tn1",
+          "text": {
+            "html": "What 600 teams pay for their stack, and which tools they cut in 2026.",
+            "value": [
+              {
+                "_key": "mhByfLVEawFM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "8nHas6bSgWRk",
                     "text": "What 600 teams pay for their stack, and which tools they cut in 2026.",
                     "_type": "span",
                     "marks": []
@@ -1245,8 +1437,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "f787ab80-8d26-467d-bec7-bf5d5fad978a",
-            "url": "https://cdn.bettercms.ai/media/f787ab80-8d26-467d-bec7-bf5d5fad978a/450.jpg?v=1",
+            "id": "c913ddf8-5563-4b5c-b462-585f27662057",
+            "url": "https://cdn.bettercms.ai/media/c913ddf8-5563-4b5c-b462-585f27662057/450.jpg?v=1",
             "name": "450.jpg",
             "altText": "Pie chart of software spend by category"
           },
@@ -1259,12 +1451,12 @@
             "html": "Report · Spend",
             "value": [
               {
-                "_key": "UcBXatqPW5LO",
+                "_key": "pdLIkT0ReHxA",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "JRYRgZjiLSN2",
+                    "_key": "0P3JvXR5niBF",
                     "text": "Report · Spend",
                     "_type": "span",
                     "marks": []
@@ -1277,18 +1469,18 @@
           }
         },
         {
-          "_id": "3TKov0H71l",
-          "_key": "md6surjjlwq",
+          "_id": "Be-KEfCqO5",
+          "_key": "m1tsd6j9jhe3",
           "text": {
             "html": "Track prepaid expenses and deferred revenue by month, with formulas built in.",
             "value": [
               {
-                "_key": "Y6TArHM20OqQ",
+                "_key": "wON8bW2Q5p9j",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "GX3EYhtUyJ4x",
+                    "_key": "HzxWg1DMf1bV",
                     "text": "Track prepaid expenses and deferred revenue by month, with formulas built in.",
                     "_type": "span",
                     "marks": []
@@ -1300,8 +1492,8 @@
             "format": "portable-text-1"
           },
           "image": {
-            "id": "a9ac1a02-6643-49be-a9b4-f067a8e1c133",
-            "url": "https://cdn.bettercms.ai/media/a9ac1a02-6643-49be-a9b4-f067a8e1c133/450.jpg?v=1",
+            "id": "f2032203-e321-4846-ae84-ce3ba2864c4d",
+            "url": "https://cdn.bettercms.ai/media/f2032203-e321-4846-ae84-ce3ba2864c4d/450.jpg?v=1",
             "name": "450.jpg",
             "altText": "An accrual schedule spreadsheet"
           },
@@ -1314,12 +1506,12 @@
             "html": "Template · Month-end close",
             "value": [
               {
-                "_key": "C88L3IOFIGd3",
+                "_key": "ciqC38C9wgBr",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "ROtZY38vy2X9",
+                    "_key": "53XhaG45t3GB",
                     "text": "Template · Month-end close",
                     "_type": "span",
                     "marks": []
@@ -1344,18 +1536,18 @@
       "html": "<p>Do you offer a re-<mark>seasoning</mark> service?</p>",
       "value": [
         {
-          "_key": "JAZsD088fxfg",
+          "_key": "T6OVlteuL2iL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ID5O86w5kWWP",
+              "_key": "fAeH9elcVOzk",
               "text": "Do you offer a re-",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "ClVzFFfGe4Gx",
+              "_key": "e8LVuSZL5Yoj",
               "text": "seasoning",
               "_type": "span",
               "marks": [
@@ -1363,7 +1555,7 @@
               ]
             },
             {
-              "_key": "XqvlXWhe96d6",
+              "_key": "YTIJfa5rvcaY",
               "text": " service?",
               "_type": "span",
               "marks": []
@@ -1378,12 +1570,12 @@
       "html": "What we&#x27;re building next. Vote for what matters to your team — the top items shape every quarter.",
       "value": [
         {
-          "_key": "Kf6lhTln5Sqz",
+          "_key": "i9fAbyhfsZ2g",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "wQ5QYTNZ4B9M",
+              "_key": "9wGN4nslDVkT",
               "text": "What we're building next. Vote for what matters to your team — the top items shape every quarter.",
               "_type": "span",
               "marks": []
@@ -1403,25 +1595,9 @@
       "href": "/journal/rescue-a-rusty-skillet",
       "label": "How to rescue a rusty skillet"
     },
-    "cards3-button-2": {
-      "href": "/resources/five-day-close",
-      "label": "The five-day close playbook"
-    },
-    "cards3-button-3": {
-      "href": "/resources/bank-reconciliation-template",
-      "label": "Bank reconciliation template"
-    },
-    "cards3-button-4": {
-      "href": "/resources/audit-ready-all-year",
-      "label": "Stay audit-ready all year"
-    },
-    "cards3-button-5": {
-      "href": "/resources/rev-rec-for-usage-pricing",
-      "label": "Revenue recognition for usage pricing"
-    },
     "changelog-image": {
-      "id": "353a6a58-6672-4ee3-8093-746ec68a511d",
-      "url": "https://cdn.bettercms.ai/media/353a6a58-6672-4ee3-8093-746ec68a511d/1000.jpg?v=1",
+      "id": "bc7cd470-f932-410a-8a1a-04b8a006137c",
+      "url": "https://cdn.bettercms.ai/media/bc7cd470-f932-410a-8a1a-04b8a006137c/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "The close checklist showing three entities side by side"
     },
@@ -1429,12 +1605,12 @@
       "html": "Every change to the Ledgerline API, dashboard and SDKs. Breaking changes come with 90 days&#x27; notice.",
       "value": [
         {
-          "_key": "tIsfIX3bXcH9",
+          "_key": "VE2xVBRDcKmC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "REZ64rvFuaVx",
+              "_key": "F0cmYJSiziYc",
               "text": "Every change to the Ledgerline API, dashboard and SDKs. Breaking changes come with 90 days' notice.",
               "_type": "span",
               "marks": []
@@ -1452,18 +1628,18 @@
       "html": "<p>Three thin coats, three hours at 500°F. The process we use in the foundry and the shortcut that works at home for <mark>seasoning</mark> any pan.</p>",
       "value": [
         {
-          "_key": "WgidOdo72K4U",
+          "_key": "Ca0yFn1ccduD",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "A9sS7slSurK5",
+              "_key": "NNICtiKj3Ozi",
               "text": "Three thin coats, three hours at 500°F. The process we use in the foundry and the shortcut that works at home for ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "ZJ2z8aiJyMYk",
+              "_key": "LXjXVLRVTp2w",
               "text": "seasoning",
               "_type": "span",
               "marks": [
@@ -1471,7 +1647,7 @@
               ]
             },
             {
-              "_key": "XCK4AFOnpUrX",
+              "_key": "3Fi5TZ7FBq0u",
               "text": " any pan.",
               "_type": "span",
               "marks": []
@@ -1486,12 +1662,12 @@
       "html": "The same oil we use in the foundry, in a 250 ml tin.",
       "value": [
         {
-          "_key": "ygGZi25Jh8rv",
+          "_key": "ZiZuan5ECVd2",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "66s0U8jxLdO8",
+              "_key": "wU9Q22itSzZA",
               "text": "The same oil we use in the foundry, in a 250 ml tin.",
               "_type": "span",
               "marks": []
@@ -1506,18 +1682,18 @@
       "html": "<p>Lots of butter, high heat: a good way to build <mark>seasoning</mark> on a new pan.</p>",
       "value": [
         {
-          "_key": "NEAJdJNbWBfP",
+          "_key": "SdYd3AzYQ1qT",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "XzZNlFbUNaJn",
+              "_key": "hhvuXOPd9QHx",
               "text": "Lots of butter, high heat: a good way to build ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "HbJ21Cg6BrqD",
+              "_key": "fNcFwWmPHE9u",
               "text": "seasoning",
               "_type": "span",
               "marks": [
@@ -1525,7 +1701,7 @@
               ]
             },
             {
-              "_key": "J845EeCb9sPh",
+              "_key": "HrpA5hAcRZLm",
               "text": " on a new pan.",
               "_type": "span",
               "marks": []
@@ -1540,18 +1716,18 @@
       "html": "<p>Fat renders into the iron and keeps your <mark>seasoning</mark> slick.</p>",
       "value": [
         {
-          "_key": "cS6n7q2lfQz5",
+          "_key": "8g7thrmVfhXV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YqtObaRIqHV6",
+              "_key": "QLQgcaTSQJYX",
               "text": "Fat renders into the iron and keeps your ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "31a6GRpqGJXo",
+              "_key": "zvcdEtdqVtYP",
               "text": "seasoning",
               "_type": "span",
               "marks": [
@@ -1559,7 +1735,7 @@
               ]
             },
             {
-              "_key": "L5rdrLsDnzKT",
+              "_key": "bTNs9QLdkzJK",
               "text": " slick.",
               "_type": "span",
               "marks": []
@@ -1574,12 +1750,12 @@
       "html": "Three coats, three hours, and a lot of failed batches.",
       "value": [
         {
-          "_key": "ekHDxOUgLRAh",
+          "_key": "xfHa8V2jjOGU",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "EN3aYLSDmfrI",
+              "_key": "KEeioHpYPp0t",
               "text": "Three coats, three hours, and a lot of failed batches.",
               "_type": "span",
               "marks": []
@@ -1594,18 +1770,18 @@
       "html": "<p>Strip, scrub and re-<mark>season</mark> in twenty minutes.</p>",
       "value": [
         {
-          "_key": "XQxyxTOgHbct",
+          "_key": "sRb4SGpn40w9",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "FqNN8kaSqyVe",
+              "_key": "LyF7mWO9lRHM",
               "text": "Strip, scrub and re-",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "0tbWCJn1XPXZ",
+              "_key": "k8aVYUgMdqth",
               "text": "season",
               "_type": "span",
               "marks": [
@@ -1613,7 +1789,7 @@
               ]
             },
             {
-              "_key": "BWOAFhoyTmPI",
+              "_key": "pcsXsRSyBoZf",
               "text": " in twenty minutes.",
               "_type": "span",
               "marks": []
@@ -1628,18 +1804,18 @@
       "html": "<p>Wall thickness, cooling time and <mark>seasoning</mark> temperature.</p>",
       "value": [
         {
-          "_key": "MhBgMepdlNqA",
+          "_key": "jgwE0JnmltuV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LiUZ8fdQD0TS",
+              "_key": "7IAFNUVtrBsG",
               "text": "Wall thickness, cooling time and ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "2aB0dztXysh1",
+              "_key": "0NjxsxSj0jpg",
               "text": "seasoning",
               "_type": "span",
               "marks": [
@@ -1647,7 +1823,7 @@
               ]
             },
             {
-              "_key": "qPo2MrV0P58W",
+              "_key": "QjVkXZ4UIyDC",
               "text": " temperature.",
               "_type": "span",
               "marks": []
@@ -1662,12 +1838,12 @@
       "html": "Low &amp; Slow bonus episode on sticky pans and flaking.",
       "value": [
         {
-          "_key": "sysBpYA94oX2",
+          "_key": "1Ll8JGwwEyhr",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "r79IR2AXRRfX",
+              "_key": "esaM4TFqPIuX",
               "text": "Low & Slow bonus episode on sticky pans and flaking.",
               "_type": "span",
               "marks": []
@@ -1683,20 +1859,20 @@
       "html": "<p><time datetime=\"2026-10-15\" data-astro-cid-fvle7wba=\"\">Oct 15, 2026</time> · 6 min read</p>",
       "value": [
         {
-          "_key": "q8dWtBEaOIJO",
+          "_key": "28PaA0jdhO2k",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "J9KqvgYLI1hb",
+              "_key": "EvHRsTHrOm1T",
               "text": "Oct 15, 2026",
               "_type": "span",
               "marks": [
-                "smxCvC0vYd4w"
+                "3NUqlLF8gYmQ"
               ]
             },
             {
-              "_key": "GMmtYdrTn3Qe",
+              "_key": "xTEpDYkM0IiS",
               "text": " · 6 min read",
               "_type": "span",
               "marks": []
@@ -1705,7 +1881,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "smxCvC0vYd4w",
+              "_key": "3NUqlLF8gYmQ",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-15",
@@ -1721,20 +1897,20 @@
       "html": "<p><span class=\"badge\" data-astro-cid-zir6ukb7=\"\">Pinned</span> Report · Month-end close</p>",
       "value": [
         {
-          "_key": "jqAOlfuNhi8g",
+          "_key": "Ku0UewZtYsfQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZXk0rrDhXiWq",
+              "_key": "XtGfg94PcGSA",
               "text": "Pinned",
               "_type": "span",
               "marks": [
-                "zbMMnbryfpUt"
+                "lI3DmRr5XPPh"
               ]
             },
             {
-              "_key": "04hsXFtVaA2j",
+              "_key": "jxXUSUJg62TF",
               "text": " Report · Month-end close",
               "_type": "span",
               "marks": []
@@ -1743,7 +1919,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "zbMMnbryfpUt",
+              "_key": "lI3DmRr5XPPh",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-zir6ukb7": ""
@@ -1772,12 +1948,12 @@
       "html": "Gear 3",
       "value": [
         {
-          "_key": "iRCbDxzfKq7H",
+          "_key": "QQmkF9powOnU",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "aBHbQqTiEt9o",
+              "_key": "nDvIX9GygMbu",
               "text": "Gear 3",
               "_type": "span",
               "marks": []
@@ -1798,12 +1974,12 @@
       "html": "Recipe · Serves 6",
       "value": [
         {
-          "_key": "nUvs6i9yeZvX",
+          "_key": "glWhcIhWpIOo",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "icOiTTxMhCI6",
+              "_key": "YqbTUJvKb89q",
               "text": "Recipe · Serves 6",
               "_type": "span",
               "marks": []
@@ -1818,12 +1994,12 @@
       "html": "4 hr · Made with the Ember Dutch Oven",
       "value": [
         {
-          "_key": "JNp11SzgPCRs",
+          "_key": "getldsAdI8ma",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "uGgwz05elUyX",
+              "_key": "ziRmaNh6Gq1Q",
               "text": "4 hr · Made with the Ember Dutch Oven",
               "_type": "span",
               "marks": []
@@ -1838,12 +2014,12 @@
       "html": "Story · Cast iron",
       "value": [
         {
-          "_key": "U6ZQr4bVOvTy",
+          "_key": "A1lOeoOZ9hPC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "RWAtoCUaGkwh",
+              "_key": "NWgLZvYHRR8G",
               "text": "Story · Cast iron",
               "_type": "span",
               "marks": []
@@ -1858,20 +2034,20 @@
       "html": "<p><time datetime=\"2026-10-01\" data-astro-cid-fvle7wba=\"\">Oct 1, 2026</time> · 5 min read</p>",
       "value": [
         {
-          "_key": "Hg3ilrLx3boG",
+          "_key": "35bkGSyjzFLk",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "to8jPb679WFG",
+              "_key": "i9xninrz4R2w",
               "text": "Oct 1, 2026",
               "_type": "span",
               "marks": [
-                "ijcCXJvGvPr9"
+                "DSN7FZ0TpQrd"
               ]
             },
             {
-              "_key": "MKQQlM3RyGcT",
+              "_key": "jTVMKQ8aL2lm",
               "text": " · 5 min read",
               "_type": "span",
               "marks": []
@@ -1880,7 +2056,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "ijcCXJvGvPr9",
+              "_key": "DSN7FZ0TpQrd",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-01",
@@ -1897,12 +2073,12 @@
       "html": "How 1,400 finance teams closed the books this year: median days to close, where time goes, and what the fastest 10% do differently.",
       "value": [
         {
-          "_key": "ILKwaBrnxaBv",
+          "_key": "jM8MzTSiyLJt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "m0DJZd1pDuuw",
+              "_key": "8xLJuut2SDtZ",
               "text": "How 1,400 finance teams closed the books this year: median days to close, where time goes, and what the fastest 10% do differently.",
               "_type": "span",
               "marks": []
@@ -1914,117 +2090,16 @@
       "format": "portable-text-1"
     },
     "cards3-paragraph-3": "Free download with your work email",
-    "cards3-paragraph-4": {
-      "html": "Guide · Month-end close",
-      "value": [
-        {
-          "_key": "Vt0QJEvzgilb",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "dfpQr2QvxxFV",
-              "text": "Guide · Month-end close",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-5": {
-      "html": "A day-by-day checklist for getting from 12 days to five without hiring.",
-      "value": [
-        {
-          "_key": "ggJKz33uEgNI",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "0694nUL3gDGW",
-              "text": "A day-by-day checklist for getting from 12 days to five without hiring.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-6": {
-      "html": "Template · Reconciliation",
-      "value": [
-        {
-          "_key": "QRXB0PM8ZCHo",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "hdETqmOakDQu",
-              "text": "Template · Reconciliation",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-7": {
-      "html": "The workbook our customers&#x27; controllers use before they switch to auto-matching.",
-      "value": [
-        {
-          "_key": "CUvDjy80kRi4",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "TbKfcS0PRUaJ",
-              "text": "The workbook our customers' controllers use before they switch to auto-matching.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-8": "Free download",
-    "cards3-paragraph-9": {
-      "html": "Guide · Audit",
-      "value": [
-        {
-          "_key": "YpezfqOiDMhx",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "uILUFs5VQqks",
-              "text": "Guide · Audit",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
     "faq-button-label-2": {
       "html": "Recipes 2",
       "value": [
         {
-          "_key": "ItucCRDzMtr3",
+          "_key": "Yt7alLvTSw1q",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "KUr91Hl4QNf4",
+              "_key": "vpmvHGzuuDdt",
               "text": "Recipes 2",
               "_type": "span",
               "marks": []
@@ -2039,12 +2114,12 @@
       "html": "Stories 4",
       "value": [
         {
-          "_key": "IYiKEk18AaZS",
+          "_key": "FKXub7qLHRSO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "kUoDyyrIRvRP",
+              "_key": "ymZbsIZDv0Oo",
               "text": "Stories 4",
               "_type": "span",
               "marks": []
@@ -2059,73 +2134,13 @@
       "html": "Help 2",
       "value": [
         {
-          "_key": "JIwE8crEiGye",
+          "_key": "fKntoqlZFusc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WSnAA7Xtsqd2",
+              "_key": "LFV5flwn5V2k",
               "text": "Help 2",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-10": {
-      "html": "Evidence, approvals and a PBC list your auditors will actually thank you for.",
-      "value": [
-        {
-          "_key": "o2gDmFpWS2J4",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "dNuCSOWSPCeg",
-              "text": "Evidence, approvals and a PBC list your auditors will actually thank you for.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-11": {
-      "html": "Webinar · Revenue",
-      "value": [
-        {
-          "_key": "gJV0w7g2NVXy",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "eCEuPHDjJ3qE",
-              "text": "Webinar · Revenue",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "cards3-paragraph-12": {
-      "html": "45 minutes with two SaaS controllers on ASC 606 when every invoice is different.",
-      "value": [
-        {
-          "_key": "3tt9z4au01FX",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "gkgbhMivlNfV",
-              "text": "45 minutes with two SaaS controllers on ASC 606 when every invoice is different.",
               "_type": "span",
               "marks": []
             }
@@ -2139,12 +2154,12 @@
       "html": "Close several entities in one checklist",
       "value": [
         {
-          "_key": "i15gTxqbWrj9",
+          "_key": "ssADIRDm8upw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "bjE9WAehcwQG",
+              "_key": "uzSWAZx5tpBr",
               "text": "Close several entities in one checklist",
               "_type": "span",
               "marks": []
@@ -2161,12 +2176,12 @@
       "html": "Group subsidiaries under a parent and close them together. Intercompany eliminations post automatically.",
       "value": [
         {
-          "_key": "QHeptIEhxztG",
+          "_key": "PhEaMZc3C1TF",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "3DvHl8gR5rTv",
+              "_key": "ZwxJJvW9hx2F",
               "text": "Group subsidiaries under a parent and close them together. Intercompany eliminations post automatically.",
               "_type": "span",
               "marks": []
@@ -2181,28 +2196,28 @@
       "html": "<p>ledgerreports <a href=\"https://docs.ledgerline.com/guides/multi-entity-close\">Read the guide</a></p>",
       "value": [
         {
-          "_key": "gmLctaGp9UkZ",
+          "_key": "PM5nhXZKriF1",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "QyN8uYYqRffe",
+              "_key": "xCw3fubTCDN8",
               "text": "ledgerreports ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "UXOHuLTj7PQe",
+              "_key": "RgpUgNiuUtHO",
               "text": "Read the guide",
               "_type": "span",
               "marks": [
-                "fr9nx1PqVPL0"
+                "eNQnCNaIpIe0"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "fr9nx1PqVPL0",
+              "_key": "eNQnCNaIpIe0",
               "href": "https://docs.ledgerline.com/guides/multi-entity-close",
               "_type": "link"
             }
@@ -2215,12 +2230,12 @@
       "html": "Ledger CSV exports are 6× faster on books over 1M lines",
       "value": [
         {
-          "_key": "3NnYoD0nq9hq",
+          "_key": "2RMhHBkJJOHg",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "yeJjRkjoGX85",
+              "_key": "lJKAgmgIP5Rx",
               "text": "Ledger CSV exports are 6× faster on books over 1M lines",
               "_type": "span",
               "marks": []
@@ -2235,18 +2250,18 @@
       "html": "<p>Webhook retries no longer duplicate <code>journal.posted</code> events</p>",
       "value": [
         {
-          "_key": "Na44J1NBUhG2",
+          "_key": "JU4kaDBBhSLO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LY03t5onsFAp",
+              "_key": "zrfrBysa4WNw",
               "text": "Webhook retries no longer duplicate ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "UyVBTZjLvfJP",
+              "_key": "OnIbmhcwWymf",
               "text": "journal.posted",
               "_type": "span",
               "marks": [
@@ -2254,7 +2269,7 @@
               ]
             },
             {
-              "_key": "61uqcn9Nsy6l",
+              "_key": "3383oQT5bdYK",
               "text": " events",
               "_type": "span",
               "marks": []
@@ -2269,12 +2284,12 @@
       "html": "The /v1/transactions list endpoint",
       "value": [
         {
-          "_key": "oVKwJFtOrsul",
+          "_key": "tZdUa2JWHVwO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "F3tmcLIBsr8b",
+              "_key": "c2Y3lUkDbuNs",
               "text": "The /v1/transactions list endpoint",
               "_type": "span",
               "marks": []
@@ -2289,18 +2304,18 @@
       "html": "<p>Replaced by <code>GET /v2/journal-lines</code>, which paginates with cursors.</p>",
       "value": [
         {
-          "_key": "jxdALDTrVUHW",
+          "_key": "cHcljz4VZNyZ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "gHtdlFTkEyXY",
+              "_key": "pSRgGMxzE5yq",
               "text": "Replaced by ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "5OD0ojgvOn4d",
+              "_key": "rH7r2BidGiuR",
               "text": "GET /v2/journal-lines",
               "_type": "span",
               "marks": [
@@ -2308,7 +2323,7 @@
               ]
             },
             {
-              "_key": "CbkCLRO5kaYG",
+              "_key": "KxKdILoX4A42",
               "text": ", which paginates with cursors.",
               "_type": "span",
               "marks": []
@@ -2323,29 +2338,29 @@
       "html": "<p>Removed on <time datetime=\"2026-12-08\" data-astro-cid-antpwmog=\"\">December 8, 2026</time></p>",
       "value": [
         {
-          "_key": "CZfL9jQ4VhA5",
+          "_key": "q6XS2TMLZ5Vb",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WhiEMJph64P5",
+              "_key": "wfF4e4uTp527",
               "text": "Removed on ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "AAumyX1v6xG7",
+              "_key": "EsUnBVrZ2XYo",
               "text": "December 8, 2026",
               "_type": "span",
               "marks": [
-                "etON3XRUDSp6"
+                "IzpSZkth45DO"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "time",
-              "_key": "etON3XRUDSp6",
+              "_key": "IzpSZkth45DO",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-12-08",
@@ -2361,18 +2376,18 @@
       "html": "<p>Switch to <code>GET /v2/journal-lines</code>. Replace <code>page</code> with the <code>cursor</code> from the previous response. Field names are unchanged.</p>",
       "value": [
         {
-          "_key": "aG6GcMhg8JZ5",
+          "_key": "0tJwIjnWyGwe",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "dqUFcgu1kW00",
+              "_key": "30FhHGe3Dhy6",
               "text": "Switch to ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "p8MUfwyCDv7G",
+              "_key": "VRkJHyl7mLtz",
               "text": "GET /v2/journal-lines",
               "_type": "span",
               "marks": [
@@ -2380,13 +2395,13 @@
               ]
             },
             {
-              "_key": "RDmait1fP0N6",
+              "_key": "eQECXwrQqzpF",
               "text": ". Replace ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "6y9NNaAxHYhn",
+              "_key": "HsFntEkDLiRz",
               "text": "page",
               "_type": "span",
               "marks": [
@@ -2394,13 +2409,13 @@
               ]
             },
             {
-              "_key": "EHwR8IALVmFL",
+              "_key": "ICg34jqJZ24j",
               "text": " with the ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "tkCFf3rqIVph",
+              "_key": "YMwmfzVuLabG",
               "text": "cursor",
               "_type": "span",
               "marks": [
@@ -2408,7 +2423,7 @@
               ]
             },
             {
-              "_key": "OKoNtZXTW9dA",
+              "_key": "nMzw9ULcdHJD",
               "text": " from the previous response. Field names are unchanged.",
               "_type": "span",
               "marks": []
@@ -2425,28 +2440,28 @@
       "html": "<p>ledger <a href=\"https://docs.ledgerline.com/api/journal-lines\">API reference</a></p>",
       "value": [
         {
-          "_key": "NAcDbITaBq2u",
+          "_key": "Bgk883OcuCiO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "h7vwmWayGPsx",
+              "_key": "hVPv6768FLMX",
               "text": "ledger ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "MCgXWdwPV5Pp",
+              "_key": "sA0UVjiRTmkq",
               "text": "API reference",
               "_type": "span",
               "marks": [
-                "7HIyIWTg86vY"
+                "cDjeAEIJI4th"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "7HIyIWTg86vY",
+              "_key": "cDjeAEIJI4th",
               "href": "https://docs.ledgerline.com/api/journal-lines",
               "_type": "link"
             }
@@ -2459,12 +2474,12 @@
       "html": "API keys can now be scoped to read-only",
       "value": [
         {
-          "_key": "DQ5dHzgdMldW",
+          "_key": "3b3w2YJkkXMq",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tkcTN8ue7oaa",
+              "_key": "HMjtoxAigle7",
               "text": "API keys can now be scoped to read-only",
               "_type": "span",
               "marks": []
@@ -2479,48 +2494,48 @@
     "categoryfilterbar-links": {
       "repeatable": [
         {
-          "_id": "eSaUfb4SA6",
-          "_key": "m17s5w4f2n5m",
+          "_id": "xKWBGiodZg",
+          "_key": "muqbwlnmvc8",
           "button": {
             "href": "/journal#stories",
             "label": "All stories"
           }
         },
         {
-          "_id": "xD1UwShCj9",
-          "_key": "m17jus3rb0ea",
+          "_id": "r_xQDt_Z5t",
+          "_key": "m1zj4zyxxtfn",
           "button": {
             "href": "/journal?topic=cast-iron#stories",
             "label": "Cast iron"
           }
         },
         {
-          "_id": "a-BKAXMMxe",
-          "_key": "m1hrdfxg1qds",
+          "_id": "v2XYCuUbPC",
+          "_key": "mb0a165lerx",
           "button": {
             "href": "/journal?topic=camp#stories",
             "label": "Camp"
           }
         },
         {
-          "_id": "3hi9zDdVor",
-          "_key": "m1q102c6si4o",
+          "_id": "rFL8y47pCk",
+          "_key": "m42m8c7uvcq",
           "button": {
             "href": "/journal?topic=recipes#stories",
             "label": "Recipes"
           }
         },
         {
-          "_id": "If51AmYGMz",
-          "_key": "m2fdcmr6ls8g",
+          "_id": "6WJu-AQQG_",
+          "_key": "merpkkhd1i9",
           "button": {
             "href": "/journal?topic=trips#stories",
             "label": "Trips"
           }
         },
         {
-          "_id": "JO74NvzSec",
-          "_key": "m22fw2f16zuk",
+          "_id": "7uCM6Tj5q2",
+          "_key": "m1p544kuv40v",
           "button": {
             "href": "/journal?topic=care#stories",
             "label": "Care"
@@ -2536,8 +2551,8 @@
     "changelog-button-label-6": "Security",
     "podcastepisodelist-audio": "https://caldera.bettercms.site/podcast/episodes/042-smoke-and-the-high-desert.mp3",
     "podcastepisodelist-image": {
-      "id": "841daf79-080a-4ce5-b692-1655322b4c4a",
-      "url": "https://cdn.bettercms.ai/media/841daf79-080a-4ce5-b692-1655322b4c4a/1500.jpg?v=1",
+      "id": "8e2dd398-47cf-43d9-91a2-bc4e75bbbcb1",
+      "url": "https://cdn.bettercms.ai/media/8e2dd398-47cf-43d9-91a2-bc4e75bbbcb1/1500.jpg?v=1",
       "name": "1500.jpg",
       "altText": "Low & Slow podcast cover: a skillet over embers with the show name in cream type"
     },
@@ -2545,12 +2560,12 @@
       "html": "Conversations with the people who cook outside for a living — guides, pitmasters, foragers and the occasional blacksmith. Every other Tuesday.",
       "value": [
         {
-          "_key": "qJyO18MdtuDj",
+          "_key": "8fyEFIWwY9YU",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "u3jKUqzGSkog",
+              "_key": "biCn6gcv7Kgt",
               "text": "Conversations with the people who cook outside for a living — guides, pitmasters, foragers and the occasional blacksmith. Every other Tuesday.",
               "_type": "span",
               "marks": []
@@ -2565,32 +2580,32 @@
     "podcastepisodelist-links": {
       "repeatable": [
         {
-          "_id": "BLowchRN3H",
-          "_key": "m1m89yc7gxro",
+          "_id": "YDwKnCqWh8",
+          "_key": "mdlfq7dl6k4",
           "button": {
             "href": "https://podcasts.apple.com/us/podcast/low-slow/id1742210981",
             "label": "Apple Podcasts"
           }
         },
         {
-          "_id": "vKp_YsgjNO",
-          "_key": "m2g1mzcpnkj5",
+          "_id": "KriVHvfC9c",
+          "_key": "m1944nh9h40o",
           "button": {
             "href": "https://open.spotify.com/show/4kT9pQvZ2mRuLowSlow",
             "label": "Spotify"
           }
         },
         {
-          "_id": "qakbQSpCxD",
-          "_key": "m2f9veyetg5r",
+          "_id": "xyDX5evoNH",
+          "_key": "mnvuv5aztor",
           "button": {
             "href": "https://www.youtube.com/@calderacooks/podcasts",
             "label": "YouTube"
           }
         },
         {
-          "_id": "AU0hx0JmQQ",
-          "_key": "m7qw74svgn5",
+          "_id": "SCaoPYInBn",
+          "_key": "mr4qaotjt5q",
           "button": {
             "href": "https://caldera.bettercms.site/podcast/feed.xml",
             "label": "RSS"
@@ -2630,18 +2645,18 @@
       "html": "<p>Hosted by <strong>Mei Tanaka</strong> and <strong>Jonah Reyes</strong></p>",
       "value": [
         {
-          "_key": "gPc2Qe479p3F",
+          "_key": "pjj42tR7vIV5",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "L86YY4TUBhSA",
+              "_key": "tPZI76jCDMlG",
               "text": "Hosted by ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "7xUTTkV2w1eV",
+              "_key": "dY3x45vcQ1aX",
               "text": "Mei Tanaka",
               "_type": "span",
               "marks": [
@@ -2649,13 +2664,13 @@
               ]
             },
             {
-              "_key": "DhVzZNcnaSza",
+              "_key": "tZbYgLWWLHMx",
               "text": " and ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "YIWtoVaODFEW",
+              "_key": "ued3ZXGDMC21",
               "text": "Jonah Reyes",
               "_type": "span",
               "marks": [
@@ -2675,26 +2690,26 @@
       "html": "<p>Episode 42 · <time datetime=\"2026-10-27\" data-astro-cid-wsfvhmvp=\"\">Oct 27, 2026</time> · 58 min</p>",
       "value": [
         {
-          "_key": "PpCvxYKC76ps",
+          "_key": "zoYSdoZZZqEG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "r38BGhrZB0Ud",
+              "_key": "9eZyIFf1vd4J",
               "text": "Episode 42 · ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "m661eno888qJ",
+              "_key": "JOK5lUrX8MSG",
               "text": "Oct 27, 2026",
               "_type": "span",
               "marks": [
-                "dwTeKLB0kf0P"
+                "2RMIUc3skedB"
               ]
             },
             {
-              "_key": "I3D0UKd9TrxL",
+              "_key": "DcEMdOb22m4T",
               "text": " · 58 min",
               "_type": "span",
               "marks": []
@@ -2703,7 +2718,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "dwTeKLB0kf0P",
+              "_key": "2RMIUc3skedB",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-27",
@@ -2719,12 +2734,12 @@
       "html": "Rosa ran a barbecue trailer outside Burns, Oregon for nine years. We talk juniper smoke, cooking for 300 at a rodeo, and why she still uses a 40-year-old offset.",
       "value": [
         {
-          "_key": "fNRiUMKyRmfu",
+          "_key": "iwts3WJYq2pD",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WmIuAIy0Kyhv",
+              "_key": "icMT2SkxcN0F",
               "text": "Rosa ran a barbecue trailer outside Burns, Oregon for nine years. We talk juniper smoke, cooking for 300 at a rodeo, and why she still uses a 40-year-old offset.",
               "_type": "span",
               "marks": []
@@ -2739,26 +2754,26 @@
       "html": "<p>Episode 41 · <time datetime=\"2026-10-13\" data-astro-cid-wsfvhmvp=\"\">Oct 13, 2026</time> · 47 min</p>",
       "value": [
         {
-          "_key": "uxIg7urUZqfx",
+          "_key": "DfDxZRZI1NCt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "6suJjIx2C9Ay",
+              "_key": "n14V703JR9Pz",
               "text": "Episode 41 · ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "2P5xvPE4FDLk",
+              "_key": "Tr7Sii8klJ4x",
               "text": "Oct 13, 2026",
               "_type": "span",
               "marks": [
-                "m0urL9eUVOsD"
+                "ccqFxyk5vnlt"
               ]
             },
             {
-              "_key": "aTo8nIvUBidO",
+              "_key": "XQncO05ukVKI",
               "text": " · 47 min",
               "_type": "span",
               "marks": []
@@ -2767,7 +2782,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "m0urL9eUVOsD",
+              "_key": "ccqFxyk5vnlt",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-13",
@@ -2783,12 +2798,12 @@
       "html": "Chanterelles, huckleberries and the rules for picking on public land, with guide Tom Okafor.",
       "value": [
         {
-          "_key": "hkXDJYNhtHiZ",
+          "_key": "E3WoXWfXgAdT",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "LaVoyeVmuSvg",
+              "_key": "lCUDiq14n9cH",
               "text": "Chanterelles, huckleberries and the rules for picking on public land, with guide Tom Okafor.",
               "_type": "span",
               "marks": []
@@ -2803,34 +2818,34 @@
       "html": "<p><span class=\"episode__bonus\" data-astro-cid-wsfvhmvp=\"\">Bonus</span> <time datetime=\"2026-10-06\" data-astro-cid-wsfvhmvp=\"\">Oct 6, 2026</time> · 22 min</p>",
       "value": [
         {
-          "_key": "573d5iguBGWr",
+          "_key": "EwAxKXw5TzED",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "kVy0s9nsDWdg",
+              "_key": "wgL7HMlAOqGr",
               "text": "Bonus",
               "_type": "span",
               "marks": [
-                "X4PEWnVL1LfS"
+                "QcXzx0fHRioC"
               ]
             },
             {
-              "_key": "4JE5l7AcXqPF",
+              "_key": "chFElrlZN7Be",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "PLpxm6Wk8ZvE",
+              "_key": "M1W1X91AKDh9",
               "text": "Oct 6, 2026",
               "_type": "span",
               "marks": [
-                "EUwbN4dUAa1B"
+                "XIV7iJEHVa4d"
               ]
             },
             {
-              "_key": "jaL5S9S4Do6O",
+              "_key": "yM1YzsJ484rm",
               "text": " · 22 min",
               "_type": "span",
               "marks": []
@@ -2839,7 +2854,7 @@
           "markDefs": [
             {
               "tag": "span",
-              "_key": "X4PEWnVL1LfS",
+              "_key": "QcXzx0fHRioC",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-wsfvhmvp": ""
@@ -2848,7 +2863,7 @@
             },
             {
               "tag": "time",
-              "_key": "EUwbN4dUAa1B",
+              "_key": "XIV7iJEHVa4d",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-10-06",
@@ -2864,12 +2879,12 @@
       "html": "Mei takes listener questions on sticky pans, flaking and whether you can really use soap.",
       "value": [
         {
-          "_key": "zL92glWpPX6u",
+          "_key": "VzRHi5qryHBo",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "nE6Xdv02QyqD",
+              "_key": "1y8xS0Mb5oBq",
               "text": "Mei takes listener questions on sticky pans, flaking and whether you can really use soap.",
               "_type": "span",
               "marks": []
@@ -2884,26 +2899,26 @@
       "html": "<p>Episode 40 · <time datetime=\"2026-09-29\" data-astro-cid-wsfvhmvp=\"\">Sep 29, 2026</time> · 1 hr 4 min</p>",
       "value": [
         {
-          "_key": "W68T1QLEFO45",
+          "_key": "qx66UeRYaa7d",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "IxVUlZC3MHNH",
+              "_key": "suf3iX2h6uHz",
               "text": "Episode 40 · ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "o4dE75dw5O2P",
+              "_key": "qMpIyCuapnFL",
               "text": "Sep 29, 2026",
               "_type": "span",
               "marks": [
-                "HnOQHf5zmzkK"
+                "XSypT6EIhHW1"
               ]
             },
             {
-              "_key": "ynX4mOdq14bn",
+              "_key": "kQR1eO9ZVq07",
               "text": " · 1 hr 4 min",
               "_type": "span",
               "marks": []
@@ -2912,7 +2927,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "HnOQHf5zmzkK",
+              "_key": "XSypT6EIhHW1",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-09-29",
@@ -2928,12 +2943,12 @@
       "html": "Hand-forged carbon steel pans, a waitlist of two years, and a forge that runs on coal from Utah.",
       "value": [
         {
-          "_key": "gS6ZGQwAy8Zw",
+          "_key": "f1K1OGuSSisq",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "nNh7FokkJepJ",
+              "_key": "xDAT48OCggL7",
               "text": "Hand-forged carbon steel pans, a waitlist of two years, and a forge that runs on coal from Utah.",
               "_type": "span",
               "marks": []

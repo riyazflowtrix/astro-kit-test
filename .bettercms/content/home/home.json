@@ -1,5 +1,5 @@
 {
-  "id": "b08c7de2-26a1-4510-b044-c8724794fe3f",
+  "id": "2eafa069-ed2a-4a53-9ef3-a30e20d2fd94",
   "model": "home",
   "slug": "home",
   "locale": null,
@@ -8,12 +8,12 @@
       "html": "Every section from the BetterCMS Kit, built as plain Astro with sample content. Open a category to see its sections.",
       "value": [
         {
-          "_key": "koPQY3yoSddy",
+          "_key": "qGahqBMGZc6s",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "zGJOt6ec8QeG",
+              "_key": "KTYJfuKulD61",
               "text": "Every section from the BetterCMS Kit, built as plain Astro with sample content. Open a category to see its sections.",
               "_type": "span",
               "marks": []
@@ -27,8 +27,8 @@
     "cards-items": {
       "repeatable": [
         {
-          "_id": "CsdezWfbuQ",
-          "_key": "m14scwmhq3xf",
+          "_id": "h72jTRiwLX",
+          "_key": "m1wrdr8sdo6c",
           "list": [
             "Simple navbar with CTA",
             "Header with announcement + utility row",
@@ -43,12 +43,12 @@
             "html": "13 sections",
             "value": [
               {
-                "_key": "phZaoXTAxBWf",
+                "_key": "zXbZEgoGVnWU",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "nHO8tKZzJvm0",
+                    "_key": "lnOhOqwkiegQ",
                     "text": "13 sections",
                     "_type": "span",
                     "marks": []
@@ -61,8 +61,8 @@
           }
         },
         {
-          "_id": "cS1R2mu5_h",
-          "_key": "m1mfiq9ou0ml",
+          "_id": "m_cVHqKaNS",
+          "_key": "m1sklna6ubqv",
           "list": [
             "Split hero with media switch",
             "Centered hero with gradient + screenshot",
@@ -77,12 +77,12 @@
             "html": "13 sections",
             "value": [
               {
-                "_key": "BsC8LiN6Tdm0",
+                "_key": "eJ3Dh5lWqK2w",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Vu47xUs5DAfn",
+                    "_key": "EPLJjVRpktTl",
                     "text": "13 sections",
                     "_type": "span",
                     "marks": []
@@ -95,8 +95,8 @@
           }
         },
         {
-          "_id": "aDkdOADrI0",
-          "_key": "m2a2ifo8s6zm",
+          "_id": "ZyCCiwUgWd",
+          "_key": "mc8l8t41ekb",
           "list": [
             "Icon feature grid",
             "Alternating feature rows",
@@ -111,12 +111,12 @@
             "html": "12 sections",
             "value": [
               {
-                "_key": "WMkzrQ1Ydgxj",
+                "_key": "lrtidCc4vRNs",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "4IeqMQwJTYyq",
+                    "_key": "jAntC92YLt5y",
                     "text": "12 sections",
                     "_type": "span",
                     "marks": []
@@ -129,8 +129,8 @@
           }
         },
         {
-          "_id": "s62MtbKO0L",
-          "_key": "m26yvi1vyvuq",
+          "_id": "MZz_lN70SC",
+          "_key": "m1lj9x0n1gmw",
           "list": [
             "Testimonial grid",
             "Video testimonial slider",
@@ -145,12 +145,12 @@
             "html": "8 sections",
             "value": [
               {
-                "_key": "KEKSu3VFNImP",
+                "_key": "cm1wisLKYxSl",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "01p1uJ9TLzPr",
+                    "_key": "Cz8Z9yR8OUEz",
                     "text": "8 sections",
                     "_type": "span",
                     "marks": []
@@ -163,8 +163,8 @@
           }
         },
         {
-          "_id": "wvWf7xBy8n",
-          "_key": "mbbppo63hgu",
+          "_id": "52h6fDdSqb",
+          "_key": "mp484t6h9o2",
           "list": [
             "Team grid",
             "Leadership with bios",
@@ -179,12 +179,12 @@
             "html": "7 sections",
             "value": [
               {
-                "_key": "GEB1vyoYYSWe",
+                "_key": "gu2vB0gTjJ9x",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "6OJP22F1wPqJ",
+                    "_key": "7AeI0t5kWTqg",
                     "text": "7 sections",
                     "_type": "span",
                     "marks": []
@@ -197,8 +197,8 @@
           }
         },
         {
-          "_id": "uew6UlOAQU",
-          "_key": "m1vh4mt7mcxa",
+          "_id": "V_rvJyTrWI",
+          "_key": "m1mn5l9b3y3x",
           "list": [
             "Product grid (query)",
             "Product detail page",
@@ -213,12 +213,12 @@
             "html": "11 sections",
             "value": [
               {
-                "_key": "A91hhnCBTpAC",
+                "_key": "dtOmrfjXrALS",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "DXLU88zng0TJ",
+                    "_key": "XnmkZmMYUaAK",
                     "text": "11 sections",
                     "_type": "span",
                     "marks": []
@@ -231,8 +231,8 @@
           }
         },
         {
-          "_id": "-mqy37ywz2",
-          "_key": "mv0xnt17pws",
+          "_id": "QH5oaZ3XHF",
+          "_key": "m1npmx19ki5k",
           "list": [
             "Plans with monthly / yearly switch",
             "Usage-based price calculator",
@@ -247,12 +247,12 @@
             "html": "7 sections",
             "value": [
               {
-                "_key": "jiR72BDfIDpB",
+                "_key": "oGXD4VecgWB8",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "rhcjsV0TLCvN",
+                    "_key": "Bvsg6oxZsNAX",
                     "text": "7 sections",
                     "_type": "span",
                     "marks": []
@@ -265,8 +265,8 @@
           }
         },
         {
-          "_id": "9DtjSLpw8O",
-          "_key": "m175tvpykweh",
+          "_id": "_HVqLmFx4w",
+          "_key": "m1027ma1f1zu",
           "list": [
             "Blog index",
             "Category filter bar",
@@ -281,12 +281,12 @@
             "html": "8 sections",
             "value": [
               {
-                "_key": "uqSD4tb1xQqx",
+                "_key": "SOLTICLxOpox",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "jnMqDh6blw89",
+                    "_key": "eTAOdOFBp1lU",
                     "text": "8 sections",
                     "_type": "span",
                     "marks": []
@@ -299,8 +299,8 @@
           }
         },
         {
-          "_id": "UaSv63pKIy",
-          "_key": "m9f2zaqr6r6",
+          "_id": "WAXwJTqK7R",
+          "_key": "mnkx7j45exr",
           "list": [
             "CTA band",
             "Newsletter sign-up with consent",
@@ -315,12 +315,12 @@
             "html": "10 sections",
             "value": [
               {
-                "_key": "E1uUQYn9wMBz",
+                "_key": "zPDxx3a6onjw",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "z2ci5x9Du8PK",
+                    "_key": "2ozqk21Y5FEf",
                     "text": "10 sections",
                     "_type": "span",
                     "marks": []
@@ -333,8 +333,8 @@
           }
         },
         {
-          "_id": "ll6WT45NxM",
-          "_key": "mr4jhbngbki",
+          "_id": "ZQK12UgCtW",
+          "_key": "m1l8o7bk2t9d",
           "list": [
             "Spec table",
             "Table",
@@ -349,12 +349,12 @@
             "html": "11 sections",
             "value": [
               {
-                "_key": "9KNnnAuW89qk",
+                "_key": "2ihs9wq7hbFB",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "IuCEcmC4pjxb",
+                    "_key": "Or19fxFJvmpB",
                     "text": "11 sections",
                     "_type": "span",
                     "marks": []
@@ -367,8 +367,8 @@
           }
         },
         {
-          "_id": "P7f6UHTRII",
-          "_key": "m1o858z0sstx",
+          "_id": "XklXFUBMT9",
+          "_key": "m1giqr265uxj",
           "list": [
             "Events list",
             "Event detail (conference)",
@@ -383,12 +383,12 @@
             "html": "6 sections",
             "value": [
               {
-                "_key": "n5tQq45Pg8XE",
+                "_key": "EUSxS675eTJ6",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "sbkOEnrMX72h",
+                    "_key": "277cpdQgdp1f",
                     "text": "6 sections",
                     "_type": "span",
                     "marks": []
@@ -401,8 +401,8 @@
           }
         },
         {
-          "_id": "-gLOXGEOn6",
-          "_key": "m142li01fi62",
+          "_id": "7elgXDpnvy",
+          "_key": "m1xude5humic",
           "list": [
             "Rich blog post",
             "Author bio",
@@ -417,12 +417,12 @@
             "html": "11 sections",
             "value": [
               {
-                "_key": "Sq67YudUjHa3",
+                "_key": "VRtz5dfwKdBX",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "DWQQkzlDFHMV",
+                    "_key": "W1f3pgO9D139",
                     "text": "11 sections",
                     "_type": "span",
                     "marks": []
@@ -435,8 +435,8 @@
           }
         },
         {
-          "_id": "yNyv4ygl4L",
-          "_key": "m294n9tzpghu",
+          "_id": "yv8ZwrvXUn",
+          "_key": "mm39pohvy9k",
           "list": [
             "Masonry gallery",
             "Gallery with category filters",
@@ -451,12 +451,12 @@
             "html": "9 sections",
             "value": [
               {
-                "_key": "0kuE0m9yLdC7",
+                "_key": "SmKnAdRThQxa",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "ztiRObFdtsn5",
+                    "_key": "kj7syXNYJwlm",
                     "text": "9 sections",
                     "_type": "span",
                     "marks": []
@@ -469,8 +469,8 @@
           }
         },
         {
-          "_id": "DGzLAIqIa9",
-          "_key": "m20mwrie5ui5",
+          "_id": "q7DB8vM6sI",
+          "_key": "myt4clowcrv",
           "list": [
             "Page builder, six levels deep",
             "Any-block module list",
@@ -485,12 +485,12 @@
             "html": "16 sections",
             "value": [
               {
-                "_key": "yk61qFoxBpVH",
+                "_key": "N5Akzz3nd6UP",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Lu37TxFFBiZU",
+                    "_key": "hwjydNTAGyLa",
                     "text": "16 sections",
                     "_type": "span",
                     "marks": []

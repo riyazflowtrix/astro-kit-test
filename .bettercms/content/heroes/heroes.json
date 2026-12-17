@@ -1,12 +1,12 @@
 {
-  "id": "ff34159d-e7a4-4224-ae0c-6b6001266975",
+  "id": "0bc08193-e28f-4f64-9ea9-f464fbd1a854",
   "model": "heroes",
   "slug": "heroes",
   "locale": null,
   "data": {
     "faq-image": {
-      "id": "628806cd-1579-4773-a6cd-49767632ba5b",
-      "url": "https://cdn.bettercms.ai/media/628806cd-1579-4773-a6cd-49767632ba5b/1200.jpg?v=1",
+      "id": "6c090857-b5f5-4f3b-a78c-188d47ed3dd7",
+      "url": "https://cdn.bettercms.ai/media/6c090857-b5f5-4f3b-a78c-188d47ed3dd7/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Cable Fold Grill over a riverside fire at dusk"
     },
@@ -17,12 +17,12 @@
       "html": "Thirteen ways to open a page, from a simple split layout to audience-targeted copy.",
       "value": [
         {
-          "_key": "ijSg4ubGyHz4",
+          "_key": "mdYnb8SsvXXr",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "cmiAUGh48gWp",
+              "_key": "20XJrCHHeg0C",
               "text": "Thirteen ways to open a page, from a simple split layout to audience-targeted copy.",
               "_type": "span",
               "marks": []
@@ -41,8 +41,8 @@
     "tabs-cards": {
       "repeatable": [
         {
-          "_id": "7ycvcSyE_L",
-          "_key": "mhr47jmwrfp",
+          "_id": "hu3ZCfKkB5",
+          "_key": "m1qbusigptki",
           "text": "Observability for on-call teams",
           "title": "See why production is slow in one view, not twelve tabs.",
           "button": {
@@ -53,12 +53,12 @@
             "html": "Tideline links traces, logs and deploys so the person holding the pager finds the cause in minutes.",
             "value": [
               {
-                "_key": "eoqP3PrGVn2o",
+                "_key": "Lppwrd12OjJX",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "zqvhwSemt3Su",
+                    "_key": "vqqNZjxLWFf2",
                     "text": "Tideline links traces, logs and deploys so the person holding the pager finds the cause in minutes.",
                     "_type": "span",
                     "marks": []
@@ -71,8 +71,8 @@
           }
         },
         {
-          "_id": "1tXKI9XnqD",
-          "_key": "mox74c6b3e6",
+          "_id": "b07pyiN1l6",
+          "_key": "m14bsbr1s3tt",
           "text": "New: Kubernetes traces",
           "title": "Every pod, every span, one timeline.",
           "button": {
@@ -83,12 +83,12 @@
             "html": "Tideline links traces, logs and deploys so the person holding the pager finds the cause in minutes.",
             "value": [
               {
-                "_key": "ESAryuvZB5vn",
+                "_key": "LgL25eLOjAoP",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "9dbEtP4wXi5b",
+                    "_key": "JrdqYiJSRHiQ",
                     "text": "Tideline links traces, logs and deploys so the person holding the pager finds the cause in minutes.",
                     "_type": "span",
                     "marks": []
@@ -101,8 +101,8 @@
           }
         },
         {
-          "_id": "cndhi5iYFs",
-          "_key": "m25kgsuq6z6l",
+          "_id": "KJNCYvc1BX",
+          "_key": "m1kf122akj6g",
           "text": "Observability for on-call teams",
           "title": "Observability that passes your security review.",
           "button": {
@@ -113,12 +113,12 @@
             "html": "SOC 2 Type II, SSO and SCIM, EU data residency and a named engineer from day one.",
             "value": [
               {
-                "_key": "ZVXGr0uXEvG1",
+                "_key": "DG0STqjUvOlq",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "MP6CIIA4OOJr",
+                    "_key": "RghDd5ql6lvH",
                     "text": "SOC 2 Type II, SSO and SCIM, EU data residency and a named engineer from day one.",
                     "_type": "span",
                     "marks": []
@@ -131,8 +131,8 @@
           }
         },
         {
-          "_id": "XFViMzaxW8",
-          "_key": "mog4vmjswfj",
+          "_id": "0rIAHU2LUH",
+          "_key": "mqifvg3s8o1",
           "text": "Welcome back",
           "title": "See why production is slow in one view, not twelve tabs.",
           "button": {
@@ -143,12 +143,12 @@
             "html": "Tideline links traces, logs and deploys so the person holding the pager finds the cause in minutes.",
             "value": [
               {
-                "_key": "SopG3Mll9ppX",
+                "_key": "uk82i0uMDnyO",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "XwUuA2APO3Yf",
+                    "_key": "Ga7m9pzbeWsZ",
                     "text": "Tideline links traces, logs and deploys so the person holding the pager finds the cause in minutes.",
                     "_type": "span",
                     "marks": []
@@ -163,15 +163,15 @@
       ]
     },
     "tabs-image": {
-      "id": "9566fe92-fe5b-45b2-b560-2413a04b4ad4",
-      "url": "https://cdn.bettercms.ai/media/9566fe92-fe5b-45b2-b560-2413a04b4ad4/1500.jpg?v=1",
+      "id": "c1e8a044-0264-4203-9cc6-04223ad43f11",
+      "url": "https://cdn.bettercms.ai/media/c1e8a044-0264-4203-9cc6-04223ad43f11/1500.jpg?v=1",
       "name": "1500.jpg",
       "altText": "Tideline timeline showing a latency spike right after a deploy"
     },
     "faq-label-2": "Choose slide",
     "logos-image": {
-      "id": "9c95bf3c-d7b8-418a-8dfc-a54506ee2a88",
-      "url": "https://cdn.bettercms.ai/media/9c95bf3c-d7b8-418a-8dfc-a54506ee2a88/120.jpg?v=1",
+      "id": "3bbb92c9-ed87-4048-a25e-1a604fc6385f",
+      "url": "https://cdn.bettercms.ai/media/3bbb92c9-ed87-4048-a25e-1a604fc6385f/120.jpg?v=1",
       "name": "120.jpg",
       "altText": "Caldera"
     },
@@ -179,12 +179,12 @@
       "html": "Traces, logs and deploys in one timeline, with alerts that say what broke — not just that something did.",
       "value": [
         {
-          "_key": "VhRY3XCyo6Z7",
+          "_key": "6g85LS7gkr4f",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "w373wEQe1zmx",
+              "_key": "2BZtPDPKusf4",
               "text": "Traces, logs and deploys in one timeline, with alerts that say what broke — not just that something did.",
               "_type": "span",
               "marks": []
@@ -196,8 +196,8 @@
       "format": "portable-text-1"
     },
     "media-image": {
-      "id": "43f4ef4c-f0c8-4a52-a587-7798092ac170",
-      "url": "https://cdn.bettercms.ai/media/43f4ef4c-f0c8-4a52-a587-7798092ac170/2000.jpg?v=1",
+      "id": "7b38f7ee-9987-4098-a9e0-2934b91aa5c7",
+      "url": "https://cdn.bettercms.ai/media/7b38f7ee-9987-4098-a9e0-2934b91aa5c7/2000.jpg?v=1",
       "name": "2000.jpg",
       "altText": "Ridge skillet searing two steaks over a bed of coals"
     },
@@ -205,12 +205,12 @@
       "html": "Spun carbon steel, pre-seasoned with flaxseed in Bend and ready for coals, gas or induction on day one.",
       "value": [
         {
-          "_key": "GMkbo94LV73S",
+          "_key": "ajxWONbKB1P1",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2GSqsh1gZg2y",
+              "_key": "Km2nJw2MCEyN",
               "text": "Spun carbon steel, pre-seasoned with flaxseed in Bend and ready for coals, gas or induction on day one.",
               "_type": "span",
               "marks": []
@@ -230,20 +230,20 @@
       "html": "<small data-astro-cid-jjhnmxb7=\"\">Download on the</small>App Store",
       "value": [
         {
-          "_key": "Q0wdjjqWVNJr",
+          "_key": "rtNvXtE41PfO",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "O0IGLJq6h668",
+              "_key": "gCTWYqCVkRv8",
               "text": "Download on the",
               "_type": "span",
               "marks": [
-                "AlHiqjpenTBC"
+                "aVByafYse2ql"
               ]
             },
             {
-              "_key": "XOSr6K1uOKTh",
+              "_key": "IQrtDWxnWu5M",
               "text": "App Store",
               "_type": "span",
               "marks": []
@@ -252,7 +252,7 @@
           "markDefs": [
             {
               "tag": "small",
-              "_key": "AlHiqjpenTBC",
+              "_key": "aVByafYse2ql",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jjhnmxb7": ""
@@ -268,38 +268,38 @@
       "Audited accounts, FY2025"
     ],
     "media5-term": {
-      "html": "river miles reopened<a href=\"#hero-stats-src-1\"><sup data-astro-cid-p5qvep4l=\"\">1</sup></a>",
+      "html": "river miles reopened<sup data-astro-cid-p5qvep4l=\"\"><a href=\"#hero-stats-src-1\">1</a></sup>",
       "value": [
         {
-          "_key": "vCSxLvwrBff1",
+          "_key": "Xo9ESxos9Nj4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "W3gpz8yXmW0D",
+              "_key": "ECtnDioZS3FQ",
               "text": "river miles reopened",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "7vmgeKkDdKXt",
+              "_key": "rOkuwxZOgmd5",
               "text": "1",
               "_type": "span",
               "marks": [
-                "PXFnR6qnLWcp",
-                "P7OepM1WWIGi"
+                "oh3MZl1t0RNQ",
+                "wudke4NMjuQb"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "P7OepM1WWIGi",
+              "_key": "wudke4NMjuQb",
               "href": "#hero-stats-src-1",
               "_type": "link"
             },
             {
               "tag": "sup",
-              "_key": "PXFnR6qnLWcp",
+              "_key": "oh3MZl1t0RNQ",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-p5qvep4l": ""
@@ -322,12 +322,12 @@
       "html": "A full grill grate that rides in a backpack and holds a 25 kg Dutch oven.",
       "value": [
         {
-          "_key": "mFbIaQSaKitr",
+          "_key": "5oZ4UeP7uBej",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "HAFiQnO6xVyM",
+              "_key": "NWAW0TlVpNv3",
               "text": "A full grill grate that rides in a backpack and holds a 25 kg Dutch oven.",
               "_type": "span",
               "marks": []
@@ -342,12 +342,12 @@
       "html": "<p>Shop the Fold →</p>",
       "value": [
         {
-          "_key": "jJynMIzLL2tZ",
+          "_key": "PUvcUp3FnkjR",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0QxGbGNdaIXe",
+              "_key": "R77Qd9MU2nxJ",
               "text": "Shop the Fold →",
               "_type": "span",
               "marks": []
@@ -364,8 +364,8 @@
       "label": "See pricing"
     },
     "media2-image": {
-      "id": "7b0d8916-0c16-47a0-b9bb-90260dec5063",
-      "url": "https://cdn.bettercms.ai/media/7b0d8916-0c16-47a0-b9bb-90260dec5063/1500.jpg?v=1",
+      "id": "aa8ef657-111d-46b0-8501-368158ee0bd6",
+      "url": "https://cdn.bettercms.ai/media/aa8ef657-111d-46b0-8501-368158ee0bd6/1500.jpg?v=1",
       "name": "1500.jpg",
       "altText": "Tideline service map with the checkout service highlighted in red at 1.8 seconds"
     },
@@ -373,12 +373,12 @@
       "html": "Tideline links every trace, log and deploy so on-call engineers see the cause in one view — not twelve tabs.",
       "value": [
         {
-          "_key": "xEOGWHC2LyMH",
+          "_key": "6t9uqogrr8WV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "z5bYPYkbeKqJ",
+              "_key": "GuYzzOT7vKhj",
               "text": "Tideline links every trace, log and deploy so on-call engineers see the cause in one view — not twelve tabs.",
               "_type": "span",
               "marks": []
@@ -390,14 +390,14 @@
       "format": "portable-text-1"
     },
     "media3-image": {
-      "id": "22754047-ccb1-49df-81d5-13195cbcb749",
-      "url": "https://cdn.bettercms.ai/media/22754047-ccb1-49df-81d5-13195cbcb749/1080.jpg?v=1",
+      "id": "62fe1fd6-6243-43e3-ba57-72b2860b003e",
+      "url": "https://cdn.bettercms.ai/media/62fe1fd6-6243-43e3-ba57-72b2860b003e/1080.jpg?v=1",
       "name": "1080.jpg",
       "altText": "Chinook salmon swimming upstream through clear water over red gravel"
     },
     "media4-image": {
-      "id": "fcd645e0-5647-498e-84c8-caf02edfd2fd",
-      "url": "https://cdn.bettercms.ai/media/fcd645e0-5647-498e-84c8-caf02edfd2fd/create-qr-code.png?v=1",
+      "id": "7c5f1c2d-bbae-4ccc-a3a7-28779b7754e7",
+      "url": "https://cdn.bettercms.ai/media/7c5f1c2d-bbae-4ccc-a3a7-28779b7754e7/create-qr-code.png?v=1",
       "name": "create-qr-code.png",
       "altText": "QR code linking to hearthandash.com/app"
     },
@@ -405,12 +405,12 @@
       "html": "Book in two taps, order from the bar while you wait, and pay at the table without hunting down the check.",
       "value": [
         {
-          "_key": "i3LVs9xjbJk8",
+          "_key": "W6qgwI2v7F87",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Ve1GTmhjiXo8",
+              "_key": "Ati6lLZCjRC8",
               "text": "Book in two taps, order from the bar while you wait, and pay at the table without hunting down the check.",
               "_type": "span",
               "marks": []
@@ -422,8 +422,8 @@
       "format": "portable-text-1"
     },
     "media5-image": {
-      "id": "c31d6d65-2d91-40e0-98ee-c2ec1d999770",
-      "url": "https://cdn.bettercms.ai/media/c31d6d65-2d91-40e0-98ee-c2ec1d999770/1400.jpg?v=1",
+      "id": "bf6a98cd-b049-4994-afd0-43f57c517f6b",
+      "url": "https://cdn.bettercms.ai/media/bf6a98cd-b049-4994-afd0-43f57c517f6b/1400.jpg?v=1",
       "name": "1400.jpg",
       "altText": "A braided river winding through a green valley where a reservoir used to be"
     },
@@ -431,12 +431,12 @@
       "html": "Since 2009 we&#x27;ve removed dams, replanted banks and bought back water rights so rivers can run the way they used to.",
       "value": [
         {
-          "_key": "vPPbVqtsu5wU",
+          "_key": "EcwgIAPMPrkz",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "HE41ia4VJuXp",
+              "_key": "ekrqLX3JF6V0",
               "text": "Since 2009 we've removed dams, replanted banks and bought back water rights so rivers can run the way they used to.",
               "_type": "span",
               "marks": []
@@ -448,8 +448,8 @@
       "format": "portable-text-1"
     },
     "media6-image": {
-      "id": "d09657b8-655d-4312-80f6-f6c7cb8d4576",
-      "url": "https://cdn.bettercms.ai/media/d09657b8-655d-4312-80f6-f6c7cb8d4576/1400.jpg?v=1",
+      "id": "d5ded1e2-9806-4452-8db7-6859f87090e0",
+      "url": "https://cdn.bettercms.ai/media/d5ded1e2-9806-4452-8db7-6859f87090e0/1400.jpg?v=1",
       "name": "1400.jpg",
       "altText": "Long tables set on a riverbank at sunset with lanterns"
     },
@@ -457,12 +457,12 @@
       "html": "An evening on the river for the people who keep it running — dinner by Hearth &amp; Ash, a film premiere and a live auction.",
       "value": [
         {
-          "_key": "PfeHFmu0bUfg",
+          "_key": "9Nxejr2HrpJh",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "QwihpZAidlJR",
+              "_key": "fTgStJtWswyU",
               "text": "An evening on the river for the people who keep it running — dinner by Hearth & Ash, a film premiere and a live auction.",
               "_type": "span",
               "marks": []
@@ -476,20 +476,20 @@
     "media6-items": {
       "repeatable": [
         {
-          "_id": "wQYA3PL_31",
-          "_key": "m1qnejv0w0o6",
+          "_id": "beej4th6l4",
+          "_key": "m1w84sndkbti",
           "text": "days",
           "number": "15"
         },
         {
-          "_id": "GBkO1GniJu",
-          "_key": "me06xua69ht",
+          "_id": "8I6b3uA2ca",
+          "_key": "m12y9fttah2m",
           "text": "hours",
           "number": "00"
         },
         {
-          "_id": "8yiOKBlti9",
-          "_key": "mra8i3ni7yx",
+          "_id": "smOcqXDiOS",
+          "_key": "m9ehw9nzqov",
           "text": "minutes",
           "number": "00"
         }
@@ -498,8 +498,8 @@
     "media6-label": "Time until the gala starts",
     "pricing-link": "4.9 · 312 reviews",
     "contact-image": {
-      "id": "6557c4a6-142c-4d93-8bd1-43a5d5c6896f",
-      "url": "https://cdn.bettercms.ai/media/6557c4a6-142c-4d93-8bd1-43a5d5c6896f/1200.jpg?v=1",
+      "id": "ff4d8d4a-2b78-4a50-9143-22f84dfca63f",
+      "url": "https://cdn.bettercms.ai/media/ff4d8d4a-2b78-4a50-9143-22f84dfca63f/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Two designers reviewing printed brand boards on a studio wall"
     },
@@ -507,12 +507,12 @@
       "html": "We design and build brand-led commerce sites for outdoor and food companies — strategy, identity and a CMS your team actually enjoys.",
       "value": [
         {
-          "_key": "wqB5jodQtc87",
+          "_key": "Aqs6QnaX29lG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "EDpc1hV9KMKF",
+              "_key": "W0CDi4lqUdL3",
               "text": "We design and build brand-led commerce sites for outdoor and food companies — strategy, identity and a CMS your team actually enjoys.",
               "_type": "span",
               "marks": []
@@ -527,32 +527,32 @@
     "hero-headline": "Heroes",
     "logos-heading": "Observability your on-call rotation will thank you for.",
     "logos-image-2": {
-      "id": "86f3082a-e1ff-44b6-907a-a5f59c648ed2",
-      "url": "https://cdn.bettercms.ai/media/86f3082a-e1ff-44b6-907a-a5f59c648ed2/120.jpg?v=1",
+      "id": "e829c611-8f7a-4735-956a-e8132287726d",
+      "url": "https://cdn.bettercms.ai/media/e829c611-8f7a-4735-956a-e8132287726d/120.jpg?v=1",
       "name": "120.jpg",
       "altText": "Hearth & Ash"
     },
     "logos-image-3": {
-      "id": "b9a87313-b854-420f-a34a-664dc66cdc96",
-      "url": "https://cdn.bettercms.ai/media/b9a87313-b854-420f-a34a-664dc66cdc96/120.jpg?v=1",
+      "id": "7afe5835-07ad-4440-ac7b-55f61c030fd1",
+      "url": "https://cdn.bettercms.ai/media/7afe5835-07ad-4440-ac7b-55f61c030fd1/120.jpg?v=1",
       "name": "120.jpg",
       "altText": "Open Water Trust"
     },
     "logos-image-4": {
-      "id": "2ac0729b-19f9-4e78-ab05-2bfca58e3d85",
-      "url": "https://cdn.bettercms.ai/media/2ac0729b-19f9-4e78-ab05-2bfca58e3d85/120.jpg?v=1",
+      "id": "50877988-439a-4aec-85af-aa4cee54e5f2",
+      "url": "https://cdn.bettercms.ai/media/50877988-439a-4aec-85af-aa4cee54e5f2/120.jpg?v=1",
       "name": "120.jpg",
       "altText": "Northbound Studio"
     },
     "logos-image-5": {
-      "id": "b9a28d60-57bc-4359-912d-63df34489df8",
-      "url": "https://cdn.bettercms.ai/media/b9a28d60-57bc-4359-912d-63df34489df8/120.jpg?v=1",
+      "id": "33d44a8e-e44b-4b50-871b-070cd0c76a17",
+      "url": "https://cdn.bettercms.ai/media/33d44a8e-e44b-4b50-871b-070cd0c76a17/120.jpg?v=1",
       "name": "120.jpg",
       "altText": "Ferrous Labs"
     },
     "logos-image-6": {
-      "id": "d6caa27a-88a0-4c8b-b58c-ae643a8a8606",
-      "url": "https://cdn.bettercms.ai/media/d6caa27a-88a0-4c8b-b58c-ae643a8a8606/120.jpg?v=1",
+      "id": "d3c0c7ec-2830-4398-8703-b1e5d2884257",
+      "url": "https://cdn.bettercms.ai/media/d3c0c7ec-2830-4398-8703-b1e5d2884257/120.jpg?v=1",
       "name": "120.jpg",
       "altText": "Kestrel Freight"
     },
@@ -570,20 +570,20 @@
       "html": "<small data-astro-cid-jjhnmxb7=\"\">Get it on</small>Google Play",
       "value": [
         {
-          "_key": "VpphT1fppIP9",
+          "_key": "rbt2uKz4vzRX",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "fAiQG6tvPL60",
+              "_key": "6n8rJfc06kvY",
               "text": "Get it on",
               "_type": "span",
               "marks": [
-                "shdMIrRKUqwS"
+                "h68WNmML7BzJ"
               ]
             },
             {
-              "_key": "QZ7hXAoix1IN",
+              "_key": "J8DmjvrjxFlh",
               "text": "Google Play",
               "_type": "span",
               "marks": []
@@ -592,7 +592,7 @@
           "markDefs": [
             {
               "tag": "small",
-              "_key": "shdMIrRKUqwS",
+              "_key": "h68WNmML7BzJ",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jjhnmxb7": ""
@@ -605,38 +605,38 @@
     },
     "media5-term-2": "dams removed",
     "media5-term-3": {
-      "html": "raised from 31,000 donors<a href=\"#hero-stats-src-2\"><sup data-astro-cid-p5qvep4l=\"\">2</sup></a>",
+      "html": "raised from 31,000 donors<sup data-astro-cid-p5qvep4l=\"\"><a href=\"#hero-stats-src-2\">2</a></sup>",
       "value": [
         {
-          "_key": "zCB57YO760vq",
+          "_key": "Ag0El62Lw7S2",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "aQCVpfhXdsP3",
+              "_key": "NKtTtn4iXHMc",
               "text": "raised from 31,000 donors",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "bw9RFAC3uIpY",
+              "_key": "UFy2s905cywA",
               "text": "2",
               "_type": "span",
               "marks": [
-                "iuN8QC2pQAi0",
-                "IiyOHaqq7ZWe"
+                "BBbP7poJs2F8",
+                "BZPgb8xNT7GR"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "IiyOHaqq7ZWe",
+              "_key": "BZPgb8xNT7GR",
               "href": "#hero-stats-src-2",
               "_type": "link"
             },
             {
               "tag": "sup",
-              "_key": "iuN8QC2pQAi0",
+              "_key": "BBbP7poJs2F8",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-p5qvep4l": ""
@@ -656,16 +656,16 @@
     "media6-term-3": "Online",
     "pricing-badge": "New colour",
     "pricing-image": {
-      "id": "767960b8-33b1-4def-9d7e-fa6864d5a419",
-      "url": "https://cdn.bettercms.ai/media/767960b8-33b1-4def-9d7e-fa6864d5a419/1600.jpg?v=1",
+      "id": "c573d251-cc00-41ab-9a10-c04139cc4510",
+      "url": "https://cdn.bettercms.ai/media/c573d251-cc00-41ab-9a10-c04139cc4510/1600.jpg?v=1",
       "name": "1600.jpg",
       "altText": "Ember Dutch Oven in rust enamel, lid on"
     },
-    "pricing-items": {
+    "pricing-plans": {
       "repeatable": [
         {
-          "_id": "H351nQz0LA",
-          "_key": "myfpcz51wel",
+          "_id": "pvAjF3QfjU",
+          "_key": "m8olpc5e8b8",
           "icon": {
             "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgYXJpYS1oaWRkZW49InRydWUiIGRhdGEtYXN0cm8tY2lkLWFudDdubnBxPSIiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTEyIDNjMSA0IDUgNS41IDUgMTBhNSA1IDAgMCAxLTEwIDBjMC0yIDEtMy41IDItNC41IDAgMiAxIDMgMiAzIDAtMy0xLTUgMS04LjV6IiBkYXRhLWFzdHJvLWNpZC1hbnQ3bm5wcT0iIj48L3BhdGg+PC9zdmc+",
             "altText": ""
@@ -673,8 +673,8 @@
           "features": "Safe to 500°F, lid knob included"
         },
         {
-          "_id": "T_IFBZvqBz",
-          "_key": "m1zy7m11xxzj",
+          "_id": "YY58UNY8GS",
+          "_key": "m24t2qrz0g68",
           "icon": {
             "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgYXJpYS1oaWRkZW49InRydWUiIGRhdGEtYXN0cm8tY2lkLWFudDdubnBxPSIiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTIgNHYxNk02IDIwaDEyTTUgOGgxNE01IDhsLTMgN2EzIDMgMCAwIDAgNiAwek0xOSA4bC0zIDdhMyAzIDAgMCAwIDYgMHoiIGRhdGEtYXN0cm8tY2lkLWFudDdubnBxPSIiPjwvcGF0aD48L3N2Zz4=",
             "altText": ""
@@ -682,8 +682,8 @@
           "features": "5.5 quarts · feeds 6"
         },
         {
-          "_id": "MXqPUSACXg",
-          "_key": "m1atdt4p8qct",
+          "_id": "a0ci5yESVM",
+          "_key": "m1ha6jffrm1b",
           "icon": {
             "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgYXJpYS1oaWRkZW49InRydWUiIGRhdGEtYXN0cm8tY2lkLWFudDdubnBxPSIiPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTEyIDNsOCAzdjZjMCA1LTMuNSA4LTggOS00LjUtMS04LTQtOC05VjZ6IiBkYXRhLWFzdHJvLWNpZC1hbnQ3bm5wcT0iIj48L3BhdGg+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik04LjUgMTJsMi41IDIuNSA0LjUtNSIgZGF0YS1hc3Ryby1jaWQtYW50N25ucHE9IiI+PC9wYXRoPjwvc3ZnPg==",
             "altText": ""
@@ -696,48 +696,48 @@
       "html": "<p><span class=\"hp__price-now\" data-astro-cid-ant7nnpq=\"\">$245</span><s class=\"hp__price-was\" data-astro-cid-ant7nnpq=\"\"><span class=\"visually-hidden\" data-astro-cid-ant7nnpq=\"\">Was </span>$289</s><span class=\"hp__installments\" data-astro-cid-ant7nnpq=\"\">or 4 interest-free payments of $61.25</span></p>",
       "value": [
         {
-          "_key": "fPNnjR3Lj8wf",
+          "_key": "K5ToWlZwBsqf",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "UmunUEhDj96W",
+              "_key": "pz0pa4v23X0k",
               "text": "$245",
               "_type": "span",
               "marks": [
-                "18IHcHpB8FIE"
+                "XkqoCN5L9cT1"
               ]
             },
             {
-              "_key": "CdyFafFXoO7f",
+              "_key": "X1oYDrFVUhQA",
               "text": "Was ",
               "_type": "span",
               "marks": [
-                "BuK6RmQO9ndN",
-                "GA3XikrmmrMJ"
+                "4UYMZCY6IrMx",
+                "ZMUoF6f89GKr"
               ]
             },
             {
-              "_key": "YdEqHKpNDiTq",
+              "_key": "dSE4WU9y1ajE",
               "text": "$289",
               "_type": "span",
               "marks": [
-                "BuK6RmQO9ndN"
+                "4UYMZCY6IrMx"
               ]
             },
             {
-              "_key": "TWprRLfpcWnt",
+              "_key": "jSIoyUEFT6qX",
               "text": "or 4 interest-free payments of $61.25",
               "_type": "span",
               "marks": [
-                "kwybRYpAE60h"
+                "VwlDasOohCv3"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "18IHcHpB8FIE",
+              "_key": "XkqoCN5L9cT1",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-ant7nnpq": ""
@@ -746,7 +746,7 @@
             },
             {
               "tag": "span",
-              "_key": "GA3XikrmmrMJ",
+              "_key": "ZMUoF6f89GKr",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-ant7nnpq": ""
@@ -755,7 +755,7 @@
             },
             {
               "tag": "s",
-              "_key": "BuK6RmQO9ndN",
+              "_key": "4UYMZCY6IrMx",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-ant7nnpq": ""
@@ -764,7 +764,7 @@
             },
             {
               "tag": "span",
-              "_key": "kwybRYpAE60h",
+              "_key": "VwlDasOohCv3",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-ant7nnpq": ""
@@ -783,14 +783,14 @@
     "media4-eyebrow": "The Hearth & Ash app",
     "media4-heading": "Skip the line. Your table is waiting.",
     "media4-image-2": {
-      "id": "4d910ce4-70fd-4216-b779-bce6e3197cd0",
-      "url": "https://cdn.bettercms.ai/media/4d910ce4-70fd-4216-b779-bce6e3197cd0/2532.jpg?v=1",
+      "id": "1c677c75-93ea-47bc-accd-025677de5dc0",
+      "url": "https://cdn.bettercms.ai/media/1c677c75-93ea-47bc-accd-025677de5dc0/2532.jpg?v=1",
       "name": "2532.jpg",
       "altText": "App screen: ordering two cocktails from the bar menu"
     },
     "media4-image-3": {
-      "id": "2fcfaf1f-68cf-42cc-a281-7af079e82795",
-      "url": "https://cdn.bettercms.ai/media/2fcfaf1f-68cf-42cc-a281-7af079e82795/2532.jpg?v=1",
+      "id": "38091084-348a-43d8-a94b-59eb7157d651",
+      "url": "https://cdn.bettercms.ai/media/38091084-348a-43d8-a94b-59eb7157d651/2532.jpg?v=1",
       "name": "2532.jpg",
       "altText": "App screen: choose a time for a table for four at Pearl District"
     },
@@ -800,24 +800,24 @@
       "html": "5000 Copco Rd<br/>Hornbrook, CA 96044",
       "value": [
         {
-          "_key": "1PfwBlv1AbqM",
+          "_key": "sspfL6TdTFIE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "k6U2hIegtCyg",
+              "_key": "0QGAnV2djXHy",
               "text": "5000 Copco Rd",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "kKteZebhf19I",
+              "_key": "a260OgZtqNCf",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "O0NcLHEL8iRi",
+              "_key": "SMX0KBeWZvNj",
               "text": "Hornbrook, CA 96044",
               "_type": "span",
               "marks": []
@@ -834,12 +834,12 @@
       "html": "<p>See full details →</p>",
       "value": [
         {
-          "_key": "86kGG1Xz5GnV",
+          "_key": "iQw1aeamgwiT",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "9AcGTMM6hqV8",
+              "_key": "RK1br4v13BXQ",
               "text": "See full details →",
               "_type": "span",
               "marks": []
@@ -853,22 +853,18 @@
     "tabs-paragraph": "A/B test running · 50% split · goal: sign-up · ends Nov 1, 2026",
     "contact-eyebrow": "Brand & web for outdoor companies",
     "contact-heading": "Your next site should sell as hard as your product works.",
-    "herosearch-icon": {
-      "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgYXJpYS1oaWRkZW49InRydWUiIGRhdGEtYXN0cm8tY2lkLWxoY3hla2doPSIiPjxjaXJjbGUgY3g9IjExIiBjeT0iMTEiIHI9IjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIGRhdGEtYXN0cm8tY2lkLWxoY3hla2doPSIiPjwvY2lyY2xlPjxwYXRoIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTIwIDIwbC00LTQiIGRhdGEtYXN0cm8tY2lkLWxoY3hla2doPSIiPjwvcGF0aD48L3N2Zz4=",
-      "altText": ""
-    },
     "herosearch-text": "Popular:",
     "logos-link-href": "/customers/caldera",
     "logos-paragraph": {
       "html": "Trusted by 4,000 engineering teams",
       "value": [
         {
-          "_key": "qF5YnxcL7fDe",
+          "_key": "JdSASRbltEXu",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2XhyM4F4wfuS",
+              "_key": "XBJRTADzLEil",
               "text": "Trusted by 4,000 engineering teams",
               "_type": "span",
               "marks": []
@@ -896,20 +892,20 @@
       "label": "Join the waitlist"
     },
     "pricing-image-2": {
-      "id": "f31c581d-2a64-4ce2-82f9-094a83bbb61c",
-      "url": "https://cdn.bettercms.ai/media/f31c581d-2a64-4ce2-82f9-094a83bbb61c/1600.jpg?v=1",
+      "id": "2eee1382-2efa-44ac-a89f-dc9b9ae4968b",
+      "url": "https://cdn.bettercms.ai/media/2eee1382-2efa-44ac-a89f-dc9b9ae4968b/1600.jpg?v=1",
       "name": "1600.jpg",
       "altText": "Ember Dutch Oven sitting in campfire coals with stew bubbling"
     },
     "pricing-image-3": {
-      "id": "41ab8b87-736d-413f-b69a-6d4a7054c7f6",
-      "url": "https://cdn.bettercms.ai/media/41ab8b87-736d-413f-b69a-6d4a7054c7f6/1600.jpg?v=1",
+      "id": "005f193c-b8d6-4a01-91ff-48631de94430",
+      "url": "https://cdn.bettercms.ai/media/005f193c-b8d6-4a01-91ff-48631de94430/1600.jpg?v=1",
       "name": "1600.jpg",
       "altText": "Ember Dutch Oven in sage enamel on a wooden table"
     },
     "herosearch-image": {
-      "id": "908c7f1c-2ce7-4fcc-9dfc-3fcc8c98dbe2",
-      "url": "https://cdn.bettercms.ai/media/908c7f1c-2ce7-4fcc-9dfc-3fcc8c98dbe2/1200.jpg?v=1",
+      "id": "e446e08f-7f51-45b7-9249-af21bb81e6ac",
+      "url": "https://cdn.bettercms.ai/media/e446e08f-7f51-45b7-9249-af21bb81e6ac/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Overhead view of a camp table with chili, cornbread and a cast iron pan"
     },
@@ -917,12 +913,12 @@
       "html": "Every recipe is tested over coals and on a stovetop, with notes for both.",
       "value": [
         {
-          "_key": "5U8nSVi9yHBP",
+          "_key": "iHqDcwQWXiZ2",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "yRmGToGC5dMP",
+              "_key": "Dqr95DGGSmks",
               "text": "Every recipe is tested over coals and on a stovetop, with notes for both.",
               "_type": "span",
               "marks": []
@@ -936,32 +932,32 @@
     "herosearch-links": {
       "repeatable": [
         {
-          "_id": "vUBwKT6X1i",
-          "_key": "m7oeybcpm4p",
+          "_id": "oorOqYs4vJ",
+          "_key": "m1z7yh47qypp",
           "button": {
             "href": "/topics/camp",
             "label": "Camp cooking"
           }
         },
         {
-          "_id": "CqRaqjHn82",
-          "_key": "mfc7mxq1mta",
+          "_id": "USUNZCNEH7",
+          "_key": "m105021tazxs",
           "button": {
             "href": "/topics/recipes",
             "label": "Recipes"
           }
         },
         {
-          "_id": "AL-umrUlWV",
-          "_key": "m9bqyiyj9x2",
+          "_id": "QcSXITL99U",
+          "_key": "m266dx8vs2zu",
           "button": {
             "href": "/topics/cast-iron",
             "label": "Cast iron"
           }
         },
         {
-          "_id": "d-PjwHyW7t",
-          "_key": "m1ha4blr0ing",
+          "_id": "gm3yStjhBk",
+          "_key": "m2dc8a3hnxsz",
           "button": {
             "href": "/topics/care",
             "label": "Care & seasoning"
@@ -973,12 +969,12 @@
       "html": "Free for 3 engineers · No credit card required",
       "value": [
         {
-          "_key": "47VRjl73nvE3",
+          "_key": "bJjidNJPIkiR",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Rjp4DT6n9PqD",
+              "_key": "Vmr3tk3gtlih",
               "text": "Free for 3 engineers · No credit card required",
               "_type": "span",
               "marks": []
@@ -993,12 +989,12 @@
       "html": "Salmon swim upstream past the old Iron Gate dam site, now a free-flowing river lined with new willows.",
       "value": [
         {
-          "_key": "zexgKQ65pNR9",
+          "_key": "RVMlt1ekYvte",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "1siux9A8btTM",
+              "_key": "gUIRyIFhVgLR",
               "text": "Salmon swim upstream past the old Iron Gate dam site, now a free-flowing river lined with new willows.",
               "_type": "span",
               "marks": []
@@ -1014,39 +1010,39 @@
       "html": "<p><span class=\"had__stars\" data-astro-cid-jjhnmxb7=\"\">★★★★★</span><strong data-astro-cid-jjhnmxb7=\"\">4.8</strong><span data-astro-cid-jjhnmxb7=\"\">· 2,140 ratings</span></p>",
       "value": [
         {
-          "_key": "isCWEdJGuKhJ",
+          "_key": "JBUdBzNAXC8H",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "jfNAeVXvHvHe",
+              "_key": "mP40S9YNCFbM",
               "text": "★★★★★",
               "_type": "span",
               "marks": [
-                "i6f2PL4Qhq6v"
+                "ZHsDePVs0RDU"
               ]
             },
             {
-              "_key": "Hwg4c7SZQzTd",
+              "_key": "IGzCElPBO7uv",
               "text": "4.8",
               "_type": "span",
               "marks": [
-                "9Gy8deumWJhs"
+                "qRy2OTpwC2n1"
               ]
             },
             {
-              "_key": "RxbB6MrzC83D",
+              "_key": "BqboaurAUKWq",
               "text": "· 2,140 ratings",
               "_type": "span",
               "marks": [
-                "15bHkhB2YMeF"
+                "cgo1LhoSCtRP"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "i6f2PL4Qhq6v",
+              "_key": "ZHsDePVs0RDU",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jjhnmxb7": ""
@@ -1055,7 +1051,7 @@
             },
             {
               "tag": "strong",
-              "_key": "9Gy8deumWJhs",
+              "_key": "qRy2OTpwC2n1",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jjhnmxb7": ""
@@ -1063,7 +1059,7 @@
             },
             {
               "tag": "span",
-              "_key": "15bHkhB2YMeF",
+              "_key": "cgo1LhoSCtRP",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-jjhnmxb7": ""
@@ -1078,26 +1074,26 @@
       "html": "<p>Figures as of <time datetime=\"2026-03-31\" data-astro-cid-p5qvep4l=\"\">March 31, 2026</time>.</p>",
       "value": [
         {
-          "_key": "TAaowTwJWgaB",
+          "_key": "HhguroJ3AGlF",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "c1zkeqRhs5vB",
+              "_key": "QUjC5RBCb1eT",
               "text": "Figures as of ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "kOvqoARYrW4G",
+              "_key": "x3LJY1Rq4xIk",
               "text": "March 31, 2026",
               "_type": "span",
               "marks": [
-                "BRoRTTDi9goS"
+                "CThDNuoMn89v"
               ]
             },
             {
-              "_key": "EVQ6Dcbs98DF",
+              "_key": "M30akSkTxqux",
               "text": ".",
               "_type": "span",
               "marks": []
@@ -1106,7 +1102,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "BRoRTTDi9goS",
+              "_key": "CThDNuoMn89v",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-03-31",
@@ -1122,12 +1118,12 @@
       "html": "From $150 · Tables of 8 available",
       "value": [
         {
-          "_key": "MFUNB6RsLp7I",
+          "_key": "dJIs4qmS8mAq",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "dEzVmdZ7sgCC",
+              "_key": "KsOAuxwwh2Kc",
               "text": "From $150 · Tables of 8 available",
               "_type": "span",
               "marks": []
@@ -1142,12 +1138,12 @@
       "html": "Trusted by teams at Caldera, Tideline and Open Water Trust.",
       "value": [
         {
-          "_key": "HxOrlzW0ehYp",
+          "_key": "uGk7Ba6c8nGs",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "qOeYwH0KTZMf",
+              "_key": "JP6Sxnhy1ViI",
               "text": "Trusted by teams at Caldera, Tideline and Open Water Trust.",
               "_type": "span",
               "marks": []
@@ -1162,37 +1158,45 @@
     "logos-link-2-href": "/customers/kestrel",
     "media5-definition": "1,240",
     "media6-definition": {
-      "html": "<time datetime=\"2026-11-14T18:00:00-08:00\" data-astro-cid-kwqh6akv=\"\">Saturday, November 14, 2026</time><br/>6:00 – <time datetime=\"2026-11-14T22:30:00-08:00\" data-astro-cid-kwqh6akv=\"\">10:30 pm</time> PT",
+      "html": "<time datetime=\"2026-11-14T18:00:00-08:00\" data-astro-cid-kwqh6akv=\"\">Saturday, November 14, 2026</time><br data-astro-cid-kwqh6akv=\"\"/>6:00 – <time datetime=\"2026-11-14T22:30:00-08:00\" data-astro-cid-kwqh6akv=\"\">10:30 pm</time> PT",
       "value": [
         {
-          "_key": "sh5sJym72bpI",
+          "_key": "sJsJJvlsbw1d",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "11QQGtVsQUFd",
+              "_key": "Jkeb3ON3phcn",
               "text": "Saturday, November 14, 2026",
               "_type": "span",
               "marks": [
-                "neqfbuMzEZl4"
+                "CChPJRgC80It"
               ]
             },
             {
-              "_key": "ykFyEtDC0mWZ",
-              "text": "\n6:00 – ",
+              "_key": "YdnW3m56ms2P",
+              "text": "\n",
+              "_type": "span",
+              "marks": [
+                "Vfh7x3CHiHhF"
+              ]
+            },
+            {
+              "_key": "ZJDu8807J4E0",
+              "text": "6:00 – ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "yLqsOWvI1KgG",
+              "_key": "6ZIo0iR6JKIR",
               "text": "10:30 pm",
               "_type": "span",
               "marks": [
-                "wYhfHcNypalT"
+                "QdfkKddrVphU"
               ]
             },
             {
-              "_key": "Zfn2THyNXMag",
+              "_key": "hrVCXpPa3eES",
               "text": " PT",
               "_type": "span",
               "marks": []
@@ -1201,7 +1205,7 @@
           "markDefs": [
             {
               "tag": "time",
-              "_key": "neqfbuMzEZl4",
+              "_key": "CChPJRgC80It",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-11-14T18:00:00-08:00",
@@ -1209,8 +1213,16 @@
               }
             },
             {
+              "tag": "br",
+              "_key": "Vfh7x3CHiHhF",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-kwqh6akv": ""
+              }
+            },
+            {
               "tag": "time",
-              "_key": "wYhfHcNypalT",
+              "_key": "QdfkKddrVphU",
               "_type": "styled",
               "attrs": {
                 "datetime": "2026-11-14T22:30:00-08:00",
@@ -1231,12 +1243,12 @@
       "html": "Four dams removed, 400 river miles reopened. Your gift keeps the Klamath running free.",
       "value": [
         {
-          "_key": "KHcrzyA84cL5",
+          "_key": "78oGyas0bsJV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4oBzYEc8FPqG",
+              "_key": "Q8UzrasDO0U7",
               "text": "Four dams removed, 400 river miles reopened. Your gift keeps the Klamath running free.",
               "_type": "span",
               "marks": []
@@ -1251,66 +1263,66 @@
       "html": "<p>Captions:<a href=\"https://cdn.bettercms.site/owt/klamath-hero-en.vtt\">English (CC)</a>,<a href=\"https://cdn.bettercms.site/owt/klamath-hero-es.vtt\">Español</a>· <a href=\"/stories/klamath-film/transcript\">Read the transcript</a></p>",
       "value": [
         {
-          "_key": "eURt9zGNCC89",
+          "_key": "OUQffyHpo5yy",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "RKSeJWacxk9s",
+              "_key": "hWL3cPkQYWEm",
               "text": "Captions:",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "Vexl5VTC9hOD",
+              "_key": "6wFJzEoivqpW",
               "text": "English (CC)",
               "_type": "span",
               "marks": [
-                "6F1NeD2DP6oq"
+                "opbW8lLB9nFN"
               ]
             },
             {
-              "_key": "AdKmThDaM9hM",
+              "_key": "mrnY7dygjyi4",
               "text": ",",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "KByplcftSq7U",
+              "_key": "Y0Z3piw3LRW3",
               "text": "Español",
               "_type": "span",
               "marks": [
-                "jk4WLcJ1kQLl"
+                "7UTqo1D1IsPV"
               ]
             },
             {
-              "_key": "wFIflxXZCDFb",
+              "_key": "zZyC9ybNQaYO",
               "text": "· ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "hXMI4em3T0FU",
+              "_key": "l5oLIjfVApoR",
               "text": "Read the transcript",
               "_type": "span",
               "marks": [
-                "FnldcVO4SWch"
+                "kUqKwGR6BMhS"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "6F1NeD2DP6oq",
+              "_key": "opbW8lLB9nFN",
               "href": "https://cdn.bettercms.site/owt/klamath-hero-en.vtt",
               "_type": "link"
             },
             {
-              "_key": "jk4WLcJ1kQLl",
+              "_key": "7UTqo1D1IsPV",
               "href": "https://cdn.bettercms.site/owt/klamath-hero-es.vtt",
               "_type": "link"
             },
             {
-              "_key": "FnldcVO4SWch",
+              "_key": "kUqKwGR6BMhS",
               "href": "/stories/klamath-film/transcript",
               "_type": "link"
             }
@@ -1322,8 +1334,8 @@
     "media4-link-2-href": "https://play.google.com/store/apps/details?id=com.hearthandash.order",
     "media6-aside-label": "Event details",
     "testimonials-image": {
-      "id": "003acfb9-a9cd-4993-8418-44002f920e45",
-      "url": "https://cdn.bettercms.ai/media/003acfb9-a9cd-4993-8418-44002f920e45/2000.jpg?v=1",
+      "id": "4371a525-a0ca-427c-b3ca-096c3cb2084f",
+      "url": "https://cdn.bettercms.ai/media/4371a525-a0ca-427c-b3ca-096c3cb2084f/2000.jpg?v=1",
       "name": "2000.jpg",
       "altText": "A worker pouring molten iron into a skillet mould in the Bend workshop"
     },
@@ -1331,12 +1343,12 @@
       "html": "Every Caldera pan is cast, machined and seasoned by twelve people in one workshop — and guaranteed for life.",
       "value": [
         {
-          "_key": "OzLDY9BeaaLt",
+          "_key": "oR9Z9WfCsbLz",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "4ISUiq6jtOCA",
+              "_key": "6gsV0SQXqWML",
               "text": "Every Caldera pan is cast, machined and seasoned by twelve people in one workshop — and guaranteed for life.",
               "_type": "span",
               "marks": []
@@ -1352,12 +1364,12 @@
       "html": "“I&#x27;ve cooked on the same Caldera skillet three nights a week for six years. It&#x27;s better now than the day it arrived.”",
       "value": [
         {
-          "_key": "HCHTAH2yRWZe",
+          "_key": "DrcnmawRB9DZ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "3Nhi6Oent6rd",
+              "_key": "6RFl8ogpwacF",
               "text": "“I've cooked on the same Caldera skillet three nights a week for six years. It's better now than the day it arrived.”",
               "_type": "span",
               "marks": []
@@ -1372,12 +1384,12 @@
       "html": "We&#x27;ll only use your details to reply. No newsletters unless you ask.",
       "value": [
         {
-          "_key": "dn3xOXPNKi7A",
+          "_key": "zdzbcbyPdKaR",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "kuf6bGcnuxJN",
+              "_key": "SGeZUCjuSvDA",
               "text": "We'll only use your details to reply. No newsletters unless you ask.",
               "_type": "span",
               "marks": []
@@ -1396,29 +1408,29 @@
       "html": "Streaming live · <a href=\"https://live.openwatertrust.org/gala-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Watch the stream</a>",
       "value": [
         {
-          "_key": "2VLmDhhSwbOE",
+          "_key": "y1CKadFbbTFh",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Yf9O7cYFPXiC",
+              "_key": "opaswxGYke7u",
               "text": "Streaming live · ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "hAqTJSEBVqVt",
+              "_key": "m3Yv3hsCKmCm",
               "text": "Watch the stream",
               "_type": "span",
               "marks": [
-                "W1jqiSlefSK2"
+                "MvGD36GFqe9R"
               ]
             }
           ],
           "markDefs": [
             {
               "rel": "noopener",
-              "_key": "W1jqiSlefSK2",
+              "_key": "MvGD36GFqe9R",
               "href": "https://live.openwatertrust.org/gala-2026",
               "_type": "link",
               "target": "_blank"
@@ -1432,12 +1444,12 @@
       "html": "Enamelled cast iron that goes from coals to table. Holds heat for an hour after it leaves the fire.",
       "value": [
         {
-          "_key": "4Hw6FGiCn0Dn",
+          "_key": "kh9vVhVJZaNt",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "uB6DAuUVVCYa",
+              "_key": "stnGu6E17WAA",
               "text": "Enamelled cast iron that goes from coals to table. Holds heat for an hour after it leaves the fire.",
               "_type": "span",
               "marks": []
@@ -1448,6 +1460,7 @@
       ],
       "format": "portable-text-1"
     },
+    "pricing-link-2-href": "/products/ember-dutch-oven",
     "tabs-button-label-2": "Kubernetes ad campaign",
     "tabs-button-label-3": "Enterprise visitors",
     "tabs-button-label-4": "Returning visitors",
@@ -1455,12 +1468,12 @@
       "html": "<strong>Maya Okafor</strong>Chef-owner, Ember &amp; Salt, Portland",
       "value": [
         {
-          "_key": "gtiwfynCBOHJ",
+          "_key": "rXXIh89li5n1",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "QQE4mBFUmBoc",
+              "_key": "3kwMMkhMbUlV",
               "text": "Maya Okafor",
               "_type": "span",
               "marks": [
@@ -1468,7 +1481,7 @@
               ]
             },
             {
-              "_key": "nhxoG1kle4Ak",
+              "_key": "9sAbYyFz05T3",
               "text": "Chef-owner, Ember & Salt, Portland",
               "_type": "span",
               "marks": []
@@ -1486,8 +1499,8 @@
     "testimonials-eyebrow": "Made in Bend, Oregon",
     "testimonials-heading": "Cookware that gets better every time it meets a fire.",
     "testimonials-image-2": {
-      "id": "c0b39042-ed83-442b-948c-51eb3a0feba8",
-      "url": "https://cdn.bettercms.ai/media/c0b39042-ed83-442b-948c-51eb3a0feba8/160.jpg?v=1",
+      "id": "b51c374a-13c2-4dce-bfc9-29d44ffcac03",
+      "url": "https://cdn.bettercms.ai/media/b51c374a-13c2-4dce-bfc9-29d44ffcac03/160.jpg?v=1",
       "name": "160.jpg",
       "altText": "Maya Okafor"
     },

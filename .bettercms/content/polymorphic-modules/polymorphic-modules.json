@@ -1,13 +1,13 @@
 {
-  "id": "2e6a1122-d918-4ddf-a448-c49d2967ab48",
+  "id": "680a729e-e0ce-4cf9-af47-58237a8ac5eb",
   "model": "polymorphic-modules",
   "slug": "polymorphic-modules",
   "locale": null,
   "data": {
     "story-text": "1 boat",
     "story-image": {
-      "id": "788468d7-5d76-4ad6-b8aa-605d03e1a356",
-      "url": "https://cdn.bettercms.ai/media/788468d7-5d76-4ad6-b8aa-605d03e1a356/1000.jpg?v=1",
+      "id": "7fe3c032-4f19-4372-85af-b7410fc320bb",
+      "url": "https://cdn.bettercms.ai/media/7fe3c032-4f19-4372-85af-b7410fc320bb/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "The ferry Atlântica crossing at dusk with the island behind it"
     },
@@ -15,12 +15,12 @@
       "html": "The island banned cars in 1994. Now a single diesel ferry decides who lives there, and the state wants to replace it.",
       "value": [
         {
-          "_key": "mCSrjiG23Ibz",
+          "_key": "wV1azZ1xgYq0",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "keCng6qZvVAU",
+              "_key": "yIFFoASMtDmT",
               "text": "The island banned cars in 1994. Now a single diesel ferry decides who lives there, and the state wants to replace it.",
               "_type": "span",
               "marks": []
@@ -42,29 +42,29 @@
       "html": "The 5:40 queue at Abraão pier. <span class=\"credit\" data-astro-cid-vircufym=\"\">Photo: Luiza Prado for Atlas</span>",
       "value": [
         {
-          "_key": "eSLNvqmgZdLw",
+          "_key": "yYTaef3qR0nV",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "5xzvZEbdnWam",
+              "_key": "FCeeWry6hFlx",
               "text": "The 5:40 queue at Abraão pier. ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "lUS4QxY69UCm",
+              "_key": "os45yJcbvmn9",
               "text": "Photo: Luiza Prado for Atlas",
               "_type": "span",
               "marks": [
-                "JxjpUMLGtvrl"
+                "akH7gdhP2snd"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "JxjpUMLGtvrl",
+              "_key": "akH7gdhP2snd",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-vircufym": ""
@@ -78,38 +78,38 @@
     },
     "story-eyebrow": "Atlas Journal",
     "story-image-2": {
-      "id": "0705e042-5244-444a-8e33-f46a71c40e1a",
-      "url": "https://cdn.bettercms.ai/media/0705e042-5244-444a-8e33-f46a71c40e1a/1067.jpg?v=1",
+      "id": "1d955207-cfe5-4bbe-b7f5-5194e3549a5a",
+      "url": "https://cdn.bettercms.ai/media/1d955207-cfe5-4bbe-b7f5-5194e3549a5a/1067.jpg?v=1",
       "name": "1067.jpg",
       "altText": "Commuters with bicycles waiting on the Abraão pier before dawn"
     },
     "story-image-3": {
-      "id": "bc8ea81e-f194-4262-aeb2-199e2bccd130",
-      "url": "https://cdn.bettercms.ai/media/bc8ea81e-f194-4262-aeb2-199e2bccd130/1000.jpg?v=1",
+      "id": "c03d8cc1-82f5-4002-8852-e425893ab413",
+      "url": "https://cdn.bettercms.ai/media/c03d8cc1-82f5-4002-8852-e425893ab413/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Deckhand coiling rope under deck lights"
     },
     "story-image-4": {
-      "id": "e6d90421-1202-4ef0-950e-98cbc1520ccb",
-      "url": "https://cdn.bettercms.ai/media/e6d90421-1202-4ef0-950e-98cbc1520ccb/1200.jpg?v=1",
+      "id": "b0226bec-82d2-4a7e-bf22-0bdca4002d96",
+      "url": "https://cdn.bettercms.ai/media/b0226bec-82d2-4a7e-bf22-0bdca4002d96/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "A trail through Atlantic forest above Abraão"
     },
     "story-image-5": {
-      "id": "9f856839-e786-4dde-bc65-fa4de1b9fdbc",
-      "url": "https://cdn.bettercms.ai/media/9f856839-e786-4dde-bc65-fa4de1b9fdbc/1200.jpg?v=1",
+      "id": "a5e57fe1-3043-40b3-90da-11a123abbe1c",
+      "url": "https://cdn.bettercms.ai/media/a5e57fe1-3043-40b3-90da-11a123abbe1c/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "Children in uniforms boarding with backpacks"
     },
     "story-image-6": {
-      "id": "1f94fe00-3043-46f9-88bb-01e7ac1b3c77",
-      "url": "https://cdn.bettercms.ai/media/1f94fe00-3043-46f9-88bb-01e7ac1b3c77/1200.jpg?v=1",
+      "id": "4974f82b-8f6c-4848-8af6-a6070bed1cd9",
+      "url": "https://cdn.bettercms.ai/media/4974f82b-8f6c-4848-8af6-a6070bed1cd9/1200.jpg?v=1",
       "name": "1200.jpg",
       "altText": "The ferry's diesel engine room"
     },
     "story-image-7": {
-      "id": "5da35468-2617-4818-be7b-794dfdc923f4",
-      "url": "https://cdn.bettercms.ai/media/5da35468-2617-4818-be7b-794dfdc923f4/500.jpg?v=1",
+      "id": "f5d61a30-127f-4437-8da9-ca8034e23e96",
+      "url": "https://cdn.bettercms.ai/media/f5d61a30-127f-4437-8da9-ca8034e23e96/500.jpg?v=1",
       "name": "500.jpg",
       "altText": "A tide gauge on a stone quay in Paraty at low water"
     },
@@ -119,12 +119,12 @@
       "html": "<strong>Dona Célia Marques</strong>, runs the bakery on Rua da Praia",
       "value": [
         {
-          "_key": "M2QOyW7MZ2FL",
+          "_key": "YuhOag2hAvkG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "NYunWtgJry6m",
+              "_key": "fSplaeB3UlGA",
               "text": "Dona Célia Marques",
               "_type": "span",
               "marks": [
@@ -132,7 +132,7 @@
               ]
             },
             {
-              "_key": "mbdnSayaNFBT",
+              "_key": "CmYFkhcgwqtS",
               "text": ", runs the bakery on Rua da Praia",
               "_type": "span",
               "marks": []
@@ -149,28 +149,28 @@
       "html": "<p>By <a href=\"/authors/marina-teixeira\">Marina Teixeira</a></p>",
       "value": [
         {
-          "_key": "rjJBYRjAcLRN",
+          "_key": "PGN5g4xkC2kn",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "B2pRuTI0AEz2",
+              "_key": "iku3ZZuelg7o",
               "text": "By ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "XNlCYTucRDZw",
+              "_key": "bHnQIaJphocT",
               "text": "Marina Teixeira",
               "_type": "span",
               "marks": [
-                "CYvf1haoXOfA"
+                "FqekWDLrcffu"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "CYvf1haoXOfA",
+              "_key": "FqekWDLrcffu",
               "href": "/authors/marina-teixeira",
               "_type": "link"
             }
@@ -184,18 +184,18 @@
       "html": "<p>At 5:40 every morning the <em>Atlântica</em> sounds once, and Abraão empties toward the pier. Teachers, two nurses, the man who fixes every outboard on the island. Miss it and the next way off is a water taxi that costs half a day&#x27;s wage.</p>",
       "value": [
         {
-          "_key": "flDb41prYHMR",
+          "_key": "B54pA5ALDDKE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZNgOEB1wLfIG",
+              "_key": "uR0JCaR0hF2Y",
               "text": "At 5:40 every morning the ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "lF7UMgktxoHg",
+              "_key": "wHF9705PWJV8",
               "text": "Atlântica",
               "_type": "span",
               "marks": [
@@ -203,7 +203,7 @@
               ]
             },
             {
-              "_key": "ggtedRcgLemm",
+              "_key": "p9lHxM2Pf0Fb",
               "text": " sounds once, and Abraão empties toward the pier. Teachers, two nurses, the man who fixes every outboard on the island. Miss it and the next way off is a water taxi that costs half a day's wage.",
               "_type": "span",
               "marks": []
@@ -219,12 +219,12 @@
       "html": "They call it a tourist boat. For us it&#x27;s the road.",
       "value": [
         {
-          "_key": "AFBNpNq1hvE8",
+          "_key": "GEv6BhYz2VYM",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "qH9xFc4uZOCp",
+              "_key": "KQJShdL70Kwq",
               "text": "They call it a tourist boat. For us it's the road.",
               "_type": "span",
               "marks": []
@@ -239,12 +239,12 @@
       "html": "<p><strong>Captain Rui Alves:</strong> Forty-one years on this water. The boat is older than most of my crew.</p>",
       "value": [
         {
-          "_key": "snFSehVfrV2Y",
+          "_key": "2CcwIIt6OF0B",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "GjDyWuFkLE0a",
+              "_key": "DFr7Ri5gCHU0",
               "text": "Captain Rui Alves:",
               "_type": "span",
               "marks": [
@@ -252,7 +252,7 @@
               ]
             },
             {
-              "_key": "GHQWpXmV2eoy",
+              "_key": "webO35WH408R",
               "text": " Forty-one years on this water. The boat is older than most of my crew.",
               "_type": "span",
               "marks": []
@@ -267,12 +267,12 @@
       "html": "Correction",
       "value": [
         {
-          "_key": "3OUDgIEhq56e",
+          "_key": "ouzWwSmC7keZ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "9lcpDyW1BJ3c",
+              "_key": "d7V9etWVUSqK",
               "text": "Correction",
               "_type": "span",
               "marks": []
@@ -287,12 +287,12 @@
       "html": "An earlier version said the ferry was built in 1971. It was launched in 1979.",
       "value": [
         {
-          "_key": "GU0QrdKeOdEy",
+          "_key": "ASKOxzaylfO6",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0bPsNKPADoAa",
+              "_key": "1v1pTOskVAgu",
               "text": "An earlier version said the ferry was built in 1971. It was launched in 1979.",
               "_type": "span",
               "marks": []

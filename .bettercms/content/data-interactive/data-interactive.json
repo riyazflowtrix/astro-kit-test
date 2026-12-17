@@ -1,12 +1,12 @@
 {
-  "id": "0c38dd95-a17e-460e-9eaf-7ca55b7436ba",
+  "id": "1a4ec7c6-a808-45fa-b573-f1336c65ba44",
   "model": "data-interactive",
   "slug": "data-interactive",
   "locale": null,
   "data": {
     "faq-image": {
-      "id": "36736056-4185-4fb2-a8cd-9dc6b5cdc0c2",
-      "url": "https://cdn.bettercms.ai/media/36736056-4185-4fb2-a8cd-9dc6b5cdc0c2/1000.jpg?v=1",
+      "id": "15b078c3-0c64-4d12-a966-91af43cc1b36",
+      "url": "https://cdn.bettercms.ai/media/15b078c3-0c64-4d12-a966-91af43cc1b36/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "The Caldera workshop floor with skillets cooling on racks"
     },
@@ -14,12 +14,12 @@
       "html": "Our pans are in 40 shops across the West. Find the nearest, or visit the workshop in Bend.",
       "value": [
         {
-          "_key": "qwezvZx4AV1M",
+          "_key": "q61wXmcpRq55",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ZEv6AspazHdx",
+              "_key": "kjQ4hSYGlksw",
               "text": "Our pans are in 40 shops across the West. Find the nearest, or visit the workshop in Bend.",
               "_type": "span",
               "marks": []
@@ -44,8 +44,8 @@
       "action": "code"
     },
     "form-image": {
-      "id": "f79d8599-04e9-4d3c-a24f-36dce624ab35",
-      "url": "https://cdn.bettercms.ai/media/f79d8599-04e9-4d3c-a24f-36dce624ab35/1000.jpg?v=1",
+      "id": "e082f512-4830-4cbf-83b4-d2a8a5d9dda9",
+      "url": "https://cdn.bettercms.ai/media/e082f512-4830-4cbf-83b4-d2a8a5d9dda9/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "The Cable Fold Grill folded flat beside its canvas sleeve"
     },
@@ -53,12 +53,12 @@
       "html": "Sections that hold numbers, respond to input or run something live in the page.",
       "value": [
         {
-          "_key": "5xKkxoeCIBN1",
+          "_key": "sWmb1nJXZQAv",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "CB1LmeqUavi7",
+              "_key": "OtGtyQbRCj4N",
               "text": "Sections that hold numbers, respond to input or run something live in the page.",
               "_type": "span",
               "marks": []
@@ -77,12 +77,12 @@
       "html": "Node 20 or newer. The SDK has no runtime dependencies.",
       "value": [
         {
-          "_key": "7xpsWm1giEqT",
+          "_key": "waoA5mAE5Q0W",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "6FDlkTsxmvsq",
+              "_key": "KxQG3ZLhTcND",
               "text": "Node 20 or newer. The SDK has no runtime dependencies.",
               "_type": "span",
               "marks": []
@@ -96,18 +96,18 @@
     "tabs-items": {
       "repeatable": [
         {
-          "_id": "NzqyPBQNKS",
-          "_key": "m2a7ktfvrdpz",
+          "_id": "Ioep7Mo0pC",
+          "_key": "m20pog7spwln",
           "code": "npm install @northwind/sdk"
         },
         {
-          "_id": "ONMpW02HsL",
-          "_key": "mknropmljn8",
+          "_id": "L6yJnF4De_",
+          "_key": "mv0szmslf1m",
           "code": "pnpm add @northwind/sdk"
         },
         {
-          "_id": "siHcfH2Rzy",
-          "_key": "m1eb73ov6tqv",
+          "_id": "1zF6HAkX4j",
+          "_key": "m22cxbbkhmtc",
           "code": "bun add @northwind/sdk"
         }
       ]
@@ -115,8 +115,8 @@
     "tabs-label": "Install commands",
     "faq-heading": "Hold one before you buy one.",
     "faq-image-2": {
-      "id": "a9b40d1f-e13f-4375-ae86-97f8122cd49e",
-      "url": "https://cdn.bettercms.ai/media/a9b40d1f-e13f-4375-ae86-97f8122cd49e/1000.jpg?v=1",
+      "id": "22063905-087e-45f6-b9ba-0480116f81bf",
+      "url": "https://cdn.bettercms.ai/media/22063905-087e-45f6-b9ba-0480116f81bf/1000.jpg?v=1",
       "name": "1000.jpg",
       "altText": "Four Ember Dutch ovens over the live fire at Hearth & Ash"
     },
@@ -126,12 +126,12 @@
       "html": "We&#x27;re redesigning the morning edition. Your answer decides what we build first.",
       "value": [
         {
-          "_key": "gyDPboEh5DIC",
+          "_key": "Iwdd2TZsj9AY",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2Diz96PyvXbk",
+              "_key": "d1WgKLkEuuGt",
               "text": "We're redesigning the morning edition. Your answer decides what we build first.",
               "_type": "span",
               "marks": []
@@ -146,12 +146,12 @@
       "html": "Voluntary attrition at Betterwork customers fell from 4.1% to 2.6% a quarter over six quarters, while the industry median stayed near 4%.",
       "value": [
         {
-          "_key": "Rww9Sx8qG02V",
+          "_key": "b0thtoB8r8tQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "2qCMITALfyPQ",
+              "_key": "Znzc8lyq92ct",
               "text": "Voluntary attrition at Betterwork customers fell from 4.1% to 2.6% a quarter over six quarters, while the industry median stayed near 4%.",
               "_type": "span",
               "marks": []
@@ -165,43 +165,43 @@
     "stats-items": {
       "repeatable": [
         {
-          "_id": "dkiaxPGYOH",
-          "_key": "m1t130uyqi6b",
+          "_id": "D5EPA80BN-",
+          "_key": "m12m7l2fk712",
           "table-cell": 4.1,
           "table-cell-b": 4.2,
           "table-heading": "Q1 2025"
         },
         {
-          "_id": "o5gLSaVbdS",
-          "_key": "meupwj6w43t",
+          "_id": "qSjZvlLEeJ",
+          "_key": "mnqc3dtqps1",
           "table-cell": 3.8,
           "table-cell-b": 4,
           "table-heading": "Q2 2025"
         },
         {
-          "_id": "fq1_gNWJeN",
-          "_key": "mlsqlbjgowj",
+          "_id": "SzjgyNX0ea",
+          "_key": "m1aw5ywsua1j",
           "table-cell": 3.4,
           "table-cell-b": 4.1,
           "table-heading": "Q3 2025"
         },
         {
-          "_id": "3oViMzJOXS",
-          "_key": "m28t76tl9xg",
+          "_id": "SQlFhyZi87",
+          "_key": "mg1lwxituc4",
           "table-cell": 3,
           "table-cell-b": 3.9,
           "table-heading": "Q4 2025"
         },
         {
-          "_id": "ZaVnahq59q",
-          "_key": "m56kbaqpwt2",
+          "_id": "LrclSoAo4U",
+          "_key": "m1e6dern62wg",
           "table-cell": 2.8,
           "table-cell-b": 4,
           "table-heading": "Q1 2026"
         },
         {
-          "_id": "hyI_NjkcsJ",
-          "_key": "m1belku9uity",
+          "_id": "k7tzQtEU4K",
+          "_key": "mc4et7y0gn2",
           "table-cell": 2.6,
           "table-cell-b": 3.9,
           "table-heading": "Q2 2026"
@@ -216,24 +216,24 @@
       "html": "61 NW Oregon Ave<br/>Bend, OR 97703",
       "value": [
         {
-          "_key": "b5DrPhEL831J",
+          "_key": "Se7kFqaPoo3V",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "32JIy8W38xwf",
+              "_key": "fWu8HG9NUi5a",
               "text": "61 NW Oregon Ave",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "2dxqepKXELyM",
+              "_key": "tYwot9T9zqWM",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "lqso5A8kwc5Q",
+              "_key": "5N2jIye3I692",
               "text": "Bend, OR 97703",
               "_type": "span",
               "marks": []
@@ -252,12 +252,12 @@
       "html": "Watch a pour on Saturdays at 11. Seconds sale on the first weekend of each month.",
       "value": [
         {
-          "_key": "p4XjZdeaLCsT",
+          "_key": "J0wBWRT9syUC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "R4XPY6985d4P",
+              "_key": "VnSDslQIwsg5",
               "text": "Watch a pour on Saturdays at 11. Seconds sale on the first weekend of each month.",
               "_type": "span",
               "marks": []
@@ -273,24 +273,24 @@
       "html": "426 SE Grand Ave<br/>Portland, OR 97214",
       "value": [
         {
-          "_key": "7hBndwPel7R9",
+          "_key": "6w6Lepw4AoY7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "NxMAICNPUN7G",
+              "_key": "lOnRaraWWypq",
               "text": "426 SE Grand Ave",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "oaVGF9kFsL7h",
+              "_key": "RIGzES8XgaTV",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "2imvBOqfMpNv",
+              "_key": "71drFY7gagRf",
               "text": "Portland, OR 97214",
               "_type": "span",
               "marks": []
@@ -329,12 +329,12 @@
       "html": "Full cookware range and the Cable Fold on display.",
       "value": [
         {
-          "_key": "61iOJ5qO6qDk",
+          "_key": "J9GaBUHck9cc",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ueS2njrZQbJ1",
+              "_key": "QHPI5XSUWGmv",
               "text": "Full cookware range and the Cable Fold on display.",
               "_type": "span",
               "marks": []
@@ -350,24 +350,24 @@
       "html": "633 S Broadway<br/>Boulder, CO 80305",
       "value": [
         {
-          "_key": "KfhiF3ch5yIv",
+          "_key": "ivRt31TLP26G",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "BDbebxfCRtAG",
+              "_key": "8rER6rXZiWo4",
               "text": "633 S Broadway",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "dWezkvBexPqH",
+              "_key": "Ojq8JwhVRv4y",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "ZACz7QpqYhhf",
+              "_key": "XLYycQPgNWTR",
               "text": "Boulder, CO 80305",
               "_type": "span",
               "marks": []
@@ -384,12 +384,12 @@
       "html": "Skillets and kettles. Ask for the camp kitchen wall.",
       "value": [
         {
-          "_key": "LnEpElhVGhAq",
+          "_key": "35ydFdceCecv",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "6y0XRcoNtz1j",
+              "_key": "uzxLi59tQPFi",
               "text": "Skillets and kettles. Ask for the camp kitchen wall.",
               "_type": "span",
               "marks": []
@@ -405,24 +405,24 @@
       "html": "1120 SW Morrison St<br/>Portland, OR 97205",
       "value": [
         {
-          "_key": "lyc5mZuJqBiB",
+          "_key": "poFpToWsvjOw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "0qRuFwRmPyjw",
+              "_key": "vVZGuUaHkDtd",
               "text": "1120 SW Morrison St",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "GcIAGZ1G0bqN",
+              "_key": "qG9GIpRUULL0",
               "text": "\n",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "1guwFaoT7Ftu",
+              "_key": "KQsFmr3bQMG3",
               "text": "Portland, OR 97205",
               "_type": "span",
               "marks": []
@@ -437,12 +437,12 @@
       "html": "Chef Amara Osei cooks over four Ember ovens every night.",
       "value": [
         {
-          "_key": "sBrB7LKBPvv5",
+          "_key": "HiW1bN5HJI2x",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vCxwxGyd6uRv",
+              "_key": "Q5N0Hwdwirwh",
               "text": "Chef Amara Osei cooks over four Ember ovens every night.",
               "_type": "span",
               "marks": []
@@ -456,26 +456,26 @@
     "faq-questions": {
       "repeatable": [
         {
-          "_id": "bNFa9pgV-V",
-          "_key": "m20u18bhuub2",
+          "_id": "CcXA704Ext",
+          "_key": "m10fbt1p8po8",
           "question": "Caldera Workshop",
           "question-b": "Bend, Oregon · Workshop"
         },
         {
-          "_id": "JJKg2jc9Kc",
-          "_key": "mzurmal9xtl",
+          "_id": "VrFeSu5FvX",
+          "_key": "m1mjty9wct9s",
           "question": "Next Adventure",
           "question-b": "Portland, Oregon · Retailer"
         },
         {
-          "_id": "ZAE1C_0Vt9",
-          "_key": "m1cpqg96a65l",
+          "_id": "pPX3AnklmR",
+          "_key": "m28j2gdp4wdh",
           "question": "Neptune Mountaineering",
           "question-b": "Boulder, Colorado · Retailer"
         },
         {
-          "_id": "FByLeywnyT",
-          "_key": "mnmyyv1qn9q",
+          "_id": "vEVBAgtq71",
+          "_key": "m7rmc0qip9j",
           "question": "Hearth & Ash",
           "question-b": "Portland, Oregon · Restaurant"
         }
@@ -488,12 +488,12 @@
       "html": "Poll closes November 1 at 11:59pm ET · One vote per reader",
       "value": [
         {
-          "_key": "SeFIpNfo11cQ",
+          "_key": "PjrIAYMWiSrw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "77IXtiCYiTnM",
+              "_key": "SIF0pu3KGMsS",
               "text": "Poll closes November 1 at 11:59pm ET · One vote per reader",
               "_type": "span",
               "marks": []
@@ -508,12 +508,12 @@
       "html": "src/index.ts",
       "value": [
         {
-          "_key": "g6ZTW1Y6XaeY",
+          "_key": "jnwrn0v5f2Vd",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "N66Gr6lISaRc",
+              "_key": "KqYSxTLmkK54",
               "text": "src/index.ts",
               "_type": "span",
               "marks": []
@@ -525,8 +525,8 @@
       "format": "portable-text-1"
     },
     "safeembed-image": {
-      "id": "c6fcc757-098f-429c-a212-f0d525aae996",
-      "url": "https://cdn.bettercms.ai/media/c6fcc757-098f-429c-a212-f0d525aae996/800.jpg?v=1",
+      "id": "3870c50c-df24-4485-b858-855b87535301",
+      "url": "https://cdn.bettercms.ai/media/3870c50c-df24-4485-b858-855b87535301/800.jpg?v=1",
       "name": "800.jpg",
       "altText": "Screenshot of the quickstart code editor with index.ts open"
     },
@@ -535,12 +535,12 @@
       "html": "<p><strong>Q3 2025 · Stay interviews launched.</strong> Managers get a prompt to talk with anyone whose engagement score drops two weeks in a row.</p>",
       "value": [
         {
-          "_key": "pMWlXra56gCq",
+          "_key": "Nm7s8hop7jkE",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "YAyZNKPXtomI",
+              "_key": "gydEhidPY0Om",
               "text": "Q3 2025 · Stay interviews launched.",
               "_type": "span",
               "marks": [
@@ -548,7 +548,7 @@
               ]
             },
             {
-              "_key": "0zAWrAFFiCCG",
+              "_key": "UpJ4kY9v7UQM",
               "text": " Managers get a prompt to talk with anyone whose engagement score drops two weeks in a row.",
               "_type": "span",
               "marks": []
@@ -564,28 +564,28 @@
       "html": "<p>Related: <a href=\"/stories/redesigning-the-morning-edition\">Why we&#x27;re rebuilding the morning edition</a></p>",
       "value": [
         {
-          "_key": "0WMWuVrzZRSE",
+          "_key": "4LhflmNPwrUW",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "S887XnKjuYHr",
+              "_key": "EhqgHoBVO9T1",
               "text": "Related: ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "RnPOG2R9y5Lq",
+              "_key": "VMJrfvvqrulj",
               "text": "Why we're rebuilding the morning edition",
               "_type": "span",
               "marks": [
-                "lBM0nNV8qErb"
+                "bslxB5YOie06"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "lBM0nNV8qErb",
+              "_key": "bslxB5YOie06",
               "href": "/stories/redesigning-the-morning-edition",
               "_type": "link"
             }
@@ -601,28 +601,28 @@
       "html": "<p>Source: <a href=\"/research/attrition-2026\">Betterwork benchmark, 1,240 companies, 2025–2026</a></p>",
       "value": [
         {
-          "_key": "l0TrZo3hncVi",
+          "_key": "Db6nU3vzqXib",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "thWj9jaY4Aij",
+              "_key": "SCk3w3nv9dAp",
               "text": "Source: ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "ee2BAEsMGmdB",
+              "_key": "Qb4nXS9T4Xtw",
               "text": "Betterwork benchmark, 1,240 companies, 2025–2026",
               "_type": "span",
               "marks": [
-                "evIcIay1Bk3k"
+                "CeW9CofGamfn"
               ]
             }
           ],
           "markDefs": [
             {
-              "_key": "evIcIay1Bk3k",
+              "_key": "CeW9CofGamfn",
               "href": "/research/attrition-2026",
               "_type": "link"
             }
@@ -635,19 +635,18 @@
     "faq-button-label-2": "Workshop",
     "faq-button-label-3": "Retailers",
     "faq-button-label-4": "Restaurants",
-    "roicalculator-text": "hours",
     "stats-stat-label-2": "Voluntary attrition by quarter",
     "datatablespecs-text": "(in)",
     "roicalculator-intro": {
       "html": "Move the sliders to match your team. Results update as you go and assume the average Betterwork customer&#x27;s time savings.",
       "value": [
         {
-          "_key": "RKoDX3i853EU",
+          "_key": "EOgqxDZlM1Gw",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "CMrGC1YcZq6E",
+              "_key": "4XlQGJE6HEWz",
               "text": "Move the sliders to match your team. Results update as you go and assume the average Betterwork customer's time savings.",
               "_type": "span",
               "marks": []
@@ -663,12 +662,12 @@
       "html": "This demo runs on StackBlitz, which sets cookies. Load it to try the SDK in your browser.",
       "value": [
         {
-          "_key": "5t9ZAzB77Ibr",
+          "_key": "k51hHeS48OgL",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "7Iz7pmoymiFZ",
+              "_key": "SVWCsC91Yor9",
               "text": "This demo runs on StackBlitz, which sets cookies. Load it to try the SDK in your browser.",
               "_type": "span",
               "marks": []
@@ -688,19 +687,312 @@
     "datatablespecs-items": {
       "repeatable": [
         {
-          "_id": "yO-wovPgua",
-          "_key": "mkcd0i73xvt",
+          "_id": "nxG7EcNyOV",
+          "_key": "m1euxkesna4f",
+          "text": "Works on induction",
+          "table-cell": {
+            "html": "8 in",
+            "value": [
+              {
+                "_key": "32Ju0pb9RpxI",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "XNB2pFv3YqmH",
+                    "text": "8 in",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-b": {
+            "html": "3.9 lb",
+            "value": [
+              {
+                "_key": "8vYAhpxY4Ech",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "as3myYIPn2Hy",
+                    "text": "3.9 lb",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-c": {
+            "html": "Cast iron",
+            "value": [
+              {
+                "_key": "gPM04SPLYwjm",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "az4k7g0HGjH7",
+                    "text": "Cast iron",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-d": {
+            "html": "$55",
+            "value": [
+              {
+                "_key": "2TtzzAvQ3nBZ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "K148N17lrcRb",
+                    "text": "$55",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-e": {
+            "html": "",
+            "value": [
+              {
+                "_key": "shBCwGAsm1c2",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5y3fD3szg0dR",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-heading": "Ridge Skillet 8\"",
+          "table-heading-b": {
+            "html": "",
+            "value": [
+              {
+                "_key": "uCC69MIf5LaA",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "2XlEsoIK78Ln",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "oHiWcj5ziC",
+          "_key": "m24no9yu5755",
+          "text": "Works on induction",
+          "table-cell": {
+            "html": "10 in",
+            "value": [
+              {
+                "_key": "9OuVMo9x5wKj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ijwy4TKszNQX",
+                    "text": "10 in",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-b": {
+            "html": "5.2 lb",
+            "value": [
+              {
+                "_key": "tYa5Ciq6DgAp",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "AqG4ZQyE58tr",
+                    "text": "5.2 lb",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-c": {
+            "html": "Cast iron",
+            "value": [
+              {
+                "_key": "FLUaZLv90ivY",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "6uEkjYk2mtk2",
+                    "text": "Cast iron",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-d": {
+            "html": "$65<sup data-astro-cid-i5e7wahi=\"\"><a href=\"#specs-fn-1\">1</a></sup>",
+            "value": [
+              {
+                "_key": "gkrEpf21fgQM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "SUyNl6vM0uRV",
+                    "text": "$65",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "aYZ6is1yH6ZT",
+                    "text": "1",
+                    "_type": "span",
+                    "marks": [
+                      "9Z6fmpsrLIsH",
+                      "vJ6mzPTkUqHj"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "vJ6mzPTkUqHj",
+                    "href": "#specs-fn-1",
+                    "_type": "link"
+                  },
+                  {
+                    "tag": "sup",
+                    "_key": "9Z6fmpsrLIsH",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-i5e7wahi": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-e": {
+            "html": "",
+            "value": [
+              {
+                "_key": "9MwRJbEoDeiA",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "peRt5jdJgIve",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-heading": "",
+          "table-heading-b": {
+            "html": "Ridge Skillet 10&quot; <span class=\"badge\" data-astro-cid-i5e7wahi=\"\">Bestseller</span>",
+            "value": [
+              {
+                "_key": "MgIJWJNjwNii",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "UIEgMMrBAq0p",
+                    "text": "Ridge Skillet 10\" ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "mIpVrqPUI2I3",
+                    "text": "Bestseller",
+                    "_type": "span",
+                    "marks": [
+                      "RdCbkDdjLhGl"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "RdCbkDdjLhGl",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-i5e7wahi": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "ScYH3NlYDm",
+          "_key": "mykkcbzzgc3",
           "text": "Works on induction",
           "table-cell": {
             "html": "11 in",
             "value": [
               {
-                "_key": "Thqhr8GdghK2",
+                "_key": "aJenkXRWp8kZ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "UWHIraCwwuQH",
+                    "_key": "ULXpaQekOkRr",
                     "text": "11 in",
                     "_type": "span",
                     "marks": []
@@ -715,12 +1007,12 @@
             "html": "3.1 lb",
             "value": [
               {
-                "_key": "Wp6pwYff6Hqh",
+                "_key": "y7Cv4pI8hLcQ",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "tpj0T1voPIud",
+                    "_key": "rJkqq8EQHx0b",
                     "text": "3.1 lb",
                     "_type": "span",
                     "marks": []
@@ -735,12 +1027,12 @@
             "html": "Carbon steel",
             "value": [
               {
-                "_key": "THPbd3Z0wOAc",
+                "_key": "ir7SyyUU5N87",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Kwfd1jiPmWal",
+                    "_key": "mCTP3jB71Q4u",
                     "text": "Carbon steel",
                     "_type": "span",
                     "marks": []
@@ -755,12 +1047,12 @@
             "html": "$79",
             "value": [
               {
-                "_key": "kid8whASQFC1",
+                "_key": "iXhdUTlEQ1VY",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "0lIjsqJaJZe0",
+                    "_key": "c0YYlUxYKKQx",
                     "text": "$79",
                     "_type": "span",
                     "marks": []
@@ -771,22 +1063,62 @@
             ],
             "format": "portable-text-1"
           },
-          "table-heading": "Carbon Pan 11\""
+          "table-cell-e": {
+            "html": "",
+            "value": [
+              {
+                "_key": "5xPfHoD2HYpe",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5XXzRqvj5F2c",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-heading": "Carbon Pan 11\"",
+          "table-heading-b": {
+            "html": "",
+            "value": [
+              {
+                "_key": "VQiOQameZ6U8",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "t6saUeP0r7zJ",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
         },
         {
-          "_id": "dL0vMfyIGS",
-          "_key": "m3xgljifzc",
+          "_id": "RpS6EI8V-v",
+          "_key": "mqtq1z2dkm",
           "text": "Works on induction",
           "table-cell": {
             "html": "12 in",
             "value": [
               {
-                "_key": "lV1W9kVOEoJk",
+                "_key": "X9KG6AOajliz",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "LSbHjcB1eeBU",
+                    "_key": "V5vNN9vxzg0B",
                     "text": "12 in",
                     "_type": "span",
                     "marks": []
@@ -801,12 +1133,12 @@
             "html": "7.4 lb",
             "value": [
               {
-                "_key": "00QEg8FzttOV",
+                "_key": "pi7FOD8hZRLh",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "hv3pYJUcUCF2",
+                    "_key": "CpAIzSu2Nqw4",
                     "text": "7.4 lb",
                     "_type": "span",
                     "marks": []
@@ -821,12 +1153,12 @@
             "html": "Cast iron",
             "value": [
               {
-                "_key": "sgeDmZrgIWWj",
+                "_key": "dRfJMhIQ2MkG",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "QB2BwLEbdfIf",
+                    "_key": "pU1uEnw2osFE",
                     "text": "Cast iron",
                     "_type": "span",
                     "marks": []
@@ -841,12 +1173,12 @@
             "html": "$85",
             "value": [
               {
-                "_key": "wNz1VrLWiTWu",
+                "_key": "grUhNUao2eA6",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "TTrMMzyowozl",
+                    "_key": "gwdPWPBvQUIm",
                     "text": "$85",
                     "_type": "span",
                     "marks": []
@@ -857,7 +1189,207 @@
             ],
             "format": "portable-text-1"
           },
-          "table-heading": "Ridge Skillet 12\""
+          "table-cell-e": {
+            "html": "",
+            "value": [
+              {
+                "_key": "tCsEi84BeG0X",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "gcGOPeaghiLc",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-heading": "Ridge Skillet 12\"",
+          "table-heading-b": {
+            "html": "",
+            "value": [
+              {
+                "_key": "vsZwAIoGBrRm",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "0NXr1wsjyL19",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "KlClpWQP2H",
+          "_key": "m19p9puyzmmk",
+          "text": "",
+          "table-cell": {
+            "html": "16 in",
+            "value": [
+              {
+                "_key": "npVdlUFD0e49",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Ag5m1AVl3xeu",
+                    "text": "16 in",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-b": {
+            "html": "4.6 lb",
+            "value": [
+              {
+                "_key": "Z55CHAxW7qS7",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WJKh8XtOohUy",
+                    "text": "4.6 lb",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-c": {
+            "html": "Stainless steel",
+            "value": [
+              {
+                "_key": "ghMLqLgjP24O",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "fEScabQFDcL8",
+                    "text": "Stainless steel",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-d": {
+            "html": "<span class=\"specs__no\" data-astro-cid-i5e7wahi=\"\">Not for induction</span><sup data-astro-cid-i5e7wahi=\"\"><a href=\"#specs-fn-2\">2</a></sup>",
+            "value": [
+              {
+                "_key": "KTdrRkpqaXSj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ncGz2nEtXPCY",
+                    "text": "Not for induction",
+                    "_type": "span",
+                    "marks": [
+                      "smikAQbKrZPy"
+                    ]
+                  },
+                  {
+                    "_key": "eQBCxGW1oc0J",
+                    "text": "2",
+                    "_type": "span",
+                    "marks": [
+                      "HcykmVOxrJpJ",
+                      "jtFmC5URaggJ"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "smikAQbKrZPy",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-i5e7wahi": ""
+                    },
+                    "className": "specs__no"
+                  },
+                  {
+                    "_key": "jtFmC5URaggJ",
+                    "href": "#specs-fn-2",
+                    "_type": "link"
+                  },
+                  {
+                    "tag": "sup",
+                    "_key": "HcykmVOxrJpJ",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-i5e7wahi": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-e": {
+            "html": "$189",
+            "value": [
+              {
+                "_key": "OuGfz0LiwqMK",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "26cDbsSr2Dsl",
+                    "text": "$189",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-heading": "Cable Fold Grate",
+          "table-heading-b": {
+            "html": "",
+            "value": [
+              {
+                "_key": "CCwNnV99hQph",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "gZ4U1TNsxllp",
+                    "text": "",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
         }
       ]
     },
@@ -866,16 +1398,11 @@
       "arrow": true,
       "label": "Book a payroll demo"
     },
-    "roicalculator-number": 10,
-    "roicalculator-text-2": "USD",
-    "tablecomparison-text": "No lid",
     "datatablespecs-list-2": [
       "Our bestseller.",
       "Open fire and gas only."
     ],
     "datatablespecs-text-2": "(lb)",
-    "datatablespecs-text-3": "Works on induction",
-    "datatablespecs-text-4": "Works on induction",
     "roicalculator-heading": "See how many hours payroll gives back.",
     "roicalculator-price-2": 44.93,
     "roicalculator-tooltip": "Book a demo",
@@ -885,12 +1412,12 @@
       "html": "Weights from our own scale, heat-up times over one chimney of lump charcoal.",
       "value": [
         {
-          "_key": "unsRBT3qZInq",
+          "_key": "JtDkVCIzfq15",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "TNPcm0wztxk4",
+              "_key": "ts48UuCvsd9P",
               "text": "Weights from our own scale, heat-up times over one chimney of lump charcoal.",
               "_type": "span",
               "marks": []
@@ -904,24 +1431,188 @@
     "tablecomparison-items": {
       "repeatable": [
         {
-          "_id": "wDf4950Nee",
-          "_key": "m10dxnvgnhze",
-          "text": "No lid",
-          "button": {
-            "href": "/products/ridge-skillet-10",
-            "label": "Ridge Skillet 10\""
+          "_id": "WFWFqYxYxW",
+          "_key": "mn7yvojudgz",
+          "link": "",
+          "list": {
+            "repeatable": [
+              {
+                "_id": "VuYhPt7InA",
+                "_key": "m25y0ovwda9h",
+                "text": "No lid",
+                "button": {
+                  "href": "/products/ridge-skillet-10",
+                  "label": "Ridge Skillet 10\""
+                },
+                "table-cell": {
+                  "html": "2.4 kg",
+                  "value": [
+                    {
+                      "_key": "f3Q33xgfwX3c",
+                      "_type": "block",
+                      "style": "normal",
+                      "children": [
+                        {
+                          "_key": "AvzBOFofeJfX",
+                          "text": "2.4 kg",
+                          "_type": "span",
+                          "marks": []
+                        }
+                      ],
+                      "markDefs": []
+                    }
+                  ],
+                  "format": "portable-text-1"
+                },
+                "table-cell-b": 7,
+                "table-cell-c": 72,
+                "table-cell-d": {
+                  "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.7</p>",
+                  "value": [
+                    {
+                      "_key": "ORgLytt0NveN",
+                      "_type": "block",
+                      "style": "normal",
+                      "children": [
+                        {
+                          "_key": "9qfZlP21aBD2",
+                          "text": "★★★★★",
+                          "_type": "span",
+                          "marks": [
+                            "FifrrYiKzSch"
+                          ]
+                        },
+                        {
+                          "_key": "dRH6DDVhkDyq",
+                          "text": " 4.7",
+                          "_type": "span",
+                          "marks": []
+                        }
+                      ],
+                      "markDefs": [
+                        {
+                          "tag": "span",
+                          "_key": "FifrrYiKzSch",
+                          "_type": "styled",
+                          "attrs": {
+                            "data-astro-cid-dtl3u5uu": ""
+                          },
+                          "className": "tcomp__stars"
+                        }
+                      ]
+                    }
+                  ],
+                  "format": "portable-text-1"
+                }
+              },
+              {
+                "_id": "kIHWztkH4f",
+                "_key": "m2bjcn0lxea8",
+                "text": "Lid included",
+                "button": {
+                  "href": "/products/ember-dutch-oven",
+                  "label": "Ember Dutch Oven 5.5qt"
+                },
+                "table-cell": {
+                  "html": "6.2 kg<sup data-astro-cid-dtl3u5uu=\"\"><a href=\"#tcomp-fn-1\">1</a></sup>",
+                  "value": [
+                    {
+                      "_key": "XKPObQ8fp77T",
+                      "_type": "block",
+                      "style": "normal",
+                      "children": [
+                        {
+                          "_key": "PE3I5HDv99vj",
+                          "text": "6.2 kg",
+                          "_type": "span",
+                          "marks": []
+                        },
+                        {
+                          "_key": "i5PvTMWmZiRh",
+                          "text": "1",
+                          "_type": "span",
+                          "marks": [
+                            "J88ZZf9qsu9Z",
+                            "L5UzVfyjEGVJ"
+                          ]
+                        }
+                      ],
+                      "markDefs": [
+                        {
+                          "_key": "L5UzVfyjEGVJ",
+                          "href": "#tcomp-fn-1",
+                          "_type": "link"
+                        },
+                        {
+                          "tag": "sup",
+                          "_key": "J88ZZf9qsu9Z",
+                          "_type": "styled",
+                          "attrs": {
+                            "data-astro-cid-dtl3u5uu": ""
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "format": "portable-text-1"
+                },
+                "table-cell-b": 9,
+                "table-cell-c": 165,
+                "table-cell-d": {
+                  "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.9</p>",
+                  "value": [
+                    {
+                      "_key": "svGVTUGWVIle",
+                      "_type": "block",
+                      "style": "normal",
+                      "children": [
+                        {
+                          "_key": "0XbtmwsCkwWF",
+                          "text": "★★★★★",
+                          "_type": "span",
+                          "marks": [
+                            "TJI36UVfEgBd"
+                          ]
+                        },
+                        {
+                          "_key": "xGQtghhFRDqI",
+                          "text": " 4.9",
+                          "_type": "span",
+                          "marks": []
+                        }
+                      ],
+                      "markDefs": [
+                        {
+                          "tag": "span",
+                          "_key": "TJI36UVfEgBd",
+                          "_type": "styled",
+                          "attrs": {
+                            "data-astro-cid-dtl3u5uu": ""
+                          },
+                          "className": "tcomp__stars"
+                        }
+                      ]
+                    }
+                  ],
+                  "format": "portable-text-1"
+                }
+              }
+            ]
           },
-          "table-cell": {
-            "html": "2.4 kg",
+          "text": "No lid",
+          "link-href": "",
+          "table-cell": 1.5,
+          "table-cell-b": {
+            "html": "3 min",
             "value": [
               {
-                "_key": "3P6TspIAHO0y",
+                "_key": "Q4pkoSYx4BY2",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "i58d0aSfESjg",
-                    "text": "2.4 kg",
+                    "_key": "prU1uaC5pvp9",
+                    "text": "3 min",
                     "_type": "span",
                     "marks": []
                   }
@@ -931,27 +1622,26 @@
             ],
             "format": "portable-text-1"
           },
-          "table-cell-b": 7,
-          "table-cell-c": 72,
+          "table-cell-c": 75,
           "table-cell-d": {
-            "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.7</p>",
+            "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.6</p>",
             "value": [
               {
-                "_key": "IzKxKU1MOtqL",
+                "_key": "3USwDEDVEMDa",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "CgmhNcmRQzTQ",
+                    "_key": "MAUIO9wodXC9",
                     "text": "★★★★★",
                     "_type": "span",
                     "marks": [
-                      "k14z0dzPyhft"
+                      "FA8zoaUkDT0S"
                     ]
                   },
                   {
-                    "_key": "rj32VPPpxx0b",
-                    "text": " 4.7",
+                    "_key": "NJ2YdYInpI5X",
+                    "text": " 4.6",
                     "_type": "span",
                     "marks": []
                   }
@@ -959,7 +1649,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "k14z0dzPyhft",
+                    "_key": "FA8zoaUkDT0S",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-dtl3u5uu": ""
@@ -970,80 +1660,60 @@
               }
             ],
             "format": "portable-text-1"
-          }
+          },
+          "table-heading": "Pans",
+          "table-heading-b": "Carbon Steel Pan 10\""
         },
         {
-          "_id": "O718Y-0CJC",
-          "_key": "mohj90p51tf",
-          "text": "Lid included",
-          "button": {
-            "href": "/products/ember-dutch-oven",
-            "label": "Ember Dutch Oven 5.5qt"
+          "_id": "ALSsvLnM5H",
+          "_key": "msz52oqente",
+          "link": "Cable Fold Grill",
+          "list": {
+            "repeatable": []
           },
-          "table-cell": {
-            "html": "6.2 kg<a href=\"#tcomp-fn-1\"><sup data-astro-cid-dtl3u5uu=\"\">1</sup></a>",
+          "text": "No lid",
+          "link-href": "/products/cable-fold",
+          "table-cell": 1.1,
+          "table-cell-b": {
+            "html": "Heats with the fire",
             "value": [
               {
-                "_key": "polNoeLUg1bM",
+                "_key": "eF7kGETXR8VO",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "ajuBafrkUqUd",
-                    "text": "6.2 kg",
+                    "_key": "FlNJJoMPsSuc",
+                    "text": "Heats with the fire",
                     "_type": "span",
                     "marks": []
-                  },
-                  {
-                    "_key": "NPlTFIh3UCQM",
-                    "text": "1",
-                    "_type": "span",
-                    "marks": [
-                      "y2KzndwOy0dg",
-                      "lBH39j2WMGZ0"
-                    ]
                   }
                 ],
-                "markDefs": [
-                  {
-                    "_key": "lBH39j2WMGZ0",
-                    "href": "#tcomp-fn-1",
-                    "_type": "link"
-                  },
-                  {
-                    "tag": "sup",
-                    "_key": "y2KzndwOy0dg",
-                    "_type": "styled",
-                    "attrs": {
-                      "data-astro-cid-dtl3u5uu": ""
-                    }
-                  }
-                ]
+                "markDefs": []
               }
             ],
             "format": "portable-text-1"
           },
-          "table-cell-b": 9,
-          "table-cell-c": 165,
+          "table-cell-c": 89,
           "table-cell-d": {
-            "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.9</p>",
+            "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.8</p>",
             "value": [
               {
-                "_key": "m25vUDmtFd0z",
+                "_key": "bNRlHlRxVBUk",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "Q5IPKPOVbUAk",
+                    "_key": "P7dg38Sv47xl",
                     "text": "★★★★★",
                     "_type": "span",
                     "marks": [
-                      "eFmZCymI89Hb"
+                      "jbgpr6cQfO8c"
                     ]
                   },
                   {
-                    "_key": "nYfB33F64XB4",
-                    "text": " 4.9",
+                    "_key": "uzQAbPCNR6Pd",
+                    "text": " 4.8",
                     "_type": "span",
                     "marks": []
                   }
@@ -1051,7 +1721,7 @@
                 "markDefs": [
                   {
                     "tag": "span",
-                    "_key": "eFmZCymI89Hb",
+                    "_key": "jbgpr6cQfO8c",
                     "_type": "styled",
                     "attrs": {
                       "data-astro-cid-dtl3u5uu": ""
@@ -1062,28 +1732,24 @@
               }
             ],
             "format": "portable-text-1"
-          }
+          },
+          "table-heading": "Grates",
+          "table-heading-b": ""
         }
       ]
     },
     "datatablespecs-eyebrow": "Sizing",
     "datatablespecs-heading": "Find the skillet that fits your fire.",
-    "roicalculator-number-2": 2000,
-    "tablecomparison-button": {
-      "href": "/products/cable-fold",
-      "label": "Cable Fold Grill"
-    },
-    "tablecomparison-text-2": "No lid",
     "roicalculator-paragraph": {
       "html": "Hours back each year",
       "value": [
         {
-          "_key": "T7qLMZpg4x7n",
+          "_key": "4UpS6Bjups95",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "vJ0FXgFbzspd",
+              "_key": "5nllZduzcedl",
               "text": "Hours back each year",
               "_type": "span",
               "marks": []
@@ -1100,12 +1766,12 @@
       "html": "Weights are without the lid. Every piece ships pre-seasoned and carries the lifetime warranty.",
       "value": [
         {
-          "_key": "MigkyahGlPpO",
+          "_key": "JBfmwtIXEOXB",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "tLTCmxSF67B6",
+              "_key": "4tk5QfAkN94o",
               "text": "Weights are without the lid. Every piece ships pre-seasoned and carries the lifetime warranty.",
               "_type": "span",
               "marks": []
@@ -1123,38 +1789,16 @@
     "countdownlivecounter-link": "Get a launch reminder",
     "countdownlivecounter-text": "Fall drop",
     "datatablespecs-subheading": "Footnotes",
-    "datatablespecs-table-cell": {
-      "html": "8 in",
-      "value": [
-        {
-          "_key": "Db6co2HLlCL4",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "ccx31wl1bQrx",
-              "text": "8 in",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "productcompareslider-term": "Weight",
-    "productcompareslider-text": "Recommended",
     "roicalculator-paragraph-2": {
       "html": "112 hours",
       "value": [
         {
-          "_key": "VeWhBPXWsIyQ",
+          "_key": "gCjEn5RHlFbr",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "yfHOLHqn4Dqc",
+              "_key": "B5sA1cUOkzpM",
               "text": "112 hours",
               "_type": "span",
               "marks": []
@@ -1169,12 +1813,12 @@
       "html": "Saved each year",
       "value": [
         {
-          "_key": "8B5MrDrfD9by",
+          "_key": "GyE9rsT2Q5V4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "9Q3U5YErBxgw",
+              "_key": "Qa97OT9e1nHK",
               "text": "Saved each year",
               "_type": "span",
               "marks": []
@@ -1189,12 +1833,12 @@
       "html": "Saved per employee",
       "value": [
         {
-          "_key": "SV7QLhq3Jr7k",
+          "_key": "QsYi6ka2LKii",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "O4cJ4HoWkPQS",
+              "_key": "X8ao3JFVyA1G",
               "text": "Saved per employee",
               "_type": "span",
               "marks": []
@@ -1209,18 +1853,18 @@
       "html": "<p>We use a <strong>72% reduction</strong> in time per payroll run, the median across 1,240 Betterwork customers in 2025. Hourly cost should include benefits and overhead, usually 1.3× salary.</p>",
       "value": [
         {
-          "_key": "Kkssli0sV31q",
+          "_key": "BB9lpiuIr5jK",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "gM4KqH0lDwEE",
+              "_key": "XWyTX7Hua8QA",
               "text": "We use a ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "VSY6JsEKHbkV",
+              "_key": "MQYVX2GGu1zF",
               "text": "72% reduction",
               "_type": "span",
               "marks": [
@@ -1228,7 +1872,7 @@
               ]
             },
             {
-              "_key": "QqPPFadXxR5O",
+              "_key": "JQGwhCNZOD3C",
               "text": " in time per payroll run, the median across 1,240 Betterwork customers in 2025. Hourly cost should include benefits and overhead, usually 1.3× salary.",
               "_type": "span",
               "marks": []
@@ -1243,12 +1887,12 @@
       "html": "Estimates only. Your results depend on pay complexity, number of states and approval steps.",
       "value": [
         {
-          "_key": "h6XDKk6Oe8z4",
+          "_key": "xfHyyLJQCY7m",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "WrQQR2nRLgkK",
+              "_key": "CmzKM2YS3Adn",
               "text": "Estimates only. Your results depend on pay complexity, number of states and approval steps.",
               "_type": "span",
               "marks": []
@@ -1263,12 +1907,12 @@
       "html": "With the lid, which doubles as a skillet.",
       "value": [
         {
-          "_key": "9nIYoxZV1Ncb",
+          "_key": "8BeGIGkVrFQ7",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "CHJqz37fGNUf",
+              "_key": "sxb8am6a5Bxm",
               "text": "With the lid, which doubles as a skillet.",
               "_type": "span",
               "marks": []
@@ -1284,12 +1928,12 @@
       "html": "Our biggest Dutch oven, enamelled in Ash Grey. The first run is 600 pieces.",
       "value": [
         {
-          "_key": "Sfh41Ad2733o",
+          "_key": "FC1M8aa4uKCS",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "rMsrAo7dV4Cg",
+              "_key": "W03E5sDRTYgo",
               "text": "Our biggest Dutch oven, enamelled in Ash Grey. The first run is 600 pieces.",
               "_type": "span",
               "marks": []
@@ -1303,48 +1947,42 @@
     "countdownlivecounter-items": {
       "repeatable": [
         {
-          "_id": "_VMWWDhaf7",
-          "_key": "m183ovdga578",
+          "_id": "6XKxWK-m0L",
+          "_key": "m2fdo8mxchj5",
           "text": "days",
           "number": "00"
         },
         {
-          "_id": "yUf_BtrgDG",
-          "_key": "m1flhpn6xf80",
+          "_id": "P7n3yqD7VI",
+          "_key": "mpo1tuj5fsc",
           "text": "hrs",
           "number": "00"
         },
         {
-          "_id": "bmyPEruHhn",
-          "_key": "m2dzuezwsnen",
+          "_id": "l7XogP8HJd",
+          "_key": "m14y3wa1bdhe",
           "text": "min",
           "number": "00"
         },
         {
-          "_id": "vuctBcCEgz",
-          "_key": "mqitswdz7xh",
+          "_id": "4d4siEswbt",
+          "_key": "m2734lgyhjqj",
           "text": "sec",
           "number": "00"
         }
       ]
     },
     "countdownlivecounter-label": "Time until launch",
-    "productcompareslider-image": {
-      "id": "bf3d01b1-9f3d-4853-8bd9-c6824ad93db6",
-      "url": "https://cdn.bettercms.ai/media/bf3d01b1-9f3d-4853-8bd9-c6824ad93db6/600.jpg?v=1",
-      "name": "600.jpg",
-      "altText": "The Cable Fold Grill opened over a fire ring"
-    },
     "productcompareslider-intro": {
       "html": "Three pieces, three kinds of trip. Here&#x27;s how they stack up.",
       "value": [
         {
-          "_key": "LAqFedpVs4xj",
+          "_key": "zssOGn9fODK4",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "Pi7kJjuvuYRL",
+              "_key": "SEHRUrs7kCOA",
               "text": "Three pieces, three kinds of trip. Here's how they stack up.",
               "_type": "span",
               "marks": []
@@ -1358,450 +1996,132 @@
     "productcompareslider-items": {
       "repeatable": [
         {
-          "_id": "oyrLbrD_aB",
-          "_key": "mzj1vtua8y6",
-          "term": "Heat rating",
-          "definition": "Open fire, up to 900°F"
-        },
-        {
-          "_id": "Vl1j1E2Gwr",
-          "_key": "m2cynn4wktk6",
-          "term": "Induction",
-          "definition": "No"
-        },
-        {
-          "_id": "SQGpI5jN_E",
-          "_key": "mk4s7xth2gx",
-          "term": "Best for",
-          "definition": "Group trips, car camping"
-        },
-        {
-          "_id": "K6v4NwJdJk",
-          "_key": "m29kme80a9jb",
-          "term": "Warranty",
-          "definition": "Lifetime"
-        },
-        {
-          "_id": "Q6ioOHfFdH",
-          "_key": "m1gasmry3560",
-          "term": "Price",
-          "definition": "$89"
-        }
-      ]
-    },
-    "productcompareslider-label": "Product comparison, scroll sideways for more",
-    "safeembed-secondary-button": {
-      "href": "https://stackblitz.com/privacy-policy",
-      "label": "StackBlitz privacy policy"
-    },
-    "tablecomparison-table-cell": 1.5,
-    "countdownlivecounter-button": {
-      "href": "/products/ember-dutch-oven-7qt",
-      "arrow": true,
-      "label": "Shop the Ember 7qt"
-    },
-    "countdownlivecounter-number": 2417,
-    "datatablespecs-button-label": "Diameter",
-    "datatablespecs-table-cell-2": {
-      "html": "3.9 lb",
-      "value": [
-        {
-          "_key": "RRDJvN7PJ0ji",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "1eg01BUbc3MH",
-              "text": "3.9 lb",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-3": {
-      "html": "Cast iron",
-      "value": [
-        {
-          "_key": "M4h1wTikjNVf",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "IcDHTqwBx4Ke",
-              "text": "Cast iron",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-4": {
-      "html": "$55",
-      "value": [
-        {
-          "_key": "afq8vCznI71x",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "Wb32K68hxZME",
-              "text": "$55",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-5": {
-      "html": "10 in",
-      "value": [
-        {
-          "_key": "c194K79mK8cM",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "beK9a6jiKU83",
-              "text": "10 in",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-6": {
-      "html": "5.2 lb",
-      "value": [
-        {
-          "_key": "GsZnimJxKaVJ",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "2P1Fm2r645D2",
-              "text": "5.2 lb",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-7": {
-      "html": "Cast iron",
-      "value": [
-        {
-          "_key": "YwP8w31LG15u",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "Mr2ZbTswbH9k",
-              "text": "Cast iron",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-8": {
-      "html": "<p>$65<sup data-astro-cid-i5e7wahi=\"\"><a href=\"#specs-fn-1\">1</a></sup></p>",
-      "value": [
-        {
-          "_key": "LgVdMkfLmLKl",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "3BhLDRnARjfM",
-              "text": "$65",
-              "_type": "span",
-              "marks": []
-            },
-            {
-              "_key": "1iZZV98kCTHW",
-              "text": "1",
-              "_type": "span",
-              "marks": [
-                "3pWrsv96SELq",
-                "ye4W1QKaEhGX"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "_key": "ye4W1QKaEhGX",
-              "href": "#specs-fn-1",
-              "_type": "link"
-            },
-            {
-              "tag": "sup",
-              "_key": "3pWrsv96SELq",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-i5e7wahi": ""
-              }
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-9": {
-      "html": "16 in",
-      "value": [
-        {
-          "_key": "bRxkSZvUO81e",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "5AuO7NN6U7k7",
-              "text": "16 in",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "productcompareslider-button": {
-      "label": "Add to cart",
-      "action": "code"
-    },
-    "productcompareslider-term-2": {
-      "html": "<abbr title=\"Measured folded or nested, without the sleeve.\" data-astro-cid-xdapcypr=\"\">Packed</abbr>",
-      "value": [
-        {
-          "_key": "uTBCGcsTocyk",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "TidYzC13oH0R",
-              "text": "Packed",
-              "_type": "span",
-              "marks": [
-                "FvpMh3Bn0vs8"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "abbr",
-              "_key": "FvpMh3Bn0vs8",
-              "_type": "styled",
-              "attrs": {
-                "title": "Measured folded or nested, without the sleeve.",
-                "data-astro-cid-xdapcypr": ""
-              }
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "tablecomparison-paragraph-2": {
-      "html": "Weights on a kitchen scale; heat-up over one full chimney of lump charcoal, 2025 season.",
-      "value": [
-        {
-          "_key": "0bdnT8AC5PV2",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "YX76GOjitN2a",
-              "text": "Weights on a kitchen scale; heat-up over one full chimney of lump charcoal, 2025 season.",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "countdownlivecounter-eyebrow": "Fall drop",
-    "countdownlivecounter-heading": "The Ember 7qt lands Friday.",
-    "datatablespecs-table-cell-10": {
-      "html": "4.6 lb",
-      "value": [
-        {
-          "_key": "U82iIrEQzMcr",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "V9EMt9pWWlpz",
-              "text": "4.6 lb",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-11": {
-      "html": "Stainless steel",
-      "value": [
-        {
-          "_key": "CG34ZgE1mh9R",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "P32SHCrSIHFu",
-              "text": "Stainless steel",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-12": {
-      "html": "<p><span class=\"specs__no\" data-astro-cid-i5e7wahi=\"\">Not for induction</span><sup data-astro-cid-i5e7wahi=\"\"><a href=\"#specs-fn-2\">2</a></sup></p>",
-      "value": [
-        {
-          "_key": "waQBpyIIlv49",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "ImVJWlu3wAFE",
-              "text": "Not for induction",
-              "_type": "span",
-              "marks": [
-                "tDW8FmeNBl3K"
-              ]
-            },
-            {
-              "_key": "QM4Oq9ssrdpb",
-              "text": "2",
-              "_type": "span",
-              "marks": [
-                "JJgTFJA3xC8Z",
-                "r1ux43Aznz6z"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "tDW8FmeNBl3K",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-i5e7wahi": ""
-              },
-              "className": "specs__no"
-            },
-            {
-              "_key": "r1ux43Aznz6z",
-              "href": "#specs-fn-2",
-              "_type": "link"
-            },
-            {
-              "tag": "sup",
-              "_key": "JJgTFJA3xC8Z",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-i5e7wahi": ""
-              }
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-cell-13": {
-      "html": "$189",
-      "value": [
-        {
-          "_key": "pcdXpqLQXs2Z",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "T4VjAv9wdcud",
-              "text": "$189",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": []
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-heading": "Model",
-    "productcompareslider-heading": "Which one comes camping?",
-    "productcompareslider-items-2": {
-      "repeatable": [
-        {
-          "_id": "mBta_VItqs",
-          "_key": "m25sjbrpbc3k",
+          "_id": "JTO7Dyd6D8",
+          "_key": "m1hh3e8sy208",
           "list": {
             "repeatable": [
               {
-                "_id": "7VjIUIsCB0",
-                "_key": "m28fdzoas7la",
+                "_id": "RInUdsZYbL",
+                "_key": "m1wpdaewi1cx",
                 "term": "Heat rating",
-                "definition": "Coals, fire and oven, up to 700°F"
+                "definition": "Open fire, up to 900°F"
               },
               {
-                "_id": "cf7uR0RESq",
-                "_key": "m112dfsdr0h5",
+                "_id": "uaHNQwI1SY",
+                "_key": "m12bb49lw0iz",
                 "term": "Induction",
-                "definition": "Yes"
+                "definition": "No"
               },
               {
-                "_id": "OMJiP8QPGU",
-                "_key": "m1w0tsthpqo1",
+                "_id": "-wYgLZzkCs",
+                "_key": "m297m1ebaoju",
                 "term": "Best for",
-                "definition": "Stews, bread, base camp"
+                "definition": "Group trips, car camping"
               },
               {
-                "_id": "t19ZxfnChA",
-                "_key": "m1nfvxfjw3fa",
+                "_id": "xfXu6-fUIv",
+                "_key": "mvc6u9gx0an",
                 "term": "Warranty",
                 "definition": "Lifetime"
               },
               {
-                "_id": "9Py1zDTMAf",
-                "_key": "m1lcdxvavxac",
+                "_id": "4Fiqp3B51l",
+                "_key": "m1r8r2mjooyr",
+                "term": "Price",
+                "definition": "$89"
+              }
+            ]
+          },
+          "term": "Weight",
+          "text": "Recommended",
+          "image": {
+            "id": "e6be291a-d4f8-4fab-b31f-79419b2ab5fa",
+            "url": "https://cdn.bettercms.ai/media/e6be291a-d4f8-4fab-b31f-79419b2ab5fa/600.jpg?v=1",
+            "name": "600.jpg",
+            "altText": "The Cable Fold Grill opened over a fire ring"
+          },
+          "button": {
+            "href": "/products/cable-fold",
+            "label": "Cable Fold Grill"
+          },
+          "term-b": {
+            "html": "<abbr title=\"Measured folded or nested, without the sleeve.\" data-astro-cid-xdapcypr=\"\">Packed</abbr>",
+            "value": [
+              {
+                "_key": "M0M0T0Mt65YT",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WrU6nqp850qZ",
+                    "text": "Packed",
+                    "_type": "span",
+                    "marks": [
+                      "rDgnmk78vGV4"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "abbr",
+                    "_key": "rDgnmk78vGV4",
+                    "_type": "styled",
+                    "attrs": {
+                      "title": "Measured folded or nested, without the sleeve.",
+                      "data-astro-cid-xdapcypr": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "definition": 1.1,
+          "button-label": "Add to cart",
+          "definition-b": "40 × 40 × 2 cm"
+        },
+        {
+          "_id": "TSghCKf9w3",
+          "_key": "mokfhxrhrp6",
+          "list": {
+            "repeatable": [
+              {
+                "_id": "Q8zv8pnY6f",
+                "_key": "mvtvrpayaqi",
+                "term": "Heat rating",
+                "definition": "Coals, fire and oven, up to 700°F"
+              },
+              {
+                "_id": "SQXZ6z3-_-",
+                "_key": "mi7gy34wl4y",
+                "term": "Induction",
+                "definition": "Yes"
+              },
+              {
+                "_id": "xTeh-9PY4U",
+                "_key": "m21i19zy2zdl",
+                "term": "Best for",
+                "definition": "Stews, bread, base camp"
+              },
+              {
+                "_id": "po-pMzcJSM",
+                "_key": "m17ugai8nrh8",
+                "term": "Warranty",
+                "definition": "Lifetime"
+              },
+              {
+                "_id": "TWJJbBWoIT",
+                "_key": "m1rfljzj71t9",
                 "term": "Price",
                 "definition": "$165"
               }
             ]
           },
           "term": "Weight",
+          "text": "",
           "image": {
-            "id": "4e5c2f8c-e103-4ddd-95de-2c6295188b48",
-            "url": "https://cdn.bettercms.ai/media/4e5c2f8c-e103-4ddd-95de-2c6295188b48/600.jpg?v=1",
+            "id": "bbfaae02-ee72-483f-96f8-d108cb92c2d7",
+            "url": "https://cdn.bettercms.ai/media/bbfaae02-ee72-483f-96f8-d108cb92c2d7/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "The Ember Dutch Oven on a bed of coals"
           },
@@ -1813,23 +2133,23 @@
             "html": "<abbr title=\"Measured folded or nested, without the sleeve.\" data-astro-cid-xdapcypr=\"\">Packed</abbr>",
             "value": [
               {
-                "_key": "03bcLDyWuqrS",
+                "_key": "cm2bKySqUJdI",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "QwXi7Hwro8UY",
+                    "_key": "MS1YvyXgBjt4",
                     "text": "Packed",
                     "_type": "span",
                     "marks": [
-                      "QobPIohnXblF"
+                      "latumphVA6KX"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "abbr",
-                    "_key": "QobPIohnXblF",
+                    "_key": "latumphVA6KX",
                     "_type": "styled",
                     "attrs": {
                       "title": "Measured folded or nested, without the sleeve.",
@@ -1846,46 +2166,47 @@
           "definition-b": "32 × 28 × 17 cm"
         },
         {
-          "_id": "3Gz0sAdT67",
-          "_key": "mjsky4dkuum",
+          "_id": "rSaKS8ZRES",
+          "_key": "mfa06cw3f8y",
           "list": {
             "repeatable": [
               {
-                "_id": "RHzByvVBUW",
-                "_key": "m2emu2v522fp",
+                "_id": "6hmWTK7LnJ",
+                "_key": "m1jq9ev6knqo",
                 "term": "Heat rating",
                 "definition": "Stove, oven and fire, up to 650°F"
               },
               {
-                "_id": "c6UaP28VXL",
-                "_key": "mzekd1vaf12",
+                "_id": "8JzTiWx0Hj",
+                "_key": "m19o8wo2oda4",
                 "term": "Induction",
                 "definition": "Yes"
               },
               {
-                "_id": "il6vbIuHUl",
-                "_key": "mi62n9iy2r2",
+                "_id": "TEuK7hI5AF",
+                "_key": "m1x1war0oxo5",
                 "term": "Best for",
                 "definition": "Everyday, stove to fire"
               },
               {
-                "_id": "HhMP_Yv_Vn",
-                "_key": "minzgil5ws0",
+                "_id": "DKw6h_cOtf",
+                "_key": "mthhrb1fgxf",
                 "term": "Warranty",
                 "definition": "Lifetime"
               },
               {
-                "_id": "Msr5PqMNwt",
-                "_key": "m1ig56sun6vg",
+                "_id": "mMbpjOsFPq",
+                "_key": "m2fmb1lltcnb",
                 "term": "Price",
                 "definition": "$72"
               }
             ]
           },
           "term": "Weight",
+          "text": "",
           "image": {
-            "id": "7a1eef33-4003-4ca6-90cd-cbeeea5dac77",
-            "url": "https://cdn.bettercms.ai/media/7a1eef33-4003-4ca6-90cd-cbeeea5dac77/600.jpg?v=1",
+            "id": "cd64d634-27be-4627-b53d-2e692a0c1e97",
+            "url": "https://cdn.bettercms.ai/media/cd64d634-27be-4627-b53d-2e692a0c1e97/600.jpg?v=1",
             "name": "600.jpg",
             "altText": "The Ridge Skillet with a seared steak"
           },
@@ -1897,23 +2218,23 @@
             "html": "<abbr title=\"Measured folded or nested, without the sleeve.\" data-astro-cid-xdapcypr=\"\">Packed</abbr>",
             "value": [
               {
-                "_key": "Y1yH4eorOBLF",
+                "_key": "D5dUJKs9OO5e",
                 "_type": "block",
                 "style": "normal",
                 "children": [
                   {
-                    "_key": "g1j5dO9np5bJ",
+                    "_key": "iKlCOT9DORJj",
                     "text": "Packed",
                     "_type": "span",
                     "marks": [
-                      "nVgYJwtWI2JR"
+                      "DsYt57I98LEf"
                     ]
                   }
                 ],
                 "markDefs": [
                   {
                     "tag": "abbr",
-                    "_key": "nVgYJwtWI2JR",
+                    "_key": "DsYt57I98LEf",
                     "_type": "styled",
                     "attrs": {
                       "title": "Measured folded or nested, without the sleeve.",
@@ -1931,58 +2252,29 @@
         }
       ]
     },
-    "tablecomparison-table-cell-2": 3,
-    "tablecomparison-table-cell-3": 75,
-    "tablecomparison-table-cell-4": {
-      "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.6</p>",
-      "value": [
-        {
-          "_key": "Vn4sWoRyz7Eq",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "RKjdeFFmoT1r",
-              "text": "★★★★★",
-              "_type": "span",
-              "marks": [
-                "XCjYVYGhyzRq"
-              ]
-            },
-            {
-              "_key": "xphF1PYcjofo",
-              "text": " 4.6",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "XCjYVYGhyzRq",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-dtl3u5uu": ""
-              },
-              "className": "tcomp__stars"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
+    "productcompareslider-label": "Product comparison, scroll sideways for more",
+    "safeembed-secondary-button": {
+      "href": "https://stackblitz.com/privacy-policy",
+      "label": "StackBlitz privacy policy"
     },
-    "tablecomparison-table-cell-5": 1.1,
-    "tablecomparison-table-cell-6": {
-      "html": "Heats with the fire",
+    "countdownlivecounter-button": {
+      "href": "/products/ember-dutch-oven-7qt",
+      "arrow": true,
+      "label": "Shop the Ember 7qt"
+    },
+    "countdownlivecounter-number": 2417,
+    "datatablespecs-button-label": "Diameter",
+    "tablecomparison-paragraph-2": {
+      "html": "Weights on a kitchen scale; heat-up over one full chimney of lump charcoal, 2025 season.",
       "value": [
         {
-          "_key": "8bO5giVBHd0j",
+          "_key": "NR5qEsdvbBeG",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "t9fWOw248cpd",
-              "text": "Heats with the fire",
+              "_key": "XPEnQiL5EGlv",
+              "text": "Weights on a kitchen scale; heat-up over one full chimney of lump charcoal, 2025 season.",
               "_type": "span",
               "marks": []
             }
@@ -1992,45 +2284,10 @@
       ],
       "format": "portable-text-1"
     },
-    "tablecomparison-table-cell-7": 89,
-    "tablecomparison-table-cell-8": {
-      "html": "<p><span class=\"tcomp__stars\" data-astro-cid-dtl3u5uu=\"\">★★★★★</span> 4.8</p>",
-      "value": [
-        {
-          "_key": "Izv7yRiHniqZ",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "xWlhNPiVIoCj",
-              "text": "★★★★★",
-              "_type": "span",
-              "marks": [
-                "gDxmpz3Y4s6U"
-              ]
-            },
-            {
-              "_key": "NhSTRoiSQg4P",
-              "text": " 4.8",
-              "_type": "span",
-              "marks": []
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "gDxmpz3Y4s6U",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-dtl3u5uu": ""
-              },
-              "className": "tcomp__stars"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
+    "countdownlivecounter-eyebrow": "Fall drop",
+    "countdownlivecounter-heading": "The Ember 7qt lands Friday.",
+    "datatablespecs-table-heading": "Model",
+    "productcompareslider-heading": "Which one comes camping?",
     "datatablespecs-button-label-2": "Weight",
     "datatablespecs-button-label-3": "Material",
     "datatablespecs-button-label-4": "Price",
@@ -2040,12 +2297,12 @@
       "html": "Friday 16 October, 9:00am Pacific",
       "value": [
         {
-          "_key": "pZkDVMggQHR7",
+          "_key": "qclmbEJDiWck",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "KQKkghvK80Sk",
+              "_key": "5g3zkRmRkF60",
               "text": "Friday 16 October, 9:00am Pacific",
               "_type": "span",
               "marks": []
@@ -2057,46 +2314,6 @@
       "format": "portable-text-1"
     },
     "datatablespecs-table-heading-2": "Induction",
-    "datatablespecs-table-heading-3": "Ridge Skillet 8\"",
-    "datatablespecs-table-heading-4": {
-      "html": "Ridge Skillet 10&quot; <span class=\"badge\" data-astro-cid-i5e7wahi=\"\">Bestseller</span>",
-      "value": [
-        {
-          "_key": "dW8v8jSRM9wN",
-          "_type": "block",
-          "style": "normal",
-          "children": [
-            {
-              "_key": "wY8MHMxLaw4d",
-              "text": "Ridge Skillet 10\" ",
-              "_type": "span",
-              "marks": []
-            },
-            {
-              "_key": "slDT5DgzVes9",
-              "text": "Bestseller",
-              "_type": "span",
-              "marks": [
-                "oc2KDobtOj4W"
-              ]
-            }
-          ],
-          "markDefs": [
-            {
-              "tag": "span",
-              "_key": "oc2KDobtOj4W",
-              "_type": "styled",
-              "attrs": {
-                "data-astro-cid-i5e7wahi": ""
-              },
-              "className": "badge"
-            }
-          ]
-        }
-      ],
-      "format": "portable-text-1"
-    },
-    "datatablespecs-table-heading-5": "Cable Fold Grate",
     "countdownlivecounter-subheading": "The Ember 7qt is here.",
     "datatablespecs-counter-target-2": 3.9,
     "datatablespecs-counter-target-3": 55,
@@ -2106,34 +2323,33 @@
     "datatablespecs-counter-target-7": 11,
     "datatablespecs-counter-target-8": 3.1,
     "datatablespecs-counter-target-9": 79,
-    "productcompareslider-definition": 1.1,
     "tablecomparison-table-heading-2": {
       "html": "Weight <span class=\"tcomp__unit\" data-astro-cid-dtl3u5uu=\"\">(kg)</span>",
       "value": [
         {
-          "_key": "38QsDgslcwHw",
+          "_key": "qT0kEATC4H88",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "nK8FLPETeidt",
+              "_key": "Tcp1RAg5e2mP",
               "text": "Weight ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "xOcUZrLxAIr6",
+              "_key": "OpJGhQtBZiRw",
               "text": "(kg)",
               "_type": "span",
               "marks": [
-                "fTzdqnCfhujv"
+                "FOzK4AIvv4WK"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "span",
-              "_key": "fTzdqnCfhujv",
+              "_key": "FOzK4AIvv4WK",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-dtl3u5uu": ""
@@ -2149,37 +2365,37 @@
       "html": "<abbr title=\"Time to 200 °C over a full chimney of lump charcoal\" data-astro-cid-dtl3u5uu=\"\">Heats in</abbr> <span class=\"tcomp__unit\" data-astro-cid-dtl3u5uu=\"\">(min)</span>",
       "value": [
         {
-          "_key": "maaAS35f9Pqb",
+          "_key": "ukyZanXbp8cC",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "ocky80VCGfSq",
+              "_key": "iGGHycjswfDw",
               "text": "Heats in",
               "_type": "span",
               "marks": [
-                "FbiHr1YcdIRN"
+                "gK8RHLGdqS5p"
               ]
             },
             {
-              "_key": "OGR0URBeEFd3",
+              "_key": "CxbUH2N6Lptb",
               "text": " ",
               "_type": "span",
               "marks": []
             },
             {
-              "_key": "yd5oQzVYcA36",
+              "_key": "LNGhtVVNwiCc",
               "text": "(min)",
               "_type": "span",
               "marks": [
-                "ewqM674RCjWN"
+                "WOsogYnY6TBN"
               ]
             }
           ],
           "markDefs": [
             {
               "tag": "abbr",
-              "_key": "FbiHr1YcdIRN",
+              "_key": "gK8RHLGdqS5p",
               "_type": "styled",
               "attrs": {
                 "title": "Time to 200 °C over a full chimney of lump charcoal",
@@ -2188,7 +2404,7 @@
             },
             {
               "tag": "span",
-              "_key": "ewqM674RCjWN",
+              "_key": "WOsogYnY6TBN",
               "_type": "styled",
               "attrs": {
                 "data-astro-cid-dtl3u5uu": ""
@@ -2203,19 +2419,16 @@
     "tablecomparison-table-heading-4": "Lid",
     "tablecomparison-table-heading-5": "Price",
     "tablecomparison-table-heading-6": "Rating",
-    "tablecomparison-table-heading-7": "Pans",
-    "tablecomparison-table-heading-8": "Carbon Steel Pan 10\"",
-    "tablecomparison-table-heading-9": "Grates",
     "countdownlivecounter-paragraph-2": {
       "html": "Our biggest Dutch oven, enamelled in Ash Grey. The first run is 600 pieces.",
       "value": [
         {
-          "_key": "q8I3sm5jPROr",
+          "_key": "uAS4GDU4QzcQ",
           "_type": "block",
           "style": "normal",
           "children": [
             {
-              "_key": "QpX1FSxhY6hl",
+              "_key": "Yz65jIeCYmFm",
               "text": "Our biggest Dutch oven, enamelled in Ash Grey. The first run is 600 pieces.",
               "_type": "span",
               "marks": []
@@ -2232,7 +2445,6 @@
     "datatablespecs-counter-target-12": 85,
     "datatablespecs-counter-target-13": 16,
     "datatablespecs-counter-target-14": 4.6,
-    "datatablespecs-counter-target-15": 189,
-    "productcompareslider-definition-2": "40 × 40 × 2 cm"
+    "datatablespecs-counter-target-15": 189
   }
 }
