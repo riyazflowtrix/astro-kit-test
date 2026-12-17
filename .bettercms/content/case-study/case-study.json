@@ -1,0 +1,456 @@
+{
+  "id": "b9ee0367-7624-4ad8-aec6-90d1660bfc66",
+  "model": "case-study",
+  "slug": "case-study",
+  "locale": null,
+  "data": {
+    "casestudy-link": {
+      "html": "<p>Book a demo →</p>",
+      "value": [
+        {
+          "_key": "XkrUwHLGj4eD",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "XfFJ1WBosSE6",
+              "text": "Book a demo →",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-term": "Customer",
+    "casestudy-text": {
+      "html": "<strong>Dana Whitfield</strong><br/>Controller, Northbeam",
+      "value": [
+        {
+          "_key": "CXeU6UB8gYo8",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "4ltizD1UwMY9",
+              "text": "Dana Whitfield",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "n79FBLG8EeAu",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "bK0bQ9NXnyvU",
+              "text": "Controller, Northbeam",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-image": {
+      "id": "922eac07-bbe7-4964-9792-afd2f36aae93",
+      "url": "https://cdn.bettercms.ai/media/922eac07-bbe7-4964-9792-afd2f36aae93/160.jpg?v=1",
+      "name": "160.jpg",
+      "altText": "Northbeam"
+    },
+    "casestudy-intro": {
+      "html": "Northbeam&#x27;s four-person finance team cut month-end close from 11 days to 3 while revenue doubled — without adding headcount.",
+      "value": [
+        {
+          "_key": "pm5HeAog8TEr",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "RH0kW2Momqok",
+              "text": "Northbeam's four-person finance team cut month-end close from 11 days to 3 while revenue doubled — without adding headcount.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-items": {
+      "repeatable": [
+        {
+          "_id": "7OY2bIM5_u",
+          "_key": "m1aggedgg6j0",
+          "term": "Industry",
+          "definition": "SaaS"
+        },
+        {
+          "_id": "b9qS1ICWd1",
+          "_key": "m79hhcp7hhn",
+          "term": "Company size",
+          "definition": "201–1,000 employees"
+        },
+        {
+          "_id": "mkWwofwPlI",
+          "_key": "m12ubs3tq0w7",
+          "term": "Region",
+          "definition": "North America"
+        },
+        {
+          "_id": "ytmZWYrJEP",
+          "_key": "mz77dfmrvbc",
+          "term": "Products used",
+          "definition": "Close, Reconcile"
+        }
+      ]
+    },
+    "casestudy-button": {
+      "href": "/demo",
+      "label": "Book a demo"
+    },
+    "casestudy-eyebrow": "Customer story",
+    "casestudy-image-2": {
+      "id": "482a1a2d-a4b4-49bc-8b0f-7efb621b7f05",
+      "url": "https://cdn.bettercms.ai/media/482a1a2d-a4b4-49bc-8b0f-7efb621b7f05/1000.jpg?v=1",
+      "name": "1000.jpg",
+      "altText": "Northbeam's finance team at a whiteboard covered in a close calendar"
+    },
+    "casestudy-image-3": {
+      "id": "651b1ebe-3022-47ee-acc5-308c694d2e12",
+      "url": "https://cdn.bettercms.ai/media/651b1ebe-3022-47ee-acc5-308c694d2e12/400.jpg?v=1",
+      "name": "400.jpg",
+      "altText": "Portrait of Dana Whitfield"
+    },
+    "casestudy-button-2": {
+      "href": "https://ledgerline.com/media/customers/northbeam-one-pager.pdf",
+      "label": "Download the one-pager (PDF, 612 KB)"
+    },
+    "casestudy-button-3": {
+      "href": "https://www.northbeam.io",
+      "label": "Northbeam"
+    },
+    "casestudy-headline": "How Northbeam closes its books in 3 days",
+    "casestudy-list-item": {
+      "html": "<p><strong data-astro-cid-cff2mefi=\"\">3 days</strong><span class=\"m-label\" data-astro-cid-cff2mefi=\"\">Month-end close</span><span class=\"m-context\" data-astro-cid-cff2mefi=\"\">down from 11</span></p>",
+      "value": [
+        {
+          "_key": "F7DjrKsjDlD0",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "LBfvKsjbWurR",
+              "text": "3 days",
+              "_type": "span",
+              "marks": [
+                "kFMxEaiB6iaq"
+              ]
+            },
+            {
+              "_key": "dGsxZfTWofeA",
+              "text": "Month-end close",
+              "_type": "span",
+              "marks": [
+                "pOtUD0SdrBgl"
+              ]
+            },
+            {
+              "_key": "Olg26Tud147r",
+              "text": "down from 11",
+              "_type": "span",
+              "marks": [
+                "92gURAJXqTnL"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "kFMxEaiB6iaq",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              }
+            },
+            {
+              "tag": "span",
+              "_key": "pOtUD0SdrBgl",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              },
+              "className": "m-label"
+            },
+            {
+              "tag": "span",
+              "_key": "92gURAJXqTnL",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              },
+              "className": "m-context"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-paragraph": {
+      "html": "<p>Northbeam sells to 6,000 Shopify brands across three currencies. Its finance team reconciled Stripe payouts against bank lines in spreadsheets — <strong>11 days</strong> every month, and growing.</p>",
+      "value": [
+        {
+          "_key": "Y5RRasopxJAD",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ZuTQx3cdXWEd",
+              "text": "Northbeam sells to 6,000 Shopify brands across three currencies. Its finance team reconciled Stripe payouts against bank lines in spreadsheets — ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "t8WmKuoMHCKp",
+              "text": "11 days",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_key": "Kwi7lYb7HiO3",
+              "text": " every month, and growing.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-subheading": "The challenge",
+    "casestudy-aside-label": "About Northbeam",
+    "casestudy-list-item-2": {
+      "html": "<p><strong data-astro-cid-cff2mefi=\"\">92%</strong><span class=\"m-label\" data-astro-cid-cff2mefi=\"\">Transactions auto-matched</span><span class=\"m-context\" data-astro-cid-cff2mefi=\"\">up from 40%</span></p>",
+      "value": [
+        {
+          "_key": "8H2W2aF5Omj5",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Ixa60ffyIiy4",
+              "text": "92%",
+              "_type": "span",
+              "marks": [
+                "75NZKMCqiauZ"
+              ]
+            },
+            {
+              "_key": "XKvLEToxaotF",
+              "text": "Transactions auto-matched",
+              "_type": "span",
+              "marks": [
+                "om8XbxPHT4PY"
+              ]
+            },
+            {
+              "_key": "710fbAoUdDkC",
+              "text": "up from 40%",
+              "_type": "span",
+              "marks": [
+                "5PeZ6bOR1PCi"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "75NZKMCqiauZ",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              }
+            },
+            {
+              "tag": "span",
+              "_key": "om8XbxPHT4PY",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              },
+              "className": "m-label"
+            },
+            {
+              "tag": "span",
+              "_key": "5PeZ6bOR1PCi",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              },
+              "className": "m-context"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-list-item-3": {
+      "html": "<p><strong data-astro-cid-cff2mefi=\"\">0</strong><span class=\"m-label\" data-astro-cid-cff2mefi=\"\">New finance hires</span><span class=\"m-context\" data-astro-cid-cff2mefi=\"\">while revenue doubled</span></p>",
+      "value": [
+        {
+          "_key": "UDXgfofuxus1",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "vChoNnPH3GGm",
+              "text": "0",
+              "_type": "span",
+              "marks": [
+                "Cwm8PbbmmaM9"
+              ]
+            },
+            {
+              "_key": "FTFHDGxC0c46",
+              "text": "New finance hires",
+              "_type": "span",
+              "marks": [
+                "lihiLz8iGZ8u"
+              ]
+            },
+            {
+              "_key": "foz3Dq1jse2m",
+              "text": "while revenue doubled",
+              "_type": "span",
+              "marks": [
+                "7DEDzRJJhhd4"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "strong",
+              "_key": "Cwm8PbbmmaM9",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              }
+            },
+            {
+              "tag": "span",
+              "_key": "lihiLz8iGZ8u",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              },
+              "className": "m-label"
+            },
+            {
+              "tag": "span",
+              "_key": "7DEDzRJJhhd4",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-cff2mefi": ""
+              },
+              "className": "m-context"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-paragraph-2": {
+      "html": "Ledgerline connected Stripe, two banks and NetSuite in an afternoon. Bank rules matched payouts automatically, and the multi-entity checklist replaced a 140-row spreadsheet.",
+      "value": [
+        {
+          "_key": "qGezYBZ72QqC",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PGoylzxjKy8o",
+              "text": "Ledgerline connected Stripe, two banks and NetSuite in an afternoon. Bank rules matched payouts automatically, and the multi-entity checklist replaced a 140-row spreadsheet.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-paragraph-3": {
+      "html": "“We closed March in three days and nobody stayed late. I didn&#x27;t think that was possible at our volume.”",
+      "value": [
+        {
+          "_key": "hq9mVgH1upak",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "agwHWUw9MmKo",
+              "text": "“We closed March in three days and nobody stayed late. I didn't think that was possible at our volume.”",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-paragraph-4": {
+      "html": "Close now takes three days. The controller spends the rest of the month on forecasting instead of matching, and auditors pull evidence straight from the close report.",
+      "value": [
+        {
+          "_key": "SRsNVGdai19Q",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ygn6NNkGjUS9",
+              "text": "Close now takes three days. The controller spends the rest of the month on forecasting instead of matching, and auditors pull evidence straight from the close report.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-paragraph-5": {
+      "html": "See what Ledgerline would do for your close.",
+      "value": [
+        {
+          "_key": "lGywPjPesllK",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "AkkOSK6RJheX",
+              "text": "See what Ledgerline would do for your close.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "casestudy-subheading-2": "The solution",
+    "casestudy-subheading-3": "The results"
+  }
+}

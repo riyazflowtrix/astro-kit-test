@@ -1,0 +1,2115 @@
+{
+  "id": "f027da37-60be-423a-9e4c-88e645fb9a01",
+  "model": "events-places",
+  "slug": "events-places",
+  "locale": null,
+  "data": {
+    "faq-image": {
+      "id": "1a76366a-efff-4a9a-a6cd-47e51e44f3ec",
+      "url": "https://cdn.bettercms.ai/media/1a76366a-efff-4a9a-a6cd-47e51e44f3ec/800.jpg?v=1",
+      "name": "800.jpg",
+      "altText": "The Caldera Foundry Store: skillets on a long timber wall, the foundry visible through glass"
+    },
+    "faq-intro": {
+      "html": "Pick up a pan, get yours re-seasoned, or book a fire-cooking class.",
+      "value": [
+        {
+          "_key": "1OY20XqobIiS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "lsH2pH3sFUfD",
+              "text": "Pick up a pan, get yours re-seasoned, or book a fire-cooking class.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-items": {
+      "repeatable": [
+        {
+          "_id": "ab9DYejn_I",
+          "_key": "moibhkbk81o",
+          "answer": "Mon",
+          "answer-b": {
+            "html": "Closed",
+            "value": [
+              {
+                "_key": "7ysLkYUlBuH5",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ICy3tcBxWalA",
+                    "text": "Closed",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "EtvNreVHnx",
+          "_key": "m238r24lp5pa",
+          "answer": "Tue",
+          "answer-b": {
+            "html": "10:00–18:00",
+            "value": [
+              {
+                "_key": "HbrTWtS905Qk",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "oxjwZjSNAWpC",
+                    "text": "10:00–18:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "RgfbqqRW3c",
+          "_key": "m2430h7wyuch",
+          "answer": "Wed",
+          "answer-b": {
+            "html": "10:00–18:00",
+            "value": [
+              {
+                "_key": "9FbWVtJdELfp",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "2P8AB645Sy6D",
+                    "text": "10:00–18:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "NqeuQXN9O6",
+          "_key": "m1fifrjr50io",
+          "answer": "Thu",
+          "answer-b": {
+            "html": "10:00–19:00",
+            "value": [
+              {
+                "_key": "SU6xxbYnyd7G",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "eXg0R5DENHOg",
+                    "text": "10:00–19:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "2iCIup9Q8l",
+          "_key": "m7zps5e3czz",
+          "answer": "Fri",
+          "answer-b": {
+            "html": "10:00–19:00",
+            "value": [
+              {
+                "_key": "0qWGAXupK8Xk",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "0Shpu5luuG96",
+                    "text": "10:00–19:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "rGVAOiPHzT",
+          "_key": "m2g42plrt938",
+          "answer": "Sat",
+          "answer-b": {
+            "html": "09:00–17:00",
+            "value": [
+              {
+                "_key": "dJri9JzTdEUV",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ccbL160xggoc",
+                    "text": "09:00–17:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "pznLAKqb04",
+          "_key": "mcntcqvywoe",
+          "answer": "Sun",
+          "answer-b": {
+            "html": "11:00–16:00",
+            "value": [
+              {
+                "_key": "OPQteYuYiQLl",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "LVCG4bJnmpVq",
+                    "text": "11:00–16:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "faq-label": "Map of Caldera locations",
+    "tabs-body": {
+      "html": "<h3 id=\"pizze\">Pizze</h3><p class=\"menu__section-desc\">48-hour dough, baked at 480°C in our wood oven.</p><h4>Margherita</h4><p class=\"menu__section-desc\">$17</p><ul class=\"menu__items\"><li class=\"menu__item\">San Marzano, fior di latte, basil, olive oil<abbr class=\"menu__tag\" title=\"Vegetarian\" data-astro-cid-pjixm2jy=\"\">V</abbr> <span class=\"menu__allergens\" data-astro-cid-pjixm2jy=\"\">Contains gluten, dairy</span></li></ul><h4>Diavola <span class=\"menu__out\" data-astro-cid-pjixm2jy=\"\">Sold out tonight</span></h4><p class=\"menu__section-desc\">$21</p><ul class=\"menu__items\"><li class=\"menu__item\">spicy salami, fior di latte, hot honey<span class=\"menu__spice\" title=\"Spicy, 2 of 3\" aria-label=\"Spicy, 2 of 3\" data-astro-cid-pjixm2jy=\"\">🌶🌶</span> <span class=\"menu__allergens\" data-astro-cid-pjixm2jy=\"\">Contains gluten, dairy</span></li></ul>",
+      "value": [
+        {
+          "_key": "LDzLEeGj3kis",
+          "_type": "block",
+          "style": "h3",
+          "children": [
+            {
+              "_key": "uNiYDwjFKDWP",
+              "text": "Pizze",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "qwEXlq2GI9Lp",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "6vGW8TVLJmXh",
+              "text": "48-hour dough, baked at 480°C in our wood oven.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "8MKTCExMV8OI",
+          "_type": "block",
+          "style": "h4",
+          "children": [
+            {
+              "_key": "lQ0XRA2eJdJm",
+              "text": "Margherita",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "eubi3etLIXiL",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "eOuuLBtdkngE",
+              "text": "$17",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "mPqD77SOZNs9",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "aS5JXTnKXi99",
+              "text": "San Marzano, fior di latte, basil, olive oil",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "zYpxKawVQuxL",
+              "text": "V",
+              "_type": "span",
+              "marks": [
+                "H5bIYp6xyYYY"
+              ]
+            },
+            {
+              "_key": "YdlndG6ODXp0",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "XzlfZMCQb2PZ",
+              "text": "Contains gluten, dairy",
+              "_type": "span",
+              "marks": [
+                "GqUukJt8IU97"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "tag": "abbr",
+              "_key": "H5bIYp6xyYYY",
+              "_type": "styled",
+              "attrs": {
+                "title": "Vegetarian",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            },
+            {
+              "tag": "span",
+              "_key": "GqUukJt8IU97",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__allergens"
+            }
+          ]
+        },
+        {
+          "_key": "rDkrsI6uccNG",
+          "_type": "block",
+          "style": "h4",
+          "children": [
+            {
+              "_key": "Fl2MYmVkWWjZ",
+              "text": "Diavola ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "CxMdIKBzidjf",
+              "text": "Sold out tonight",
+              "_type": "span",
+              "marks": [
+                "EQv6JO3U82qt"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "EQv6JO3U82qt",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__out"
+            }
+          ]
+        },
+        {
+          "_key": "5GIyFa8of6jM",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "FzLjVVsCEEik",
+              "text": "$21",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        },
+        {
+          "_key": "EVliLHL1EPZo",
+          "_type": "block",
+          "level": 1,
+          "style": "normal",
+          "children": [
+            {
+              "_key": "wIIyaVZeeZNU",
+              "text": "spicy salami, fior di latte, hot honey",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "uFkhY1P3blZO",
+              "text": "🌶🌶",
+              "_type": "span",
+              "marks": [
+                "YA76Bfm6J8QY"
+              ]
+            },
+            {
+              "_key": "HADYslAZtJUv",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "dVpHvPm2VNRK",
+              "text": "Contains gluten, dairy",
+              "_type": "span",
+              "marks": [
+                "P2ZdKvwMPiTg"
+              ]
+            }
+          ],
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "YA76Bfm6J8QY",
+              "_type": "styled",
+              "attrs": {
+                "title": "Spicy, 2 of 3",
+                "aria-label": "Spicy, 2 of 3",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__spice"
+            },
+            {
+              "tag": "span",
+              "_key": "P2ZdKvwMPiTg",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__allergens"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iY3VycmVudENvbG9yIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZGF0YS1hc3Ryby1jaWQtdWwzeGI3eDY9IiI+PHBhdGggZD0iTTcgNHYxNmwxMy04eiIgZGF0YS1hc3Ryby1jaWQtdWwzeGI3eDY9IiI+PC9wYXRoPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "cards-text": "Sep",
+    "faq-answer": "Opening hours, Caldera Bend",
+    "faq-button": {
+      "href": "/stores/bend",
+      "label": "Caldera Bend — Foundry Store"
+    },
+    "faq-list-2": [
+      "Workshops",
+      "Re-seasoning",
+      "Engraving",
+      "Repairs"
+    ],
+    "faq-list-4": [
+      "Re-seasoning",
+      "Order pickup"
+    ],
+    "hero-intro": {
+      "html": "Things that happen at a time and things that live at an address: events, webinars, stores and restaurants.",
+      "value": [
+        {
+          "_key": "4QiHB3vea8F1",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "9jABhPS4kB7K",
+              "text": "Things that happen at a time and things that live at an address: events, webinars, stores and restaurants.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-intro": {
+      "html": "Served 17:00–22:00 · Kitchen closes 30 minutes before the restaurant.",
+      "value": [
+        {
+          "_key": "Qzd8atRvUTqE",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "JPLc22Oo6XTf",
+              "text": "Served 17:00–22:00 · Kitchen closes 30 minutes before the restaurant.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-items": {
+      "repeatable": [
+        {
+          "_id": "ClBcRkiJC5",
+          "_key": "mqqf182dtxb",
+          "term": {
+            "html": "<abbr class=\"menu__tag\" title=\"Vegetarian\" data-astro-cid-pjixm2jy=\"\">V</abbr>",
+            "value": [
+              {
+                "_key": "SOpPPxKPGQJ3",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "tCOzEghOJcaq",
+                    "text": "V",
+                    "_type": "span",
+                    "marks": [
+                      "UkclgNbAck3c"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "abbr",
+                    "_key": "UkclgNbAck3c",
+                    "_type": "styled",
+                    "attrs": {
+                      "title": "Vegetarian",
+                      "data-astro-cid-pjixm2jy": ""
+                    },
+                    "className": "menu__tag"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "definition": "Vegetarian"
+        },
+        {
+          "_id": "AxXQ2JdP0S",
+          "_key": "mucogen1xwa",
+          "term": {
+            "html": "<abbr class=\"menu__tag\" title=\"Vegan\" data-astro-cid-pjixm2jy=\"\">VG</abbr>",
+            "value": [
+              {
+                "_key": "n2iDJmtIRR7m",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "TGou0PTvLGbZ",
+                    "text": "VG",
+                    "_type": "span",
+                    "marks": [
+                      "GvYvttONJp6X"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "abbr",
+                    "_key": "GvYvttONJp6X",
+                    "_type": "styled",
+                    "attrs": {
+                      "title": "Vegan",
+                      "data-astro-cid-pjixm2jy": ""
+                    },
+                    "className": "menu__tag"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "definition": "Vegan"
+        },
+        {
+          "_id": "CL0FqY3mEM",
+          "_key": "m1yn7gt9qegj",
+          "term": {
+            "html": "<abbr class=\"menu__tag\" title=\"Gluten-free\" data-astro-cid-pjixm2jy=\"\">GF</abbr>",
+            "value": [
+              {
+                "_key": "yUzhRVjug1jL",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "g3pB3zlJ6Ymc",
+                    "text": "GF",
+                    "_type": "span",
+                    "marks": [
+                      "uKWE0SQnQN3Y"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "abbr",
+                    "_key": "uKWE0SQnQN3Y",
+                    "_type": "styled",
+                    "attrs": {
+                      "title": "Gluten-free",
+                      "data-astro-cid-pjixm2jy": ""
+                    },
+                    "className": "menu__tag"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "definition": "Gluten-free"
+        },
+        {
+          "_id": "vO68RFwIFy",
+          "_key": "m1rfx24kd225",
+          "term": {
+            "html": "<abbr class=\"menu__tag\" title=\"Dairy-free\" data-astro-cid-pjixm2jy=\"\">DF</abbr>",
+            "value": [
+              {
+                "_key": "QTY2sDd4mmbw",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Ch04zGjPOour",
+                    "text": "DF",
+                    "_type": "span",
+                    "marks": [
+                      "Ng6ruQYHkwmi"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "abbr",
+                    "_key": "Ng6ruQYHkwmi",
+                    "_type": "styled",
+                    "attrs": {
+                      "title": "Dairy-free",
+                      "data-astro-cid-pjixm2jy": ""
+                    },
+                    "className": "menu__tag"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "definition": "Dairy-free"
+        }
+      ]
+    },
+    "tabs-label": "Menus",
+    "tabs-price": 19,
+    "cards-intro": {
+      "html": "Learn to cook over fire with the people who make the pans. Small groups, all gear provided.",
+      "value": [
+        {
+          "_key": "qI37gvrLzAoO",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "DSlmyuqDQc9H",
+              "text": "Learn to cook over fire with the people who make the pans. Small groups, all gear provided.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-items": {
+      "repeatable": [
+        {
+          "_id": "dTa-R2LjkY",
+          "_key": "m10zcz6eaarf",
+          "text": "Nov",
+          "price": {
+            "html": "$65",
+            "value": [
+              {
+                "_key": "rrz0R1JErXYo",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "CUGn3dTsQCHo",
+                    "text": "$65",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button": {
+            "href": "/events/cast-iron-101",
+            "label": "Cast iron 101: seasoning and searing"
+          },
+          "number": "14",
+          "text-b": {
+            "html": "Strip, season and cook on your first pan with our foundry team. Take the skillet home.",
+            "value": [
+              {
+                "_key": "YxejgzGi9Mn1",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "TYcMXumCbEwz",
+                    "text": "Strip, season and cook on your first pan with our foundry team. Take the skillet home.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "text-c": {
+            "html": "Caldera Workshop, Bend, OR",
+            "value": [
+              {
+                "_key": "VA0kMVqsym2r",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "o3bZ8N58yuri",
+                    "text": "Caldera Workshop, Bend, OR",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button-b": {
+            "href": "/events/cast-iron-101",
+            "label": "Book a place"
+          },
+          "description": {
+            "html": "<p><span class=\"badge\" data-astro-cid-ul3xb7x6=\"\">Workshop</span> Sat 14 Nov · 10:00am–1:00pm PT</p>",
+            "value": [
+              {
+                "_key": "6Eo5ZPHmDHWn",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zqopNkZ2sNAG",
+                    "text": "Workshop",
+                    "_type": "span",
+                    "marks": [
+                      "keznkHpGCsjd"
+                    ]
+                  },
+                  {
+                    "_key": "sOqqb0Rlo3u8",
+                    "text": " Sat 14 Nov · 10:00am–1:00pm PT",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "keznkHpGCsjd",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-ul3xb7x6": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "BHHIk-sx1O",
+          "_key": "mfoya5ace7k",
+          "text": "Dec",
+          "price": {
+            "html": "$85",
+            "value": [
+              {
+                "_key": "ri4fUvl1srrO",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "lqGedZ0KDT4n",
+                    "text": "$85",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button": {
+            "href": "/events/dutch-oven-bread",
+            "label": "Dutch oven bread over coals"
+          },
+          "number": "5",
+          "text-b": {
+            "html": "Sourdough and skillet cornbread baked on a bed of coals, with a long lunch to follow.",
+            "value": [
+              {
+                "_key": "UyKf0jvP9w7g",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "CtcDqqN3aMX5",
+                    "text": "Sourdough and skillet cornbread baked on a bed of coals, with a long lunch to follow.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "text-c": {
+            "html": "Caldera Workshop, Bend, OR",
+            "value": [
+              {
+                "_key": "ESxhiVizmMvb",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "dNk8DY0egt4J",
+                    "text": "Caldera Workshop, Bend, OR",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button-b": {
+            "href": "/events/dutch-oven-bread",
+            "label": "Book a place"
+          },
+          "description": {
+            "html": "<p><span class=\"badge\" data-astro-cid-ul3xb7x6=\"\">Workshop</span> Sat 5 Dec · 11:00am–3:00pm PT</p>",
+            "value": [
+              {
+                "_key": "r9FdvietDqoP",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Wl8hIcyVwAEm",
+                    "text": "Workshop",
+                    "_type": "span",
+                    "marks": [
+                      "YclDUeyXLgqC"
+                    ]
+                  },
+                  {
+                    "_key": "sFP9vQMgUY34",
+                    "text": " Sat 5 Dec · 11:00am–3:00pm PT",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "YclDUeyXLgqC",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-ul3xb7x6": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "AD4ShYRDg_",
+          "_key": "m68coww6rgk",
+          "text": "Jan",
+          "price": {
+            "html": "$140",
+            "value": [
+              {
+                "_key": "U0eyaidF2kna",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "KEvB1GQR4NfZ",
+                    "text": "$140",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button": {
+            "href": "/events/live-fire-supper",
+            "label": "Live-fire supper with Hearth & Ash"
+          },
+          "number": "17",
+          "text-b": {
+            "html": "Chef Amara Osei cooks a five-course winter supper over four Ember ovens.",
+            "value": [
+              {
+                "_key": "Q7qrUsoiBuqM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "cAGc5lLe8zdp",
+                    "text": "Chef Amara Osei cooks a five-course winter supper over four Ember ovens.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "text-c": {
+            "html": "Hearth &amp; Ash, Portland, OR",
+            "value": [
+              {
+                "_key": "iYlNrUkbn3Bf",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "QiFlDzXjkLoI",
+                    "text": "Hearth & Ash, Portland, OR",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button-b": {
+            "href": "/events/live-fire-supper",
+            "label": "Book a place"
+          },
+          "description": {
+            "html": "<p><span class=\"badge\" data-astro-cid-ul3xb7x6=\"\">Cookout</span> Sun 17 Jan · 5:30pm–9:00pm PT</p>",
+            "value": [
+              {
+                "_key": "aJmz5H6PH2Jw",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "KsQB154YlUs8",
+                    "text": "Cookout",
+                    "_type": "span",
+                    "marks": [
+                      "VB19Rcrr9myu"
+                    ]
+                  },
+                  {
+                    "_key": "dJCdpq9C4JpJ",
+                    "text": " Sun 17 Jan · 5:30pm–9:00pm PT",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "VB19Rcrr9myu",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-ul3xb7x6": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "77zuEnaVlg",
+          "_key": "m2cx4v4fatcf",
+          "text": "Feb",
+          "price": {
+            "html": "Free",
+            "value": [
+              {
+                "_key": "885B50oH62Bv",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "gRlHdq5Sjatz",
+                    "text": "Free",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button": {
+            "href": "/events/restoring-rusty-skillet",
+            "label": "Restoring a rusty skillet"
+          },
+          "number": "3",
+          "text-b": {
+            "html": "A live session on bringing a flea-market pan back to life. Bring your questions.",
+            "value": [
+              {
+                "_key": "KCbz5uZ7lcwA",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WYjN4XtIqcFj",
+                    "text": "A live session on bringing a flea-market pan back to life. Bring your questions.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "text-c": {
+            "html": "Online · Live on YouTube",
+            "value": [
+              {
+                "_key": "ShHskeQ0yvFR",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Js4yjas2runn",
+                    "text": "Online · Live on YouTube",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button-b": {
+            "href": "/events/restoring-rusty-skillet",
+            "label": "Register"
+          },
+          "description": {
+            "html": "<p><span class=\"badge\" data-astro-cid-ul3xb7x6=\"\">Online class</span> Wed 3 Feb · 6:00pm–7:00pm PT</p>",
+            "value": [
+              {
+                "_key": "HcPDsCGYdbYT",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "MKhvsyTXoLid",
+                    "text": "Online class",
+                    "_type": "span",
+                    "marks": [
+                      "7FUiFmMNg9Yn"
+                    ]
+                  },
+                  {
+                    "_key": "IcKz7GYw29bb",
+                    "text": " Wed 3 Feb · 6:00pm–7:00pm PT",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "7FUiFmMNg9Yn",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-ul3xb7x6": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "faq-address": {
+      "html": "1180 SE Centennial Ct<br/>Bend, OR 97702",
+      "value": [
+        {
+          "_key": "TDLN1fN82cKx",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "QcnyXo3w4o0J",
+              "text": "1180 SE Centennial Ct",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "s3cjqeFIN1h2",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "9LkBLYpxuvYB",
+              "text": "Bend, OR 97702",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-heading": "Stores & workshops",
+    "faq-items-2": {
+      "repeatable": [
+        {
+          "_id": "N8iMI1CKqd",
+          "_key": "m1jrsgba4q97",
+          "answer": "Tue",
+          "answer-b": {
+            "html": "11:00–19:00",
+            "value": [
+              {
+                "_key": "LtiqgTmZREHp",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yNzAlTF43Bzu",
+                    "text": "11:00–19:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "o6Zrk17qCw",
+          "_key": "moekwk7wf1d",
+          "answer": "Wed",
+          "answer-b": {
+            "html": "11:00–19:00",
+            "value": [
+              {
+                "_key": "SQHSBLIj9FXJ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4HntNQJ9RjRA",
+                    "text": "11:00–19:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "n4pK-2Ygkv",
+          "_key": "m2aki0n0mx6q",
+          "answer": "Sat",
+          "answer-b": {
+            "html": "10:00–18:00",
+            "value": [
+              {
+                "_key": "5ujZiSJ989O6",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "NvWFkqawgYUT",
+                    "text": "10:00–18:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "faq-tooltip": "Bend store",
+    "tabs-button": {
+      "href": "https://fiamma.co/media/menus/fiamma-mission-dinner-oct-2026.pdf",
+      "label": "Download the menu (PDF, 412 KB)"
+    },
+    "cards-number": "20",
+    "cards-text-2": "Aug",
+    "faq-answer-2": "Opening hours, Caldera Portland",
+    "faq-button-2": {
+      "href": "tel:+15415550142",
+      "label": "+1 541 555 0142"
+    },
+    "faq-button-3": {
+      "href": "tel:+15035550198",
+      "label": "+1 503 555 0198"
+    },
+    "faq-question": "Opening hours",
+    "hero-eyebrow": "Kit library",
+    "tabs-eyebrow": "Fiamma Mission",
+    "tabs-heading": "Menu",
+    "tabs-price-2": 18,
+    "cards-heading": "Workshops & cookouts",
+    "faq-address-2": {
+      "html": "2235 NW Thurman St<br/>Portland, OR 97210",
+      "value": [
+        {
+          "_key": "13qnzCotbuwA",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ZhJyA8WzVlDY",
+              "text": "2235 NW Thurman St",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "k2W4cjoezc7B",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "rtjvRVq1oAr9",
+              "text": "Portland, OR 97210",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-address-3": {
+      "html": "1420 Pearl St<br/>Boulder, CO 80302",
+      "value": [
+        {
+          "_key": "TjI9YyeepkSN",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "prhUDGnVZ6jN",
+              "text": "1420 Pearl St",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "uBYFoZa5IVbF",
+              "text": "\n",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "U99nS8aCB7Si",
+              "text": "Boulder, CO 80302",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-list-item": {
+      "html": "Order pickup",
+      "value": [
+        {
+          "_key": "Mb0TQrcbcl8u",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "gGGcFNHtc30D",
+              "text": "Order pickup",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph": {
+      "html": "Flagship",
+      "value": [
+        {
+          "_key": "8FQulyb5GYGO",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "qslwYCcV9jyf",
+              "text": "Flagship",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "hero-headline": "Events & places",
+    "cards-number-2": "12",
+    "faq-question-2": "Opening hours",
+    "faq-subheading": "Caldera Portland",
+    "tabs-paragraph": {
+      "html": "charred stone fruit, basil, aged balsamic, wood-fired bread",
+      "value": [
+        {
+          "_key": "jJOz0yRpVSGQ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "pqLWtYX87FA0",
+              "text": "charred stone fruit, basil, aged balsamic, wood-fired bread",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-paragraph": {
+      "html": "<p><span class=\"badge\" data-astro-cid-ul3xb7x6=\"\">Cookout</span> Sun 20 Sep · 8:00am PT</p>",
+      "value": [
+        {
+          "_key": "J3yN8xxpLcow",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "xcVqDhDXycQw",
+              "text": "Cookout",
+              "_type": "span",
+              "marks": [
+                "2PWkBlhQMC1J"
+              ]
+            },
+            {
+              "_key": "N6qjyuqfCwQU",
+              "text": " Sun 20 Sep · 8:00am PT",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "2PWkBlhQMC1J",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-ul3xb7x6": ""
+              },
+              "className": "badge"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-2": {
+      "html": "Flagship",
+      "value": [
+        {
+          "_key": "Z66WOr0krdK0",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "HuefXpkFERk8",
+              "text": "Flagship",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-3": {
+      "html": "Stockist",
+      "value": [
+        {
+          "_key": "L1mq6GejfXUd",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "yUOrcvS56Inu",
+              "text": "Stockist",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-definition": "Spicy",
+    "tabs-subheading": "Antipasti",
+    "cards-subheading": "Upcoming",
+    "faq-subheading-2": "Basecamp Outfitters (stockist)",
+    "tabs-paragraph-2": {
+      "html": "<p><abbr class=\"menu__tag\" title=\"Vegetarian\" data-astro-cid-pjixm2jy=\"\">V</abbr> <span class=\"menu__allergens\" data-astro-cid-pjixm2jy=\"\">Contains dairy, gluten</span></p>",
+      "value": [
+        {
+          "_key": "aPP3iOThxWNF",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "wQET24Dez7FU",
+              "text": "V",
+              "_type": "span",
+              "marks": [
+                "qFWZkwL1Ibck"
+              ]
+            },
+            {
+              "_key": "BKbag9811gKn",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "kiGGuoQq0xd6",
+              "text": "Contains dairy, gluten",
+              "_type": "span",
+              "marks": [
+                "2mb9sWoTHuGe"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "abbr",
+              "_key": "qFWZkwL1Ibck",
+              "_type": "styled",
+              "attrs": {
+                "title": "Vegetarian",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            },
+            {
+              "tag": "span",
+              "_key": "2mb9sWoTHuGe",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__allergens"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-3": {
+      "html": "Calabrian chilli, lemon, parsley",
+      "value": [
+        {
+          "_key": "j5Ttfk5kwip6",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "IkLyt1CEjgDH",
+              "text": "Calabrian chilli, lemon, parsley",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-4": {
+      "html": "<p><abbr class=\"menu__tag\" title=\"Gluten-free\" data-astro-cid-pjixm2jy=\"\">GF</abbr> <abbr class=\"menu__tag\" title=\"Dairy-free\" data-astro-cid-pjixm2jy=\"\">DF</abbr> <span class=\"menu__spice\" title=\"Spicy, 2 of 3\" aria-label=\"Spicy, 2 of 3\" data-astro-cid-pjixm2jy=\"\">🌶🌶</span> <span class=\"menu__allergens\" data-astro-cid-pjixm2jy=\"\">Contains shellfish</span></p>",
+      "value": [
+        {
+          "_key": "XePW8tElQAWU",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "xWUvzlAiwM9s",
+              "text": "GF",
+              "_type": "span",
+              "marks": [
+                "SbO16sP6OieZ"
+              ]
+            },
+            {
+              "_key": "CZIfNcTNA0MS",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "BgNJDCqL3bBt",
+              "text": "DF",
+              "_type": "span",
+              "marks": [
+                "1uhKz5eockM2"
+              ]
+            },
+            {
+              "_key": "9AKRmHgdRNbi",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "CyIEZdXX92qo",
+              "text": "🌶🌶",
+              "_type": "span",
+              "marks": [
+                "S3lJTRJorcwy"
+              ]
+            },
+            {
+              "_key": "aR7Iv9uOCY9W",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "rz2xUfEKIptF",
+              "text": "Contains shellfish",
+              "_type": "span",
+              "marks": [
+                "edbNtbXlfczf"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "abbr",
+              "_key": "SbO16sP6OieZ",
+              "_type": "styled",
+              "attrs": {
+                "title": "Gluten-free",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            },
+            {
+              "tag": "abbr",
+              "_key": "1uhKz5eockM2",
+              "_type": "styled",
+              "attrs": {
+                "title": "Dairy-free",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            },
+            {
+              "tag": "span",
+              "_key": "S3lJTRJorcwy",
+              "_type": "styled",
+              "attrs": {
+                "title": "Spicy, 2 of 3",
+                "aria-label": "Spicy, 2 of 3",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__spice"
+            },
+            {
+              "tag": "span",
+              "_key": "edbNtbXlfczf",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__allergens"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-5": {
+      "html": "Market price",
+      "value": [
+        {
+          "_key": "RdGasSvTW8Pl",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "qVgWqBOOgDAI",
+              "text": "Market price",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-6": {
+      "html": "salsa verde, roasted fennel",
+      "value": [
+        {
+          "_key": "0lwknoZhSXef",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Uot8zOK38OJm",
+              "text": "salsa verde, roasted fennel",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-7": {
+      "html": "<p><abbr class=\"menu__tag\" title=\"Gluten-free\" data-astro-cid-pjixm2jy=\"\">GF</abbr> <abbr class=\"menu__tag\" title=\"Dairy-free\" data-astro-cid-pjixm2jy=\"\">DF</abbr> <span class=\"menu__allergens\" data-astro-cid-pjixm2jy=\"\">Contains fish</span></p>",
+      "value": [
+        {
+          "_key": "g9hoXF1Fx3kU",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "WuHHYVUYV5My",
+              "text": "GF",
+              "_type": "span",
+              "marks": [
+                "uv4S5Ul1WdBk"
+              ]
+            },
+            {
+              "_key": "2c0toZInpl6M",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "hdRD0Qo0DSDc",
+              "text": "DF",
+              "_type": "span",
+              "marks": [
+                "JaoLDsEBM1WW"
+              ]
+            },
+            {
+              "_key": "bHCJzHbekPd6",
+              "text": " ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "1KGizmeNTelM",
+              "text": "Contains fish",
+              "_type": "span",
+              "marks": [
+                "LnTnnADgyrBo"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "abbr",
+              "_key": "uv4S5Ul1WdBk",
+              "_type": "styled",
+              "attrs": {
+                "title": "Gluten-free",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            },
+            {
+              "tag": "abbr",
+              "_key": "JaoLDsEBM1WW",
+              "_type": "styled",
+              "attrs": {
+                "title": "Dairy-free",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            },
+            {
+              "tag": "span",
+              "_key": "LnTnnADgyrBo",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__allergens"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-8": {
+      "html": "Served 12:00–23:00",
+      "value": [
+        {
+          "_key": "I6QAKRaLTh9A",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "GPAMwz7d0tWQ",
+              "text": "Served 12:00–23:00",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-9": {
+      "html": "<p>Glass $17 Bottle $68</p>",
+      "value": [
+        {
+          "_key": "FQ0PhgXuMVu3",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "qPeYf5eMhCbH",
+              "text": "Glass $17 Bottle $68",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-paragraph-2": {
+      "html": "Tumalo State Park, Bend, OR",
+      "value": [
+        {
+          "_key": "IfjtI7Exkcte",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "3TNFD93tCcIa",
+              "text": "Tumalo State Park, Bend, OR",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-paragraph-3": {
+      "html": "<p><span class=\"badge\" data-astro-cid-ul3xb7x6=\"\">Online class</span> Wed 12 Aug · 6:00pm PT</p>",
+      "value": [
+        {
+          "_key": "nfw1jz6gYk38",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "wk3hVuhYcabj",
+              "text": "Online class",
+              "_type": "span",
+              "marks": [
+                "Ocd6FwO9tuew"
+              ]
+            },
+            {
+              "_key": "OoQpe8aGvpFB",
+              "text": " Wed 12 Aug · 6:00pm PT",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "Ocd6FwO9tuew",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-ul3xb7x6": ""
+              },
+              "className": "badge"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-paragraph-4": {
+      "html": "Online",
+      "value": [
+        {
+          "_key": "BbtRU7kKTz9B",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Qf0X7te6yMgK",
+              "text": "Online",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-paragraph-5": {
+      "html": "Times are shown in each event&#x27;s local time zone.",
+      "value": [
+        {
+          "_key": "2kv8KicDXElj",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "0scI9NBP68tP",
+              "text": "Times are shown in each event's local time zone.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-button-label": "Dinner",
+    "tabs-paragraph-10": {
+      "html": "Piedmont · rose petal, red cherry, fine tannin",
+      "value": [
+        {
+          "_key": "a3oP8nbJhzaS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "vgRpPvWzJcRa",
+              "text": "Piedmont · rose petal, red cherry, fine tannin",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-11": {
+      "html": "<p><abbr class=\"menu__tag\" title=\"Vegan\" data-astro-cid-pjixm2jy=\"\">VG</abbr></p>",
+      "value": [
+        {
+          "_key": "td3KOT7ceK6o",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PSHJYQlrbAVQ",
+              "text": "VG",
+              "_type": "span",
+              "marks": [
+                "yiy9wItH9m0D"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "abbr",
+              "_key": "yiy9wItH9m0D",
+              "_type": "styled",
+              "attrs": {
+                "title": "Vegan",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__tag"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-paragraph-12": {
+      "html": "Please tell your server about any allergies. A 20% service charge is added to parties of 6 or more and goes entirely to our staff.",
+      "value": [
+        {
+          "_key": "hfsAN0BteelI",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "DiYVewYBcz7i",
+              "text": "Please tell your server about any allergies. A 20% service charge is added to parties of 6 or more and goes entirely to our staff.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-subheading-2": {
+      "html": "<h4>Burrata <span class=\"menu__sig\" title=\"House signature\" data-astro-cid-pjixm2jy=\"\">★ Signature</span></h4>",
+      "value": [
+        {
+          "_key": "rQVcsC6q5aQn",
+          "_type": "block",
+          "style": "h4",
+          "children": [
+            {
+              "_key": "TFyRgenMX2g1",
+              "text": "Burrata ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "bb0l7Y2PnaJK",
+              "text": "★ Signature",
+              "_type": "span",
+              "marks": [
+                "tyUcGnlLQFp8"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "tyUcGnlLQFp8",
+              "_type": "styled",
+              "attrs": {
+                "title": "House signature",
+                "data-astro-cid-pjixm2jy": ""
+              },
+              "className": "menu__sig"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "tabs-subheading-3": "Calamari alla griglia",
+    "tabs-subheading-4": "Pesce",
+    "tabs-subheading-5": "Whole branzino",
+    "tabs-subheading-6": "Rosso",
+    "tabs-subheading-7": "Nebbiolo, G.D. Vajra 2022",
+    "cards-subheading-2": "Past events",
+    "cards-subheading-3": "Campfire breakfast cookout",
+    "cards-subheading-4": "Seasoning myths, tested",
+    "tabs-button-label-2": "Wine",
+    "cards-primary-button": {
+      "href": "/journal/campfire-breakfast-recap",
+      "label": "Read the recap"
+    },
+    "cards-secondary-button": {
+      "href": "https://www.youtube.com/watch?v=caldera-seasoning-myths",
+      "label": "Watch the recording"
+    },
+    "webinarregistration-date": "Thursday 22 October 2026, 1:00pm ET",
+    "webinarregistration-icon": {
+      "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZGF0YS1hc3Ryby1jaWQtYm5sZmhnYzc9IiI+PHJlY3QgeD0iMyIgeT0iNSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjE2IiByeD0iMiIgZGF0YS1hc3Ryby1jaWQtYm5sZmhnYzc9IiI+PC9yZWN0PjxwYXRoIGQ9Ik0xNiAzdjRNOCAzdjRNMyAxMWgxOCIgZGF0YS1hc3Ryby1jaWQtYm5sZmhnYzc9IiI+PC9wYXRoPjwvc3ZnPg==",
+      "altText": ""
+    },
+    "webinarregistration-list": [
+      "The 40-item close checklist, trimmed to 18",
+      "Bank rules that match 92% of transactions",
+      "How to run review without a war room",
+      "Live Q&A"
+    ],
+    "webinarregistration-text": "Dana Whitfield",
+    "webinarregistration-image": {
+      "id": "8653325c-51c4-4ca3-b5de-c9570c0ff932",
+      "url": "https://cdn.bettercms.ai/media/8653325c-51c4-4ca3-b5de-c9570c0ff932/240.jpg?v=1",
+      "name": "240.jpg",
+      "altText": "Portrait of Dana Whitfield"
+    },
+    "webinarregistration-intro": {
+      "html": "Northbeam&#x27;s controller walks through the exact checklist, bank rules and review cadence that cut their close from 11 days to 3.",
+      "value": [
+        {
+          "_key": "O1cehvetrWND",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "lPnBVImohqD7",
+              "text": "Northbeam's controller walks through the exact checklist, bank rules and review cadence that cut their close from 11 days to 3.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "webinarregistration-text-2": "Controller, Northbeam",
+    "webinarregistration-text-3": "Priya Raman",
+    "webinarregistration-text-4": "Head of Customer Finance, Ledgerline",
+    "webinarregistration-eyebrow": "Live webinar",
+    "webinarregistration-heading": "Closing the books in 3 days, without the overtime",
+    "webinarregistration-image-2": {
+      "id": "aa2c9ccc-9b4d-4b22-ba83-58dd04fa47b5",
+      "url": "https://cdn.bettercms.ai/media/aa2c9ccc-9b4d-4b22-ba83-58dd04fa47b5/240.jpg?v=1",
+      "name": "240.jpg",
+      "altText": "Portrait of Priya Raman"
+    },
+    "webinarregistration-paragraph": "· 45 minutes",
+    "webinarregistration-subheading": "What you'll learn",
+    "webinarregistration-paragraph-2": {
+      "html": "Can&#x27;t make it live? Register anyway and we&#x27;ll send the recording.",
+      "value": [
+        {
+          "_key": "YFtf9zUbq6c8",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "3pjosdd0Inc6",
+              "text": "Can't make it live? Register anyway and we'll send the recording.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "webinarregistration-subheading-2": "Speakers",
+    "webinarregistration-subheading-3": "Save your seat"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "id": "f640b363-c45c-4862-b340-2bef102b4e80",
+  "model": "pricing-plans",
+  "slug": "pricing-plans",
+  "locale": null,
+  "data": {
+    "intro": {
+      "nonRepeatable": {
+        "intro": "Plan tables with billing switches, usage calculators, feature matrices, add-ons and billing FAQs.",
+        "eyebrow": "Kit library",
+        "heading": "Pricing & plans"
+      }
+    },
+    "pricing-faq": {
+      "nonRepeatable": {
+        "text": "Nothing breaks. Extra events are billed at $0.40 per 100k at the end of the month, and we email you at 80% and 100% of your allowance.",
+        "text-2": "Pro is $39 a month billed yearly instead of $49 monthly — two months free, roughly 20%.",
+        "text-3": "Any time, from Settings › Billing. Upgrades are prorated to the day; downgrades take effect at the next renewal.",
+        "text-4": "On Team (yearly) and Enterprise, yes — net-30 by ACH or wire. Everyone else pays by card.",
+        "text-5": "Pro and Team have a 14-day trial with no card required. Hobby is free forever.",
+        "heading": "Billing questions",
+        "summary": "What happens if I go over my events?",
+        "heading-2": "Plans and billing",
+        "heading-3": "Payments and invoices",
+        "summary-2": "How much do I save paying yearly?",
+        "summary-3": "Can I switch plans later?",
+        "summary-4": "Do you accept invoices and purchase orders?",
+        "summary-5": "Is there a free trial?",
+        "ask-the-billing-team": {
+          "href": "mailto:billing@northwind.dev",
+          "label": "Ask the billing team →"
+        }
+      }
+    },
+    "pricing-feature-matrix": {
+      "nonRepeatable": {
+        "no": "—",
+        "td": "$0",
+        "th": "Price",
+        "yes": "✓",
+        "item": "Every delivery attempt counts, retries included.",
+        "no-2": "—",
+        "no-3": "—",
+        "no-4": "—",
+        "no-5": "—",
+        "no-6": "—",
+        "no-7": "—",
+        "no-8": "—",
+        "no-9": "—",
+        "plan": "Hobby",
+        "td-2": "$202",
+        "td-3": "Custom",
+        "td-4": "100k",
+        "td-5": "10M",
+        "td-6": "Unlimited",
+        "td-7": "3 attempts",
+        "td-8": "Google, Okta",
+        "th-2": "Price a month",
+        "th-3": "Delivery",
+        "th-4": "Events a month1",
+        "th-5": "Static IPs",
+        "th-6": "Security & compliance",
+        "th-7": "SAML SSO",
+        "th-8": "HIPAA BAA3",
+        "th-9": "Customer-managed keys",
+        "badge": "Coming soon",
+        "label": "Show plan",
+        "price": "$0",
+        "yes-2": "✓",
+        "yes-3": "✓",
+        "yes-4": "✓",
+        "yes-5": "✓",
+        "yes-6": "✓",
+        "yes-7": "✓",
+        "corner": "Feature",
+        "item-2": "Per seat, billed monthly.",
+        "item-3": "A Business Associate Agreement for teams handling health data.",
+        "option": "Hobby",
+        "plan-2": "Pro",
+        "plan-3": "Team",
+        "plan-4": "Enterprise",
+        "caption": "Northwind plans compared: delivery limits, retries, static IPs, SSO and compliance by plan",
+        "heading": "Compare every feature",
+        "price-2": "$39/mo",
+        "price-3": "$20/seat",
+        "price-4": "Custom",
+        "option-2": "Pro",
+        "option-3": "Team",
+        "option-4": "Enterprise",
+        "start-free": {
+          "href": "https://app.northwind.dev/signup",
+          "label": "Start free"
+        },
+        "start-trial": {
+          "href": "https://app.northwind.dev/signup?plan=pro",
+          "label": "Start trial"
+        },
+        "is-highlight": "$39",
+        "start-trial-2": {
+          "href": "https://app.northwind.dev/signup?plan=team",
+          "label": "Start trial"
+        },
+        "talk-to-sales": {
+          "href": "/contact-sales",
+          "label": "Talk to sales"
+        },
+        "is-highlight-2": "2M",
+        "is-highlight-3": "Add-on, $29/mo",
+        "visually-hidden": "Included",
+        "automatic-retries": {
+          "href": "https://docs.northwind.dev/delivery/retries",
+          "label": "Automatic retries"
+        },
+        "visually-hidden-2": "Included",
+        "visually-hidden-3": "Included",
+        "visually-hidden-4": "Not included",
+        "visually-hidden-5": "Included",
+        "visually-hidden-6": "Included",
+        "visually-hidden-7": "Not included",
+        "visually-hidden-8": "Not included",
+        "visually-hidden-9": "Included",
+        "visually-hidden-10": "Not included",
+        "visually-hidden-11": "Not included",
+        "visually-hidden-12": "Not included",
+        "visually-hidden-13": "Included",
+        "visually-hidden-14": "Not included",
+        "visually-hidden-15": "Not included",
+        "visually-hidden-16": "Not included"
+      }
+    },
+    "pricing-enterprise-card": {
+      "nonRepeatable": {
+        "btn": "Talk to sales",
+        "item": "Dedicated region in US, EU or APAC",
+        "text": "\"We moved 4 billion webhooks a month to Northwind and our pager went quiet within a week.\"",
+        "image": {
+          "id": "4f8d3019-2467-4145-b56d-e3aba4fa78d8",
+          "url": "https://cdn.bettercms.ai/media/4f8d3019-2467-4145-b56d-e3aba4fa78d8/120.jpg?v=1",
+          "name": "120.jpg",
+          "altText": "Halcyon Health logo"
+        },
+        "intro": "Volume pricing, a dedicated region and a named engineer who knows your integration. We'll scope it with you in a 30-minute call.",
+        "label": "Full name",
+        "footer": "Ines Albright · Staff Engineer, Kestrel Pay",
+        "item-2": "SAML SSO, SCIM and audit log export",
+        "item-3": "99.99% uptime SLA with credits",
+        "item-4": "Named support engineer, 1-hour P1 response",
+        "item-5": "SOC 2 Type II",
+        "item-6": "HIPAA",
+        "item-7": "GDPR",
+        "option": "Under 50M",
+        "text-2": "We reply within one business day",
+        "eyebrow": "Enterprise",
+        "heading": "Billions of events. One calm on-call.",
+        "image-2": {
+          "id": "0a8fcc8b-72b2-400d-83e1-539d5bb970f9",
+          "url": "https://cdn.bettercms.ai/media/0a8fcc8b-72b2-400d-83e1-539d5bb970f9/120.jpg?v=1",
+          "name": "120.jpg",
+          "altText": "Ferrous Freight logo"
+        },
+        "image-3": {
+          "id": "848d95a1-dfdb-4d33-a0d4-7ccb12963e4a",
+          "url": "https://cdn.bettercms.ai/media/848d95a1-dfdb-4d33-a0d4-7ccb12963e4a/120.jpg?v=1",
+          "name": "120.jpg",
+          "altText": "Kestrel Pay logo"
+        },
+        "label-2": "Work email",
+        "label-3": "Company",
+        "label-4": "Events a month",
+        "label-5": "What are you building?",
+        "option-2": "50M – 500M",
+        "option-3": "500M – 5B",
+        "option-4": "Over 5B",
+        "heading-2": "Talk to sales"
+      }
+    },
+    "pricing-usage-calculator": {
+      "nonRepeatable": {
+        "dd": "$49.00",
+        "dt": "Pro base plan",
+        "dd-2": "$12.00",
+        "dd-3": "$0.00",
+        "dt-2": "Events (3M over 2M included)",
+        "dt-3": "Event history (30 days included)",
+        "span": "100k",
+        "text": "Count every webhook delivery attempt, retries included.",
+        "intro": "Pay for the events you send. No per-endpoint fees, no surprise overages.",
+        "label": "Events a month",
+        "output": "5M events",
+        "span-2": "1M",
+        "span-3": "10M",
+        "span-4": "100M",
+        "span-5": "3 days",
+        "span-6": "90 days",
+        "span-7": "/ month",
+        "strong": "$61",
+        "text-2": "Estimated monthly total",
+        "text-3": "Spending over $2,500 a month? Volume pricing will beat this.",
+        "text-4": "An estimate before tax. Your invoice uses your actual usage for the month.",
+        "heading": "Estimate your monthly bill",
+        "label-2": "Event history",
+        "output-2": "30 days",
+        "get-volume-pricing": {
+          "href": "/contact-sales",
+          "label": "Get volume pricing"
+        },
+        "start-14-day-trial": {
+          "href": "https://app.northwind.dev/signup?plan=pro",
+          "label": "Start 14-day trial →"
+        }
+      }
+    },
+    "pricing-single-plan-addons": {
+      "nonRepeatable": {
+        "btn": "Book your first visit →",
+        "desc": "With one of our licensed massage therapists.",
+        "item": "Two 45-minute sessions a month",
+        "name": "Sports massage, 60 min",
+        "span": "/ month",
+        "text": "3 months, then month to month",
+        "unit": "$105 per session",
+        "intro": "Steady, one-to-one care for runners, climbers and anyone coming back from an injury. Book online, cancel any time after three months.",
+        "button": "−",
+        "desc-2": "Treadmill video analysis and a written report.",
+        "item-2": "A home program in the Juniper app",
+        "item-3": "Message your physio between visits",
+        "item-4": "10% off retail and taping",
+        "legend": "Add to your membership",
+        "name-2": "Running gait analysis HSA/FSA eligible",
+        "span-2": "/ month",
+        "strong": "$189",
+        "text-2": "Extra session HSA/FSA eligible",
+        "text-3": "Another 45-minute visit in the same month.",
+        "text-4": "$95 per session",
+        "text-5": "Dry needling HSA/FSA eligible",
+        "text-6": "Added to a session for stubborn muscle tension.",
+        "text-7": "$40 per session",
+        "text-8": "Your monthly total",
+        "text-9": "Unused sessions roll over for one month. We'll give you a superbill for out-of-network insurance claims. Cancel with 30 days' notice after the first three months — read the terms.",
+        "unit-2": "$150 one time",
+        "heading": "The Recovery Membership",
+        "button-2": "+",
+        "button-3": "−",
+        "button-4": "+",
+        "strong-2": "$189",
+        "heading-2": "Recovery Membership",
+        "visually-hidden": "Extra sessions",
+        "visually-hidden-2": "Dry needling sessions"
+      }
+    },
+    "pricing-tiers-billing-toggle": {
+      "nonRepeatable": {
+        "item": "100k events a month",
+        "span": "free forever",
+        "text": "For side projects and prototypes",
+        "badge": "Most popular",
+        "intro": "Every plan includes unlimited endpoints, signed webhooks and automatic retries.",
+        "button": "Monthly",
+        "item-2": "3-day event history",
+        "item-3": "Community support",
+        "item-4": "2M events a month",
+        "item-5": "30-day event history",
+        "item-6": "Replay failed deliveries",
+        "item-7": "Email support, 1-day reply",
+        "item-8": "10M events a month",
+        "item-9": "90-day event history",
+        "span-2": "a month, billed yearly",
+        "span-3": "per seat a month, billed yearly, min. 3 seats",
+        "span-4": "custom pricing",
+        "strong": "$0",
+        "text-2": "For apps in production",
+        "text-3": "Everything in Hobby, plus:",
+        "text-4": "For teams with on-call rotations",
+        "text-5": "Everything in Pro, plus:",
+        "text-6": "For regulated industries and high volume",
+        "text-7": "Everything in Team, plus:",
+        "text-8": "Prices in USD, excluding tax. Events over your plan's allowance are billed at $0.40 per 100k.",
+        "eyebrow": "Pricing",
+        "heading": "Start free. Pay when you ship.",
+        "item-10": "SSO with Google and Okta",
+        "item-11": "Audit log",
+        "item-12": "Volume pricing",
+        "item-13": "Dedicated region",
+        "item-14": "99.99% uptime SLA",
+        "item-15": "HIPAA BAA",
+        "button-2": "Yearly Save 20%",
+        "strong-2": "$39",
+        "strong-3": "$20",
+        "strong-4": "Let's talk",
+        "heading-2": "Hobby",
+        "heading-3": "Pro",
+        "heading-4": "Team",
+        "heading-5": "Enterprise",
+        "talk-to-sales": {
+          "href": "/contact-sales",
+          "label": "Talk to sales"
+        },
+        "start-building": {
+          "href": "https://app.northwind.dev/signup",
+          "label": "Start building"
+        },
+        "start-14-day-trial": {
+          "href": "https://app.northwind.dev/signup?plan=pro",
+          "label": "Start 14-day trial →"
+        },
+        "start-14-day-trial-2": {
+          "href": "https://app.northwind.dev/signup?plan=team",
+          "label": "Start 14-day trial"
+        }
+      }
+    },
+    "pricing-annual-savings-banner": {
+      "nonRepeatable": {
+        "text": "Pay yearly and get 2 months of membership free.",
+        "text-2": "That's $378 back on the Recovery Membership. Offer ends December 31, 2026.",
+        "switch-to-yearly": {
+          "href": "/portal/billing?cycle=yearly",
+          "label": "Switch to yearly"
+        }
+      }
+    }
+  }
+}

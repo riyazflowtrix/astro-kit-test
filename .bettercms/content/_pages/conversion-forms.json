@@ -1,0 +1,1315 @@
+{
+  "id": "7c4a4148-5c01-4071-a1eb-aa2523f321c6",
+  "slug": "conversion-forms",
+  "title": "Conversion & forms · Kit Site",
+  "blocks": [
+    {
+      "id": "iDUIROHMlm7cHCQmLeprP",
+      "type": "component",
+      "label": "Hero",
+      "props": {
+        "bandAt": "|main|section|0",
+        "source": {
+          "intro": "hero-intro",
+          "eyebrow": "hero-eyebrow",
+          "headline": "hero-headline"
+        },
+        "overrides": {
+          "intro": {
+            "html": "Every way a visitor signs up, books, asks or buys: from a single CTA band to a branching quiz.",
+            "value": [
+              {
+                "_key": "h0VYGXETWhg6",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "PY9nARBabQAg",
+                    "text": "Every way a visitor signs up, books, asks or buys: from a single CTA band to a branching quiz.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "eyebrow": "Kit library",
+          "headline": "Conversion & forms"
+        },
+        "componentId": "7569c27d-acb2-455b-81ba-f869be19856c"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "i8_-fHbMPtaE3ZG0ieyuo",
+      "type": "component",
+      "label": "Cards",
+      "props": {
+        "kept": {
+          "primary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "primary_button_label": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_label": "BUTTON_LOOK_UNMAPPED",
+          "primary_button_href_style": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_href_style": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|1",
+        "keptAt": {
+          "primary_button_href": "media-primary-button.href",
+          "primary_button_label": "media-primary-button.label",
+          "secondary_button_href": "media-secondary-button.href",
+          "secondary_button_label": "media-secondary-button.label",
+          "primary_button_href_style": "media-primary-button.label",
+          "secondary_button_href_style": "media-secondary-button.label"
+        },
+        "source": {
+          "icon": "media-icon",
+          "image": "media-image",
+          "intro": "media-intro",
+          "eyebrow": "media-eyebrow",
+          "heading": "media-heading",
+          "tooltip": "media-tooltip"
+        },
+        "overrides": {
+          "icon": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZGF0YS1hc3Ryby1jaWQtaGV1bTNmYWU9IiI+PHBhdGggZD0iTTUgMTJoMTRNMTMgNmw2IDYtNiA2IiBkYXRhLWFzdHJvLWNpZC1oZXVtM2ZhZT0iIj48L3BhdGg+PC9zdmc+",
+            "altText": ""
+          },
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/ede0bde8-a78d-4b9c-bb98-49589daa95dd/1050.jpg?v=1",
+            "altText": "Eggs frying in a cast iron skillet on a camp stove at sunrise"
+          },
+          "intro": {
+            "html": "If it isn&#x27;t the best pan you own, send it back — seasoning and all.",
+            "value": [
+              {
+                "_key": "MS5MoVLwKBlI",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ltFmUhltZe2N",
+                    "text": "If it isn't the best pan you own, send it back — seasoning and all.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "eyebrow": "Lifetime warranty",
+          "heading": "Cook on it for 60 days. Keep it for life.",
+          "tooltip": "Shop"
+        },
+        "componentId": "24413746-4ca8-4c20-9b1e-8a97234c885b"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "tigaJfCaywfmDdKL_HABo",
+      "type": "component",
+      "label": "Media with text",
+      "props": {
+        "bandAt": "|main|section|2",
+        "source": {
+          "image": "newsletter-image",
+          "intro": "newsletter-intro",
+          "heading": "newsletter-heading"
+        },
+        "overrides": {
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/e8174416-9af7-4177-8a08-fbdc5c6c8b52/900.jpg?v=1",
+            "altText": "A paella pan over a fire with friends reaching in with spoons"
+          },
+          "intro": {
+            "html": "One campfire recipe, one care tip and first word on new gear. No daily emails, ever.",
+            "value": [
+              {
+                "_key": "VYsvh8zXHLxm",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "MOQEhhoQ2LVq",
+                    "text": "One campfire recipe, one care tip and first word on new gear. No daily emails, ever.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "heading": "Recipes from the fire, once a month"
+        },
+        "componentId": "f89bfde6-972a-44cd-850e-aea915fcc1da"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "JVCZ7Ze5cGdNpxHSxB2kB",
+      "type": "component",
+      "label": "Contact form",
+      "props": {
+        "bandAt": "|main|section|4",
+        "source": {
+          "icon": "contact-icon",
+          "intro": "contact-intro",
+          "icon_2": "contact-icon-2",
+          "icon_3": "contact-icon-3",
+          "eyebrow": "contact-eyebrow",
+          "heading": "contact-heading",
+          "list_item": "contact-list-item",
+          "paragraph": "contact-paragraph",
+          "list_item_2": "contact-list-item-2",
+          "list_item_3": "contact-list-item-3"
+        },
+        "overrides": {
+          "icon": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48cGF0aCBkPSJNMyA3aDExdjlIM3pNMTQgMTBoNGwzIDN2M2gtNyIgZGF0YS1hc3Ryby1jaWQtaXRydHJzY2Q9IiI+PC9wYXRoPjxjaXJjbGUgY3g9IjciIGN5PSIxNy41IiByPSIxLjgiIGRhdGEtYXN0cm8tY2lkLWl0cnRyc2NkPSIiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3IiBjeT0iMTcuNSIgcj0iMS44IiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48L2NpcmNsZT48L3N2Zz4=",
+            "altText": ""
+          },
+          "intro": {
+            "html": "We partner with independent outfitters, kitchen shops and guiding companies. Tell us about your store and a member of our wholesale team will reply within two business days.",
+            "value": [
+              {
+                "_key": "0a6j50MGubRS",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "okxo1w3Lc3wZ",
+                    "text": "We partner with independent outfitters, kitchen shops and guiding companies. Tell us about your store and a member of our wholesale team will reply within two business days.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "icon_2": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48cmVjdCB4PSIzIiB5PSI1IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48L3JlY3Q+PHBhdGggZD0iTTE2IDN2NE04IDN2NE0zIDExaDE4TTEyIDE0djRNMTAuNSAxNS41aDIuNWExIDEgMCAwIDEgMCAyaC0yIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48L3BhdGg+PC9zdmc+",
+            "altText": ""
+          },
+          "icon_3": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48L3JlY3Q+PGNpcmNsZSBjeD0iOSIgY3k9IjEwIiByPSIyIiBkYXRhLWFzdHJvLWNpZC1pdHJ0cnNjZD0iIj48L2NpcmNsZT48cGF0aCBkPSJNMjEgMTZsLTUtNS05IDkiIGRhdGEtYXN0cm8tY2lkLWl0cnRyc2NkPSIiPjwvcGF0aD48L3N2Zz4=",
+            "altText": ""
+          },
+          "eyebrow": "Wholesale",
+          "heading": "Stock Caldera in your store",
+          "list_item": "Free freight on orders over $2,000",
+          "paragraph": {
+            "html": "<p>We only use your details to review your application. <a href=\"/privacy\">Privacy policy</a>.</p>",
+            "value": [
+              {
+                "_key": "ULwgBiCq6uPP",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Dnkt4PROrxGT",
+                    "text": "We only use your details to review your application. ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "W88CoMDNT7BR",
+                    "text": "Privacy policy",
+                    "_type": "span",
+                    "marks": [
+                      "NM5MqdKCkvyz"
+                    ]
+                  },
+                  {
+                    "_key": "X9ywKWrOnFBv",
+                    "text": ".",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "NM5MqdKCkvyz",
+                    "href": "/privacy",
+                    "_type": "link"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "list_item_2": "Net-30 terms from your second order",
+          "list_item_3": "Shelf talkers and a product photo library"
+        },
+        "componentId": "f820c9bf-028b-4603-a043-a4078673c556"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "ttQToTJe5c0A4o6CXdHjw",
+      "type": "component",
+      "label": "Conversionmultistepform",
+      "props": {
+        "bandAt": "|main|section|6",
+        "source": {
+          "intro": "conversionmultistepform-intro",
+          "label": "conversionmultistepform-label",
+          "heading": "conversionmultistepform-heading",
+          "list_item": "conversionmultistepform-list-item",
+          "paragraph": "conversionmultistepform-paragraph",
+          "list_item_2": "conversionmultistepform-list-item-2",
+          "list_item_3": "conversionmultistepform-list-item-3"
+        },
+        "overrides": {
+          "intro": {
+            "html": "Three short steps, about two minutes. Your physio reads this before you arrive, so the first session is all treatment.",
+            "value": [
+              {
+                "_key": "QW1LQWJOU9Pa",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "GMB6KOlFRd5l",
+                    "text": "Three short steps, about two minutes. Your physio reads this before you arrive, so the first session is all treatment.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "label": "Progress",
+          "heading": "Book your first visit",
+          "list_item": {
+            "html": "<p>1 About you</p>",
+            "value": [
+              {
+                "_key": "XzsZIzEe5xDp",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "BAvW7Iv8ZSaH",
+                    "text": "1 About you",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph": {
+            "html": "So we can confirm your appointment.",
+            "value": [
+              {
+                "_key": "OhTioVT5Ldc2",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zFUYYRTS5FVE",
+                    "text": "So we can confirm your appointment.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "list_item_2": {
+            "html": "<p>2 What brings you in</p>",
+            "value": [
+              {
+                "_key": "geOmQEhU6iVl",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "mDLe9Xddh5yk",
+                    "text": "2 What brings you in",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "list_item_3": {
+            "html": "<p>3 Paying for care</p>",
+            "value": [
+              {
+                "_key": "U56HMLJcSH9w",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Z6FW89h8cael",
+                    "text": "3 Paying for care",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        "componentId": "e51fe0e7-7b8f-4bbc-b457-b694afc012ef"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "1nNlPo1c0T5KTPEHdN_g4",
+      "type": "component",
+      "label": "Conversionbookingembed",
+      "props": {
+        "kept": {
+          "button_href": "BUTTON_LOOK_UNMAPPED",
+          "button_label": "BUTTON_LOOK_UNMAPPED",
+          "button_href_style": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|8",
+        "keptAt": {
+          "button_href": "conversionbookingembed-button.href",
+          "button_label": "conversionbookingembed-button.label",
+          "button_href_style": "conversionbookingembed-button.label"
+        },
+        "source": {
+          "cards": "conversionbookingembed-cards",
+          "intro": "conversionbookingembed-intro",
+          "heading": "conversionbookingembed-heading",
+          "paragraph": "conversionbookingembed-paragraph",
+          "subheading": "conversionbookingembed-subheading",
+          "paragraph_2": "conversionbookingembed-paragraph-2",
+          "paragraph_3": "conversionbookingembed-paragraph-3",
+          "paragraph_4": "conversionbookingembed-paragraph-4"
+        },
+        "overrides": {
+          "cards": [
+            {
+              "_key": "mlckx6dsrvm",
+              "list": [
+                {
+                  "_key": "mh0n2lcc0k5",
+                  "value": "2 hours"
+                },
+                {
+                  "_key": "mvm5ozmxlpj",
+                  "value": "1–6 guests"
+                },
+                {
+                  "_key": "m1qg2hnx42js",
+                  "value": "No deposit"
+                }
+              ],
+              "image": {
+                "url": "https://cdn.bettercms.ai/media/10f0e5de-0801-42f3-90c0-b33532b08ad1/900.jpg?v=1",
+                "altText": "A candlelit dining room with an open wood fire at the back"
+              },
+              "title": "Dining room",
+              "description": {
+                "html": "The full à la carte menu from the wood-fired hearth.",
+                "value": [
+                  {
+                    "_key": "64kXmXuDRYnt",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "hjHWJicLy7Z9",
+                        "text": "The full à la carte menu from the wood-fired hearth.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m1qvyxlgjypp",
+              "list": [
+                {
+                  "_key": "m1b59w4cxv5v",
+                  "value": "3 hours"
+                },
+                {
+                  "_key": "m1x6k87s6ho6",
+                  "value": "1–4 guests"
+                },
+                {
+                  "_key": "m2dultlkmiqm",
+                  "value": "$165 per person"
+                },
+                {
+                  "_key": "mx86yv8zp45",
+                  "value": "Deposit required"
+                }
+              ],
+              "image": {
+                "url": "https://cdn.bettercms.ai/media/1c623fed-d344-4406-9a86-431148170c90/900.jpg?v=1",
+                "altText": "Chef plating a course at a counter facing the hearth"
+              },
+              "title": "Chef's counter",
+              "description": {
+                "html": "Nine courses cooked in front of you by Chef Amara Osei and the team.",
+                "value": [
+                  {
+                    "_key": "nxRU80qDeSxz",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "kTsXtDB1RXgu",
+                        "text": "Nine courses cooked in front of you by Chef Amara Osei and the team.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            }
+          ],
+          "intro": {
+            "html": "Bookings open 30 days ahead at 10am. A few seats at the counter are always kept for walk-ins.",
+            "value": [
+              {
+                "_key": "WgjXLygALYz2",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5XmZGqEpjUI1",
+                    "text": "Bookings open 30 days ahead at 10am. A few seats at the counter are always kept for walk-ins.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "heading": "Reserve a table",
+          "paragraph": {
+            "html": "Reservations by Resy",
+            "value": [
+              {
+                "_key": "Toj8RKlqrMBx",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ymTuYROHxkhA",
+                    "text": "Reservations by Resy",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading": "Find a table",
+          "paragraph_2": {
+            "html": "Seven or more?",
+            "value": [
+              {
+                "_key": "ANbCE6R0jAHe",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "W6NqhIo07Oi7",
+                    "text": "Seven or more?",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_3": {
+            "html": "Cancel up to 24 hours ahead at no charge. Chef&#x27;s counter bookings take a $50 per person deposit, credited to your bill. Tell us about allergies when you book — the kitchen cooks without nuts on request.",
+            "value": [
+              {
+                "_key": "SCO0RiQYs298",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "vE0MG2EN6B5e",
+                    "text": "Cancel up to 24 hours ahead at no charge. Chef's counter bookings take a $50 per person deposit, credited to your bill. Tell us about allergies when you book — the kitchen cooks without nuts on request.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_4": {
+            "html": "<p>Prefer to call? <a href=\"tel:+15035550199\">(503) 555-0199</a></p>",
+            "value": [
+              {
+                "_key": "E0BEw6eFbZT0",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ZaP5SvbI6GKk",
+                    "text": "Prefer to call? ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "vYa2qZWjfkGQ",
+                    "text": "(503) 555-0199",
+                    "_type": "span",
+                    "marks": [
+                      "iPwo1bWhYQWv"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "iPwo1bWhYQWv",
+                    "href": "tel:+15035550199",
+                    "_type": "link"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        "componentId": "4adf4b45-e437-4a88-be32-9f3956d36db7"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "heL8QcZtZdXKOph6_VoOB",
+      "type": "component",
+      "label": "Features",
+      "props": {
+        "bandAt": "|main|section|10",
+        "source": {
+          "image": "conversionwaitlistreferral-image",
+          "intro": "conversionwaitlistreferral-intro",
+          "eyebrow": "conversionwaitlistreferral-eyebrow",
+          "heading": "conversionwaitlistreferral-heading",
+          "list_item": "conversionwaitlistreferral-list-item",
+          "paragraph": "conversionwaitlistreferral-paragraph",
+          "subheading": "conversionwaitlistreferral-subheading",
+          "list_item_2": "conversionwaitlistreferral-list-item-2",
+          "list_item_3": "conversionwaitlistreferral-list-item-3",
+          "paragraph_2": "conversionwaitlistreferral-paragraph-2"
+        },
+        "overrides": {
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/ccb60afd-41f7-4a01-979d-1b7f606b4b8b/1200.jpg?v=1",
+            "altText": "A cast iron dome oven glowing over a campfire with a blistered pizza inside"
+          },
+          "intro": {
+            "html": "A cast iron pizza oven that sits on any fire ring and hits 900°F in twenty minutes. The first run is 1,500 ovens, and the waitlist gets first access and launch pricing.",
+            "value": [
+              {
+                "_key": "0lOeX9vsn7Wn",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "KUu56qY4WwrZ",
+                    "text": "A cast iron pizza oven that sits on any fire ring and hits 900°F in twenty minutes. The first run is 1,500 ovens, and the waitlist gets first access and launch pricing.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "eyebrow": "Coming spring 2027",
+          "heading": "The Ember Pizza Oven",
+          "list_item": {
+            "html": "<p><span class=\"waitlist__friends\" data-astro-cid-d6qfdl46=\"\">1 friend</span> Move up 100 places</p>",
+            "value": [
+              {
+                "_key": "WWTEkWCXPKOG",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "I1G6QSh7RXSa",
+                    "text": "1 friend",
+                    "_type": "span",
+                    "marks": [
+                      "amNaIbJD00Yr"
+                    ]
+                  },
+                  {
+                    "_key": "CGOsTqYtjUOA",
+                    "text": " Move up 100 places",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "amNaIbJD00Yr",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-d6qfdl46": ""
+                    },
+                    "className": "waitlist__friends"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph": {
+            "html": "<p>Launching <strong>Spring 2027</strong></p>",
+            "value": [
+              {
+                "_key": "4jIhko1qqDnx",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "cVlZIaGyeepE",
+                    "text": "Launching ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "o3MbcIQoNPj2",
+                    "text": "Spring 2027",
+                    "_type": "span",
+                    "marks": [
+                      "strong"
+                    ]
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading": "Invite friends, move up",
+          "list_item_2": {
+            "html": "<p><span class=\"waitlist__friends\" data-astro-cid-d6qfdl46=\"\">3 friends</span> A free pizza peel ($45)</p>",
+            "value": [
+              {
+                "_key": "XZ43MVyHV2h3",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4gj8klR9HHRY",
+                    "text": "3 friends",
+                    "_type": "span",
+                    "marks": [
+                      "ttepClSGNQ8w"
+                    ]
+                  },
+                  {
+                    "_key": "tDe75IMm8Sxo",
+                    "text": " A free pizza peel ($45)",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "ttepClSGNQ8w",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-d6qfdl46": ""
+                    },
+                    "className": "waitlist__friends"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "list_item_3": {
+            "html": "<p><span class=\"waitlist__friends\" data-astro-cid-d6qfdl46=\"\">10 friends</span> Your oven ships in the first week</p>",
+            "value": [
+              {
+                "_key": "451YHhUxwhAt",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "UgsA9RryQkPj",
+                    "text": "10 friends",
+                    "_type": "span",
+                    "marks": [
+                      "IRNk9RmVTqK8"
+                    ]
+                  },
+                  {
+                    "_key": "aZCee6INggeo",
+                    "text": " Your oven ships in the first week",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "IRNk9RmVTqK8",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-d6qfdl46": ""
+                    },
+                    "className": "waitlist__friends"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_2": {
+            "html": "<p><strong>1,284</strong> people already on the list</p>",
+            "value": [
+              {
+                "_key": "eqmIudOf0OFD",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "qflOYVti0nth",
+                    "text": "1,284",
+                    "_type": "span",
+                    "marks": [
+                      "strong"
+                    ]
+                  },
+                  {
+                    "_key": "ptVBXfIeXA9h",
+                    "text": " people already on the list",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        "componentId": "b6860f56-7fd9-49e4-adfb-0abeb90695eb"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "sQa35Fzr2WW-udu2P-Hpw",
+      "type": "component",
+      "label": "Contact form · Talk Person",
+      "props": {
+        "kept": {
+          "button_href": "BUTTON_LOOK_UNMAPPED",
+          "button_label": "BUTTON_LOOK_UNMAPPED",
+          "button_2_href": "BUTTON_LOOK_UNMAPPED",
+          "button_3_href": "BUTTON_LOOK_UNMAPPED",
+          "button_2_label": "BUTTON_LOOK_UNMAPPED",
+          "button_3_label": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|12",
+        "keptAt": {
+          "button_href": "contact2-button.href",
+          "button_label": "contact2-button.label",
+          "button_2_href": "contact2-button-2.href",
+          "button_3_href": "contact2-button-3.href",
+          "button_2_label": "contact2-button-2.label",
+          "button_3_label": "contact2-button-3.label"
+        },
+        "source": {
+          "icon": "contact2-icon",
+          "link": "contact2-link",
+          "embed": "contact2-embed",
+          "intro": "contact2-intro",
+          "icon_2": "contact2-icon-2",
+          "icon_3": "contact2-icon-3",
+          "address": "contact2-address",
+          "heading": "contact2-heading",
+          "tooltip": "contact2-tooltip",
+          "paragraph": "contact2-paragraph",
+          "subheading": "contact2-subheading",
+          "paragraph_2": "contact2-paragraph-2",
+          "paragraph_3": "contact2-paragraph-3",
+          "subheading_2": "contact2-subheading-2",
+          "subheading_3": "contact2-subheading-3",
+          "subheading_4": "contact2-subheading-4"
+        },
+        "overrides": {
+          "icon": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC1neXV4YXIzaz0iIj48cmVjdCB4PSIzIiB5PSI1IiB3aWR0aD0iMTgiIGhlaWdodD0iMTQiIHJ4PSIyIiBkYXRhLWFzdHJvLWNpZC1neXV4YXIzaz0iIj48L3JlY3Q+PHBhdGggZD0iTTMgN2w5IDYgOS02IiBkYXRhLWFzdHJvLWNpZC1neXV4YXIzaz0iIj48L3BhdGg+PC9zdmc+",
+            "altText": ""
+          },
+          "link": "Live on weekdays",
+          "embed": "https://www.openstreetmap.org/export/embed.html?bbox=-121.3233%2C44.0546%2C-121.3033%2C44.0646&layer=mapnik&marker=44.0596%2C-121.3133",
+          "intro": {
+            "html": "Our customer team works from the Bend foundry. We answer every email ourselves, usually the same day.",
+            "value": [
+              {
+                "_key": "1rlfqcZvdch5",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "SF4kMPtU2mYG",
+                    "text": "Our customer team works from the Bend foundry. We answer every email ourselves, usually the same day.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "icon_2": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC1neXV4YXIzaz0iIj48cGF0aCBkPSJNNSA0aDRsMiA1LTIuNSAxLjVhMTEgMTEgMCAwIDAgNSA1TDE1IDEzbDUgMnY0YTIgMiAwIDAgMS0yIDJBMTYgMTYgMCAwIDEgMyA2YTIgMiAwIDAgMSAyLTIiIGRhdGEtYXN0cm8tY2lkLWd5dXhhcjNrPSIiPjwvcGF0aD48L3N2Zz4=",
+            "altText": ""
+          },
+          "icon_3": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC1neXV4YXIzaz0iIj48cGF0aCBkPSJNNCAyMGwxLjMtMy45QTggOCAwIDEgMSA4IDE5eiIgZGF0YS1hc3Ryby1jaWQtZ3l1eGFyM2s9IiI+PC9wYXRoPjwvc3ZnPg==",
+            "altText": ""
+          },
+          "address": {
+            "html": "Caldera Foundry &amp; Shop<br/>1020 NW Wall St<br/>Bend, OR 97703",
+            "value": [
+              {
+                "_key": "rRqKtOs9zuuu",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "BqQVDtT1TaDW",
+                    "text": "Caldera Foundry & Shop",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "11jPPWArf00H",
+                    "text": "\n",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "1Xk9MigfMhHe",
+                    "text": "1020 NW Wall St",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "TSude4tDZ0h0",
+                    "text": "\n",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "NxfnBaXt3Zln",
+                    "text": "Bend, OR 97703",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "heading": "Talk to a person",
+          "tooltip": "Map showing Caldera Foundry at 1020 NW Wall St, Bend",
+          "paragraph": {
+            "html": "Mon–Fri, 8am–5pm PT · Replies within a day",
+            "value": [
+              {
+                "_key": "G92yLWJg7bur",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "dRwIW7VGcZ2a",
+                    "text": "Mon–Fri, 8am–5pm PT · Replies within a day",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading": "Orders and returns",
+          "paragraph_2": {
+            "html": "Mon–Fri, 9am–4pm PT",
+            "value": [
+              {
+                "_key": "Q8CGMdtK4Shh",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "hQ16sbMdSIfj",
+                    "text": "Mon–Fri, 9am–4pm PT",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_3": {
+            "html": "Replies in a few minutes",
+            "value": [
+              {
+                "_key": "zLIeUA6tzokd",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "TNMkaKpaEzLp",
+                    "text": "Replies in a few minutes",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading_2": "Call the foundry",
+          "subheading_3": "Chat with us",
+          "subheading_4": "Wholesale"
+        },
+        "componentId": "db546414-8a88-446a-be1b-fa40c5f680fc"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "SjGfVT4Wc1neuVzdAijre",
+      "type": "component",
+      "label": "Media with text · First Pan",
+      "props": {
+        "kept": {
+          "button_href": "BUTTON_LOOK_UNMAPPED",
+          "button_label": "BUTTON_LOOK_UNMAPPED",
+          "button_href_style": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|14",
+        "keptAt": {
+          "button_href": "cards-button.href",
+          "button_label": "cards-button.label",
+          "button_href_style": "cards-button.label"
+        },
+        "source": {
+          "image": "cards-image",
+          "intro": "cards-intro",
+          "heading": "cards-heading"
+        },
+        "overrides": {
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/495ef2e9-6833-44e5-b354-dde13d23f2e3/1000.jpg?v=1",
+            "altText": "Three Caldera pans laid out on a picnic table beside a lake"
+          },
+          "intro": {
+            "html": "Four quick questions about how you cook. We&#x27;ll match you with one piece of Caldera that will earn its place.",
+            "value": [
+              {
+                "_key": "p0LpUM9OAE3W",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "te1roFmbBwjE",
+                    "text": "Four quick questions about how you cook. We'll match you with one piece of Caldera that will earn its place.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "heading": "Find your first pan"
+        },
+        "componentId": "a3a2ce98-3795-499c-b06b-1a68ac8543b6"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "VjcYsWJ9kd938JnirgJts",
+      "type": "component",
+      "props": {
+        "bind": "modal",
+        "componentId": ""
+      }
+    },
+    {
+      "id": "3bNiQ-uz-pfrDjbWV4iIe",
+      "type": "component",
+      "label": "Cards · 60-day Returns",
+      "props": {
+        "kept": {
+          "primary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "primary_button_label": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_label": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|18",
+        "keptAt": {
+          "primary_button_href": "conversiontrustbadges-primary-button.href",
+          "primary_button_label": "conversiontrustbadges-primary-button.label",
+          "secondary_button_href": "conversiontrustbadges-secondary-button.href",
+          "secondary_button_label": "conversiontrustbadges-secondary-button.label"
+        },
+        "source": {
+          "icon": "conversiontrustbadges-icon",
+          "list": "conversiontrustbadges-list",
+          "image": "conversiontrustbadges-image",
+          "label": "conversiontrustbadges-label",
+          "icon_2": "conversiontrustbadges-icon-2",
+          "icon_3": "conversiontrustbadges-icon-3",
+          "icon_4": "conversiontrustbadges-icon-4",
+          "heading": "conversiontrustbadges-heading",
+          "tooltip": "conversiontrustbadges-tooltip",
+          "paragraph": "conversiontrustbadges-paragraph",
+          "subheading": "conversiontrustbadges-subheading",
+          "paragraph_2": "conversiontrustbadges-paragraph-2",
+          "paragraph_3": "conversiontrustbadges-paragraph-3",
+          "paragraph_4": "conversiontrustbadges-paragraph-4",
+          "paragraph_5": "conversiontrustbadges-paragraph-5",
+          "subheading_2": "conversiontrustbadges-subheading-2"
+        },
+        "overrides": {
+          "icon": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC03b2ppeGdmcz0iIj48cGF0aCBkPSJNOS44IDkuMmEzLjkgMy45IDAgMSAwIDAgNS42TDEyIDEybDIuMi0yLjhhMy45IDMuOSAwIDEgMSAwIDUuNkwxMiAxMnoiIGRhdGEtYXN0cm8tY2lkLTdvaml4Z2ZzPSIiPjwvcGF0aD48L3N2Zz4=",
+            "altText": ""
+          },
+          "list": [
+            {
+              "_key": "mktyhfpo4ee",
+              "value": "Visa"
+            },
+            {
+              "_key": "myj0uieeefq",
+              "value": "Mastercard"
+            },
+            {
+              "_key": "m84fqzinrtj",
+              "value": "Amex"
+            },
+            {
+              "_key": "m19hk79y5t3p",
+              "value": "Apple Pay"
+            },
+            {
+              "_key": "m29fer448pew",
+              "value": "Shop Pay"
+            },
+            {
+              "_key": "mta0yl15j54",
+              "value": "PayPal"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/9b3c6adc-397d-416e-bed8-f00791f04f84/240.jpg?v=1",
+            "altText": "1% for the Planet member"
+          },
+          "label": "Accepted payment methods",
+          "icon_2": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC03b2ppeGdmcz0iIj48cGF0aCBkPSJNOSAxNGwtNC00IDQtNCIgZGF0YS1hc3Ryby1jaWQtN29qaXhnZnM9IiI+PC9wYXRoPjxwYXRoIGQ9Ik01IDEwaDExYTQgNCAwIDEgMSAwIDhoLTEiIGRhdGEtYXN0cm8tY2lkLTdvaml4Z2ZzPSIiPjwvcGF0aD48L3N2Zz4=",
+            "altText": ""
+          },
+          "icon_3": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC03b2ppeGdmcz0iIj48cGF0aCBkPSJNMyA3aDExdjlIM3pNMTQgMTBoNGwzIDN2M2gtNyIgZGF0YS1hc3Ryby1jaWQtN29qaXhnZnM9IiI+PC9wYXRoPjxjaXJjbGUgY3g9IjciIGN5PSIxNy41IiByPSIxLjgiIGRhdGEtYXN0cm8tY2lkLTdvaml4Z2ZzPSIiPjwvY2lyY2xlPjxjaXJjbGUgY3g9IjE3IiBjeT0iMTcuNSIgcj0iMS44IiBkYXRhLWFzdHJvLWNpZC03b2ppeGdmcz0iIj48L2NpcmNsZT48L3N2Zz4=",
+            "altText": ""
+          },
+          "icon_4": {
+            "url": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkYXRhLWFzdHJvLWNpZC03b2ppeGdmcz0iIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjExIiByPSIzIiBkYXRhLWFzdHJvLWNpZC03b2ppeGdmcz0iIj48L2NpcmNsZT48cGF0aCBkPSJNMTIgMjFzLTctNi4yLTctMTFhNyA3IDAgMCAxIDE0IDBjMCA0LjgtNyAxMS03IDExeiIgZGF0YS1hc3Ryby1jaWQtN29qaXhnZnM9IiI+PC9wYXRoPjwvc3ZnPg==",
+            "altText": ""
+          },
+          "heading": "60-day returns",
+          "tooltip": "Warranty",
+          "paragraph": {
+            "html": "If it cracks or warps, we replace it. No receipt needed.",
+            "value": [
+              {
+                "_key": "bCp6ZdEYKosJ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "XxTT7DI3OYtw",
+                    "text": "If it cracks or warps, we replace it. No receipt needed.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading": "Free shipping over $80",
+          "paragraph_2": {
+            "html": "Even if you&#x27;ve cooked in it.",
+            "value": [
+              {
+                "_key": "EBjn5MbtvZeF",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "NrL28aW6oUTF",
+                    "text": "Even if you've cooked in it.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_3": {
+            "html": "Contiguous US, plastic-free packaging.",
+            "value": [
+              {
+                "_key": "2nVp2Zc3NlsN",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "RYs6X1o7igxZ",
+                    "text": "Contiguous US, plastic-free packaging.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_4": {
+            "html": "1% of every sale funds public-lands conservation.",
+            "value": [
+              {
+                "_key": "sh6fGbY6w9EP",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4K0HL4RbyuM2",
+                    "text": "1% of every sale funds public-lands conservation.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_5": {
+            "html": "<p><span class=\"trust__stars\" data-astro-cid-7ojixgfs=\"\">★★★★★</span><strong data-astro-cid-7ojixgfs=\"\">4.9 out of 5</strong> from 3,812 reviews on Okendo</p>",
+            "value": [
+              {
+                "_key": "RuyD0b4QM4U6",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "DBDbEYaYfNv6",
+                    "text": "★★★★★",
+                    "_type": "span",
+                    "marks": [
+                      "t0bBNWZ0SKd9"
+                    ]
+                  },
+                  {
+                    "_key": "pORrxgnMyKBO",
+                    "text": "4.9 out of 5",
+                    "_type": "span",
+                    "marks": [
+                      "uC55q821wYt9"
+                    ]
+                  },
+                  {
+                    "_key": "SS5P2xIEnot7",
+                    "text": " from 3,812 reviews on Okendo",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "t0bBNWZ0SKd9",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-7ojixgfs": ""
+                    },
+                    "className": "trust__stars"
+                  },
+                  {
+                    "tag": "strong",
+                    "_key": "uC55q821wYt9",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-7ojixgfs": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading_2": "Poured in Bend, Oregon"
+        },
+        "componentId": "78c39854-6f92-44fe-8532-15056dd9905e"
+      },
+      "labelSource": "derived"
+    }
+  ]
+}

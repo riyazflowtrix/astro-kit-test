@@ -1,0 +1,781 @@
+{
+  "id": "4eb20637-6af3-461c-822f-33a5782dce0b",
+  "model": "docs-page",
+  "slug": "docs-page",
+  "locale": null,
+  "data": {
+    "faq-code": "curl https://api.ledgerline.com/v2/close-groups \\  -H \"Authorization: Bearer $LEDGERLINE_KEY\" \\  -H \"Content-Type: application/json\" \\  -d '{    \"name\": \"Northbeam group\",    \"parent\": \"ent_northbeam_inc\",    \"entities\": [\"ent_northbeam_uk\", \"ent_northbeam_ca\"]  }'",
+    "faq-text": "Beta",
+    "faq-intro": {
+      "html": "Group subsidiaries under a parent, run one checklist, and let Ledgerline post intercompany eliminations for you.",
+      "value": [
+        {
+          "_key": "nVXioE4b7c7o",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "mgHebn9hB2zw",
+              "text": "Group subsidiaries under a parent, run one checklist, and let Ledgerline post intercompany eliminations for you.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-items": {
+      "repeatable": [
+        {
+          "_id": "oS8YMABRJn",
+          "_key": "m1mbseerbdbl",
+          "answer": "",
+          "button": {
+            "href": "/docs/month-end-checklist",
+            "label": "Month-end checklist"
+          }
+        },
+        {
+          "_id": "2FB3Ev7nLy",
+          "_key": "m1vaex3p1wlz",
+          "answer": "",
+          "button": {
+            "href": "/docs/bank-reconciliation",
+            "label": "Bank reconciliation"
+          }
+        },
+        {
+          "_id": "VWuZd3GdqJ",
+          "_key": "m1m9dtuzm1k4",
+          "answer": "Beta",
+          "button": {
+            "href": "/docs/multi-entity-close",
+            "label": "Multi-entity close"
+          }
+        },
+        {
+          "_id": "usdPkfnHfA",
+          "_key": "mh29m69i1ls",
+          "answer": "",
+          "button": {
+            "href": "/docs/lock-periods",
+            "label": "Lock periods"
+          }
+        }
+      ]
+    },
+    "faq-label": "Language",
+    "faq-links": {
+      "repeatable": [
+        {
+          "_id": "LcvsX-6qqj",
+          "_key": "mwbvf4dwix8",
+          "button": {
+            "href": "/docs/quickstart",
+            "label": "Quickstart"
+          }
+        },
+        {
+          "_id": "kaYMPymhNf",
+          "_key": "m1szd6ca1jp4",
+          "button": {
+            "href": "/docs/authentication",
+            "label": "Authentication"
+          }
+        },
+        {
+          "_id": "ZjLc2hWsu1",
+          "_key": "mbjll38co41",
+          "button": {
+            "href": "/docs/entities",
+            "label": "Entities and currencies"
+          }
+        }
+      ]
+    },
+    "faq-answer": {
+      "html": "Getting started",
+      "value": [
+        {
+          "_key": "sUlU6bAnxuoS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "RiDFfl1TtfBt",
+              "text": "Getting started",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-button": {
+      "href": "/docs/consolidated-reports",
+      "label": "Consolidated reports"
+    },
+    "faq-code-2": "import { Ledgerline } from \"@ledgerline/node\";const ll = new Ledgerline(process.env.LEDGERLINE_KEY!);await ll.closeGroups.create({  name: \"Northbeam group\",  parent: \"ent_northbeam_inc\",  entities: [\"ent_northbeam_uk\", \"ent_northbeam_ca\"],});",
+    "faq-code-3": "from ledgerline import Ledgerlinell = Ledgerline(os.environ[\"LEDGERLINE_KEY\"])ll.close_groups.create(    name=\"Northbeam group\",    parent=\"ent_northbeam_inc\",    entities=[\"ent_northbeam_uk\", \"ent_northbeam_ca\"],)",
+    "faq-text-2": "Previous",
+    "faq-text-3": "← Bank reconciliation",
+    "faq-text-4": "Next",
+    "faq-text-5": "Lock periods →",
+    "faq-items-2": {
+      "repeatable": [
+        {
+          "_id": "buAnBJ3T2o",
+          "_key": "m1d6mm5mtllu",
+          "table-cell": {
+            "html": "Bank reconciliation",
+            "value": [
+              {
+                "_key": "ras6g82ALnC1",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "p71u5whtlSva",
+                    "text": "Bank reconciliation",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-b": {
+            "html": "Each entity",
+            "value": [
+              {
+                "_key": "lFAPb8j5Lnyl",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "tf3linZD0TzE",
+                    "text": "Each entity",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "y2wrmGWr3r",
+          "_key": "mvl7ilxk722",
+          "table-cell": {
+            "html": "Intercompany eliminations",
+            "value": [
+              {
+                "_key": "5yNZutgHpOq4",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zHWKlbaA09yl",
+                    "text": "Intercompany eliminations",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-b": {
+            "html": "The parent",
+            "value": [
+              {
+                "_key": "DL2YMVpKQRxM",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "hHxeSwCUzDXk",
+                    "text": "The parent",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "lMCbZUvucg",
+          "_key": "m12msc8ay1ve",
+          "table-cell": {
+            "html": "Consolidated reports",
+            "value": [
+              {
+                "_key": "x2gv9Dc2CuCG",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "SQ1n9OLzQ4dL",
+                    "text": "Consolidated reports",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "table-cell-b": {
+            "html": "The parent",
+            "value": [
+              {
+                "_key": "sTXoD4FjRLnF",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "KoLMTCkzvR82",
+                    "text": "The parent",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "faq-items-3": {
+      "repeatable": [
+        {
+          "_id": "_I-bm6IWl4",
+          "_key": "m1ycw8mi2uop",
+          "link": "Before you start",
+          "link-b": ""
+        },
+        {
+          "_id": "jX-isf5sWJ",
+          "_key": "m1kylmthwd1v",
+          "link": "Create a close group",
+          "link-b": "Order of operations"
+        },
+        {
+          "_id": "9Cx63jkutI",
+          "_key": "mpdhwoe7r9t",
+          "link": "Troubleshooting",
+          "link-b": ""
+        }
+      ]
+    },
+    "faq-answer-2": {
+      "html": "Closing",
+      "value": [
+        {
+          "_key": "m5GF60dXUrtf",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "QQzQhEPeleQd",
+              "text": "Closing",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-answer-3": {
+      "html": "Reporting",
+      "value": [
+        {
+          "_key": "qG0rRqnEImto",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "DV3WotjHQwuP",
+              "text": "Reporting",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-answer-4": {
+      "html": "Check that both sides of the intercompany pair use mapped accounts. Unmapped lines are skipped and listed in the close report.",
+      "value": [
+        {
+          "_key": "OILMiPWjhss0",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "PE6auaYGZb02",
+              "text": "Check that both sides of the intercompany pair use mapped accounts. Unmapped lines are skipped and listed in the close report.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-button-2": {
+      "href": "/docs/audit-evidence",
+      "label": "Audit evidence"
+    },
+    "faq-button-3": {
+      "href": "/docs",
+      "label": "Docs"
+    },
+    "faq-button-4": {
+      "href": "/docs/closing",
+      "label": "Closing"
+    },
+    "faq-button-5": {
+      "href": "https://github.com/ledgerline/docs/blob/main/guides/multi-entity-close.mdx",
+      "label": "Edit this page on GitHub ↗"
+    },
+    "faq-headline": "Close several entities at once",
+    "faq-question": "Docs menu",
+    "faq-link-href": "/docs/bank-reconciliation",
+    "faq-list-item": {
+      "html": "Multi-entity close",
+      "value": [
+        {
+          "_key": "hwPlC0B7s7qM",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "NqgKGDwOcAJw",
+              "text": "Multi-entity close",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph": {
+      "html": "<p><span class=\"badge\" data-astro-cid-7ehmpssb=\"\">Beta</span><span data-astro-cid-7ehmpssb=\"\">API version <code data-astro-cid-7ehmpssb=\"\">2026-09-01</code></span><span data-astro-cid-7ehmpssb=\"\">Last reviewed <time datetime=\"2026-09-29\" data-astro-cid-7ehmpssb=\"\">29 September 2026</time></span></p>",
+      "value": [
+        {
+          "_key": "XfYfRZBaCnOo",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "07oZHJIj6rC1",
+              "text": "Beta",
+              "_type": "span",
+              "marks": [
+                "8orCcQZS07Aw"
+              ]
+            },
+            {
+              "_key": "kbLxVlxWrnwC",
+              "text": "API version ",
+              "_type": "span",
+              "marks": [
+                "VS8FStYoFv8u"
+              ]
+            },
+            {
+              "_key": "FovpOqHU1Tdi",
+              "text": "2026-09-01",
+              "_type": "span",
+              "marks": [
+                "VS8FStYoFv8u",
+                "kddmNmhhaIvx"
+              ]
+            },
+            {
+              "_key": "bbixkurYTBaC",
+              "text": "Last reviewed ",
+              "_type": "span",
+              "marks": [
+                "ElajwwubycHH"
+              ]
+            },
+            {
+              "_key": "NrbEq9i6u3Bw",
+              "text": "29 September 2026",
+              "_type": "span",
+              "marks": [
+                "ElajwwubycHH",
+                "CdJrMPqgCiXy"
+              ]
+            }
+          ],
+          "markDefs": [
+            {
+              "tag": "span",
+              "_key": "8orCcQZS07Aw",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-7ehmpssb": ""
+              },
+              "className": "badge"
+            },
+            {
+              "tag": "code",
+              "_key": "kddmNmhhaIvx",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-7ehmpssb": ""
+              }
+            },
+            {
+              "tag": "span",
+              "_key": "VS8FStYoFv8u",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-7ehmpssb": ""
+              }
+            },
+            {
+              "tag": "time",
+              "_key": "CdJrMPqgCiXy",
+              "_type": "styled",
+              "attrs": {
+                "datetime": "2026-09-29",
+                "data-astro-cid-7ehmpssb": ""
+              }
+            },
+            {
+              "tag": "span",
+              "_key": "ElajwwubycHH",
+              "_type": "styled",
+              "attrs": {
+                "data-astro-cid-7ehmpssb": ""
+              }
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-question-2": "Eliminations didn't post",
+    "faq-subheading": "Before you start",
+    "faq-aside-label": "On this page",
+    "faq-link-2-href": "/docs/lock-periods",
+    "faq-list-item-2": {
+      "html": "Every entity has a functional currency set.",
+      "value": [
+        {
+          "_key": "n2mWR7h6kom4",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "fWwQWDRpB9zA",
+              "text": "Every entity has a functional currency set.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-list-item-3": {
+      "html": "<p>Intercompany accounts are mapped in <a href=\"/guides/intercompany-mapping\">Intercompany mapping</a>.</p>",
+      "value": [
+        {
+          "_key": "iWirNyXRr56m",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Kwna9DCThgkR",
+              "text": "Intercompany accounts are mapped in ",
+              "_type": "span",
+              "marks": []
+            },
+            {
+              "_key": "GL0rRS9dS7R3",
+              "text": "Intercompany mapping",
+              "_type": "span",
+              "marks": [
+                "PFJDd6rdQZNE"
+              ]
+            },
+            {
+              "_key": "8zdvNVjeki7e",
+              "text": ".",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "PFJDd6rdQZNE",
+              "href": "/guides/intercompany-mapping",
+              "_type": "link"
+            }
+          ]
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-2": {
+      "html": "Multi-entity close is in beta. The API shape is stable; the dashboard checklist may change before general availability in Q1 2027.",
+      "value": [
+        {
+          "_key": "pkNqQxSF2oxz",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "pTRJMGewHBcG",
+              "text": "Multi-entity close is in beta. The API shape is stable; the dashboard checklist may change before general availability in Q1 2027.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-3": {
+      "html": "Multi-entity close lets a parent company close every subsidiary from one checklist. Each entity keeps its own ledger; the checklist and eliminations are shared.",
+      "value": [
+        {
+          "_key": "75rXN4tdj08e",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "ymIHvxsTjKVL",
+              "text": "Multi-entity close lets a parent company close every subsidiary from one checklist. Each entity keeps its own ledger; the checklist and eliminations are shared.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-4": {
+      "html": "Available on Scale and Enterprise",
+      "value": [
+        {
+          "_key": "IPf2UKdLtA25",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "zd82ItpWENf6",
+              "text": "Available on Scale and Enterprise",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-5": {
+      "html": "Multi-entity close needs at least two entities with the same fiscal calendar.",
+      "value": [
+        {
+          "_key": "DLdw0rSXHpgS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "dAQLYgnuMth4",
+              "text": "Multi-entity close needs at least two entities with the same fiscal calendar.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-6": {
+      "html": "A close group is the parent and the entities it closes. Create one from the dashboard or the API.",
+      "value": [
+        {
+          "_key": "5uJ0mQ1HC3aJ",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "vfbrmp2o3wak",
+              "text": "A close group is the parent and the entities it closes. Create one from the dashboard or the API.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-7": {
+      "html": "Create a close group",
+      "value": [
+        {
+          "_key": "WfGniG4HUn9q",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "Ba6g0knB1h5P",
+              "text": "Create a close group",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-8": {
+      "html": "create-close-group.ts",
+      "value": [
+        {
+          "_key": "foA001cMOyBa",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "unS1HVQ4sPy0",
+              "text": "create-close-group.ts",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-9": {
+      "html": "create_close_group.py",
+      "value": [
+        {
+          "_key": "N8v9xULRXZtO",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "XXbiIMGezBIT",
+              "text": "create_close_group.py",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-button-label": "cURL",
+    "faq-paragraph-10": {
+      "html": "Lock periods last",
+      "value": [
+        {
+          "_key": "d9QC86YLfbYT",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "lqwLkfGgkb0b",
+              "text": "Lock periods last",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-11": {
+      "html": "Locking an entity before eliminations post blocks them. Lock the parent after every child.",
+      "value": [
+        {
+          "_key": "h7sIaQFfCwSS",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "BiY2W8yoy5OO",
+              "text": "Locking an entity before eliminations post blocks them. Lock the parent after every child.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-paragraph-12": {
+      "html": "On this page",
+      "value": [
+        {
+          "_key": "j1o0xOcACKOU",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "0aQgI4erajsy",
+              "text": "On this page",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "faq-subheading-2": "Create a close group",
+    "faq-subheading-3": "Order of operations",
+    "faq-subheading-4": "Troubleshooting",
+    "faq-table-heading": "Step",
+    "faq-button-label-2": "Node.js",
+    "faq-button-label-3": "Python",
+    "faq-button-label-4": "Copy",
+    "faq-button-label-5": "Copy code",
+    "faq-table-heading-2": "Runs on",
+    "faq-navigation-label": "Docs",
+    "faq-navigation-label-2": "Previous and next pages"
+  }
+}

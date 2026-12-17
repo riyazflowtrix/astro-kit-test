@@ -1,0 +1,1070 @@
+{
+  "id": "2059fc75-c6c4-4bdc-9002-a56798d63765",
+  "slug": "event-detail",
+  "title": "Signal Summit 2027 · Kit Site",
+  "blocks": [
+    {
+      "id": "NrPw9S56edPuWwISIOUNa",
+      "type": "component",
+      "label": "Hero",
+      "props": {
+        "kept": {
+          "primary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "primary_button_label": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_label": "BUTTON_LOOK_UNMAPPED",
+          "primary_button_href_style": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_href_style": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|0",
+        "keptAt": {
+          "primary_button_href": "pricing-primary-button.href",
+          "primary_button_label": "pricing-primary-button.label",
+          "secondary_button_href": "pricing-secondary-button.href",
+          "secondary_button_label": "pricing-secondary-button.label",
+          "primary_button_href_style": "pricing-primary-button.label",
+          "secondary_button_href_style": "pricing-secondary-button.label"
+        },
+        "source": {
+          "body": "pricing-body",
+          "link": "pricing-link",
+          "text": "pricing-text",
+          "badge": "pricing-badge",
+          "cards": "pricing-cards",
+          "image": "pricing-image",
+          "items": "pricing-items",
+          "label": "pricing-label",
+          "price": "pricing-price",
+          "link_2": "pricing-link-2",
+          "list_2": "pricing-list-2",
+          "text_2": "pricing-text-2",
+          "text_3": "pricing-text-3",
+          "badge_2": "pricing-badge-2",
+          "price_2": "pricing-price-2",
+          "features": "pricing-features",
+          "headline": "pricing-headline",
+          "paragraph": "pricing-paragraph",
+          "plan_name": "pricing-plan-name",
+          "subheading": "pricing-subheading",
+          "description": "pricing-description",
+          "paragraph_2": "pricing-paragraph-2",
+          "paragraph_3": "pricing-paragraph-3",
+          "paragraph_4": "pricing-paragraph-4",
+          "paragraph_5": "pricing-paragraph-5",
+          "paragraph_6": "pricing-paragraph-6",
+          "paragraph_7": "pricing-paragraph-7",
+          "paragraph_8": "pricing-paragraph-8",
+          "paragraph_9": "pricing-paragraph-9",
+          "plan_name_2": "pricing-plan-name-2",
+          "button_label": "pricing-button-label",
+          "paragraph_10": "pricing-paragraph-10",
+          "paragraph_11": "pricing-paragraph-11",
+          "paragraph_12": "pricing-paragraph-12",
+          "paragraph_13": "pricing-paragraph-13",
+          "paragraph_14": "pricing-paragraph-14",
+          "paragraph_15": "pricing-paragraph-15",
+          "subheading_2": "pricing-subheading-2",
+          "subheading_3": "pricing-subheading-3",
+          "subheading_4": "pricing-subheading-4",
+          "subheading_5": "pricing-subheading-5",
+          "subheading_6": "pricing-subheading-6",
+          "subheading_7": "pricing-subheading-7",
+          "description_2": "pricing-description-2",
+          "button_label_2": "pricing-button-label-2"
+        },
+        "overrides": {
+          "body": {
+            "html": "<p class=\"event__tags\"><span class=\"badge\" data-astro-cid-wzf4e3af=\"\">Keynote</span></p><h3 id=\"the-latency-budget-nobody-wrote-down\">The latency budget nobody wrote down</h3><p class=\"event__tags\">Mira Tanaka</p><p class=\"event__tags\">Every real-time product has a latency budget. Most teams discover theirs in an incident review.</p><p class=\"event__tags\">Main stage</p>",
+            "value": [
+              {
+                "_key": "QMEpbKAayMiX",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "I6wmG2UMF5YZ",
+                    "text": "Keynote",
+                    "_type": "span",
+                    "marks": [
+                      "f4mYmi0ekVGL"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "f4mYmi0ekVGL",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-wzf4e3af": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              },
+              {
+                "_key": "ck76t4TXMSKZ",
+                "_type": "block",
+                "style": "h3",
+                "children": [
+                  {
+                    "_key": "g4g53N4nL0TM",
+                    "text": "The latency budget nobody wrote down",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              },
+              {
+                "_key": "p9SuFFxRpbx5",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "wesXQOTQfS7p",
+                    "text": "Mira Tanaka",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              },
+              {
+                "_key": "pfxe5fvgb3Aw",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yxXXsAbq2qOm",
+                    "text": "Every real-time product has a latency budget. Most teams discover theirs in an incident review.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              },
+              {
+                "_key": "fugtCsO2OEN3",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "c4kJXV7Yuu1b",
+                    "text": "Main stage",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "link": "Get tickets",
+          "text": "About",
+          "badge": "Sold out",
+          "cards": [
+            {
+              "_key": "m2dliqqmnnfe",
+              "text": {
+                "html": "<p><span class=\"badge\" data-astro-cid-wzf4e3af=\"\">Talk</span> <span class=\"event__chip\" data-astro-cid-wzf4e3af=\"\">Build track</span> <span class=\"event__chip\" data-astro-cid-wzf4e3af=\"\">Advanced</span></p>",
+                "value": [
+                  {
+                    "_key": "X1zRjDylu8IA",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "6PBjNFZT93mR",
+                        "text": "Talk",
+                        "_type": "span",
+                        "marks": [
+                          "okIgHKcU6V5Q"
+                        ]
+                      },
+                      {
+                        "_key": "B0FW8RUcms6t",
+                        "text": " ",
+                        "_type": "span",
+                        "marks": []
+                      },
+                      {
+                        "_key": "wT0aq29zif92",
+                        "text": "Build track",
+                        "_type": "span",
+                        "marks": [
+                          "XzXURE98S4Tw"
+                        ]
+                      },
+                      {
+                        "_key": "1ELrgcZuGXys",
+                        "text": " ",
+                        "_type": "span",
+                        "marks": []
+                      },
+                      {
+                        "_key": "60DFrtn7rSN2",
+                        "text": "Advanced",
+                        "_type": "span",
+                        "marks": [
+                          "jhWzoEiY1FMx"
+                        ]
+                      }
+                    ],
+                    "markDefs": [
+                      {
+                        "tag": "span",
+                        "_key": "okIgHKcU6V5Q",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "badge"
+                      },
+                      {
+                        "tag": "span",
+                        "_key": "XzXURE98S4Tw",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "event__chip"
+                      },
+                      {
+                        "tag": "span",
+                        "_key": "jhWzoEiY1FMx",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "event__chip"
+                      }
+                    ]
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "title": "CRDTs in production: three years in",
+              "text_b": {
+                "html": "Dev Patel",
+                "value": [
+                  {
+                    "_key": "81hh0oxTDp8h",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "gNcKDNskEVWx",
+                        "text": "Dev Patel",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "text_c": {
+                "html": "What we got wrong about merge semantics, and what we&#x27;d do again.",
+                "value": [
+                  {
+                    "_key": "KKisVbPevQJi",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "5lhWzEinRBrd",
+                        "text": "What we got wrong about merge semantics, and what we'd do again.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "text_d": {
+                "html": "Hall B",
+                "value": [
+                  {
+                    "_key": "ooOfMInAGuU0",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "n5egztQ9QIag",
+                        "text": "Hall B",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "description": {
+                "html": "10:00–10:40",
+                "value": [
+                  {
+                    "_key": "lydIIOh75Vjk",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "2lhTKnACo3Bq",
+                        "text": "10:00–10:40",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m107i2jv7b75",
+              "text": {
+                "html": "<p><span class=\"badge\" data-astro-cid-wzf4e3af=\"\">Workshop</span> <span class=\"event__chip\" data-astro-cid-wzf4e3af=\"\">Build track</span> <span class=\"event__chip\" data-astro-cid-wzf4e3af=\"\">Intermediate</span> <span class=\"event__chip\" data-astro-cid-wzf4e3af=\"\">60 seats</span></p>",
+                "value": [
+                  {
+                    "_key": "Lc48LNpDw0oU",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "S2FhwRfh44Du",
+                        "text": "Workshop",
+                        "_type": "span",
+                        "marks": [
+                          "7kJc9jyjr79L"
+                        ]
+                      },
+                      {
+                        "_key": "BEwoBC4wkqge",
+                        "text": " ",
+                        "_type": "span",
+                        "marks": []
+                      },
+                      {
+                        "_key": "IqbxCmkFybfR",
+                        "text": "Build track",
+                        "_type": "span",
+                        "marks": [
+                          "NxJsWxFrJw82"
+                        ]
+                      },
+                      {
+                        "_key": "KaQWCesO0ZNn",
+                        "text": " ",
+                        "_type": "span",
+                        "marks": []
+                      },
+                      {
+                        "_key": "RAWHrdGR2ouU",
+                        "text": "Intermediate",
+                        "_type": "span",
+                        "marks": [
+                          "AXp8ff6jxRiY"
+                        ]
+                      },
+                      {
+                        "_key": "MVd0mSqUP9cQ",
+                        "text": " ",
+                        "_type": "span",
+                        "marks": []
+                      },
+                      {
+                        "_key": "1S518PAxCqi3",
+                        "text": "60 seats",
+                        "_type": "span",
+                        "marks": [
+                          "nsDGcvdcGOGe"
+                        ]
+                      }
+                    ],
+                    "markDefs": [
+                      {
+                        "tag": "span",
+                        "_key": "7kJc9jyjr79L",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "badge"
+                      },
+                      {
+                        "tag": "span",
+                        "_key": "NxJsWxFrJw82",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "event__chip"
+                      },
+                      {
+                        "tag": "span",
+                        "_key": "AXp8ff6jxRiY",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "event__chip"
+                      },
+                      {
+                        "tag": "span",
+                        "_key": "nsDGcvdcGOGe",
+                        "_type": "styled",
+                        "attrs": {
+                          "data-astro-cid-wzf4e3af": ""
+                        },
+                        "className": "event__chip"
+                      }
+                    ]
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "title": "Hands-on: a presence layer in 90 minutes",
+              "text_b": {
+                "html": "Ana Silva, Tom Ruiz",
+                "value": [
+                  {
+                    "_key": "WpK8n9PS0b7W",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "YkLoUUuHKWTW",
+                        "text": "Ana Silva, Tom Ruiz",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "text_c": {
+                "html": "Workshop 1",
+                "value": [
+                  {
+                    "_key": "Eg7GV0eJyAHC",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "RICTvhJ6Jx7B",
+                        "text": "Workshop 1",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "text_d": {
+                "html": "",
+                "value": [
+                  {
+                    "_key": "rql6sijFUrJT",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "KoqjY5aTHkKV",
+                        "text": "",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              },
+              "description": {
+                "html": "10:00–12:00",
+                "value": [
+                  {
+                    "_key": "vkGlByzFnNLM",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "pkJzvVHXsn7j",
+                        "text": "10:00–12:00",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            }
+          ],
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/1c5b6e70-38b8-43d0-9989-70b867ae74d5/1000.jpg?v=1",
+            "altText": "A packed auditorium facing a stage lit in teal, a speaker mid-talk"
+          },
+          "items": [
+            {
+              "_key": "m1kdk3eqe0q3",
+              "text": "Kelsey Hart",
+              "image": {
+                "url": "https://cdn.bettercms.ai/media/345d9ccc-c284-49e2-a792-a3b1d6a1c616/240.jpg?v=1",
+                "altText": "Portrait of Kelsey Hart"
+              },
+              "text_b": "Principal Engineer, Cloudline"
+            },
+            {
+              "_key": "mwok6wqiczq",
+              "text": "Mira Tanaka",
+              "image": {
+                "url": "https://cdn.bettercms.ai/media/182a7f8b-18cb-40a6-beac-c17bff287ce4/240.jpg?v=1",
+                "altText": "Portrait of Mira Tanaka"
+              },
+              "text_b": "VP Engineering, Relay"
+            },
+            {
+              "_key": "m2gl3xdqud2i",
+              "text": "Dev Patel",
+              "image": {
+                "url": "https://cdn.bettercms.ai/media/60d9de9e-3dc0-429c-82a6-5118244cc85c/240.jpg?v=1",
+                "altText": "Portrait of Dev Patel"
+              },
+              "text_b": "Staff Engineer, Quill Docs"
+            }
+          ],
+          "label": "Conference days",
+          "price": "$499",
+          "link_2": "See the schedule",
+          "list_2": [
+            {
+              "_key": "mqfnzmhkt1h",
+              "value": "Live stream"
+            },
+            {
+              "_key": "m29k9i1r32uj",
+              "value": "Recordings"
+            }
+          ],
+          "text_2": "Schedule",
+          "text_3": "Tickets",
+          "badge_2": "Most popular",
+          "price_2": "$749",
+          "features": [
+            {
+              "_key": "m1yccwbktf8i",
+              "value": "Both days"
+            },
+            {
+              "_key": "m20njhyt7zf1",
+              "value": "Workshops (first come)"
+            },
+            {
+              "_key": "mv3p6wz7pwy",
+              "value": "Recordings"
+            }
+          ],
+          "headline": "Signal Summit 2027",
+          "paragraph": {
+            "html": "<p><span class=\"badge\" data-astro-cid-wzf4e3af=\"\">Scheduled</span> Hybrid · San Francisco &amp; online</p>",
+            "value": [
+              {
+                "_key": "Kyn9iFldBsFz",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "06HoZawf9FO7",
+                    "text": "Scheduled",
+                    "_type": "span",
+                    "marks": [
+                      "04O6Fx2AdjR8"
+                    ]
+                  },
+                  {
+                    "_key": "5d2wlZHPAljX",
+                    "text": " Hybrid · San Francisco & online",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "04O6Fx2AdjR8",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-wzf4e3af": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "plan_name": "Early bird",
+          "subheading": "Featured speakers",
+          "description": {
+            "html": "Sales ended 31 January 2027",
+            "value": [
+              {
+                "_key": "yMSJ7XuPBeNI",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "riG8DPT079dy",
+                    "text": "Sales ended 31 January 2027",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_2": {
+            "html": "Two days on building and scaling real-time products.",
+            "value": [
+              {
+                "_key": "vTlXxELKx0QD",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "N7eTzTyCOgn1",
+                    "text": "Two days on building and scaling real-time products.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_3": {
+            "html": "<p><time datetime=\"2027-04-14T09:00:00-07:00\" data-astro-cid-wzf4e3af=\"\">14</time>–<time datetime=\"2027-04-15T18:00:00-07:00\" data-astro-cid-wzf4e3af=\"\">15 April 2027</time> · 9:00am–6:00pm PT</p>",
+            "value": [
+              {
+                "_key": "X0k4xDtuotmL",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "HCIxr8hPfpKK",
+                    "text": "14",
+                    "_type": "span",
+                    "marks": [
+                      "hwFbdrwY4msI"
+                    ]
+                  },
+                  {
+                    "_key": "ALcV7deMZ5IX",
+                    "text": "–",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "KTKLBBvU6qGK",
+                    "text": "15 April 2027",
+                    "_type": "span",
+                    "marks": [
+                      "Vfro1z5drCF4"
+                    ]
+                  },
+                  {
+                    "_key": "reG8Lecyb08n",
+                    "text": " · 9:00am–6:00pm PT",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "time",
+                    "_key": "hwFbdrwY4msI",
+                    "_type": "styled",
+                    "attrs": {
+                      "datetime": "2027-04-14T09:00:00-07:00",
+                      "data-astro-cid-wzf4e3af": ""
+                    }
+                  },
+                  {
+                    "tag": "time",
+                    "_key": "Vfro1z5drCF4",
+                    "_type": "styled",
+                    "attrs": {
+                      "datetime": "2027-04-15T18:00:00-07:00",
+                      "data-astro-cid-wzf4e3af": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_4": {
+            "html": "Signal Summit brings 1,200 engineers and product leaders to San Francisco for two days of talks, workshops and hallway conversations about real-time systems.",
+            "value": [
+              {
+                "_key": "3PMNMp9qruVx",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "B1dlNwfMsIOA",
+                    "text": "Signal Summit brings 1,200 engineers and product leaders to San Francisco for two days of talks, workshops and hallway conversations about real-time systems.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_5": {
+            "html": "08:00–09:00",
+            "value": [
+              {
+                "_key": "GAagnogGc6m9",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "nyf7xqE1MpQn",
+                    "text": "08:00–09:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_6": {
+            "html": "Lobby",
+            "value": [
+              {
+                "_key": "w7CYNwS1Dkuh",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "LdyFpF5cJl48",
+                    "text": "Lobby",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_7": {
+            "html": "09:00–09:45",
+            "value": [
+              {
+                "_key": "2KomNe2TvCnD",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "pWKNEX2aCG8u",
+                    "text": "09:00–09:45",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_8": {
+            "html": "12:00–13:00",
+            "value": [
+              {
+                "_key": "zUMCyiGewFfh",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Db0srXBN4tBp",
+                    "text": "12:00–13:00",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_9": {
+            "html": "Terrace",
+            "value": [
+              {
+                "_key": "dA8WwdEV1y05",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "djqdwzb533zT",
+                    "text": "Terrace",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "plan_name_2": "General",
+          "button_label": {
+            "html": "Day 1 · Build Wed 14 Apr",
+            "value": [
+              {
+                "_key": "4bA9Mb3Tw8cO",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ziDHVQWxnuYX",
+                    "text": "Day 1 · Build Wed 14 Apr",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_10": {
+            "html": "09:30–10:15",
+            "value": [
+              {
+                "_key": "ZNmRuVzDCcD0",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "o4gXTDjN7Wp9",
+                    "text": "09:30–10:15",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_11": {
+            "html": "<p><span class=\"badge\" data-astro-cid-wzf4e3af=\"\">Panel</span> <span class=\"event__chip\" data-astro-cid-wzf4e3af=\"\">Main track</span></p>",
+            "value": [
+              {
+                "_key": "xKcj5lp5Xkt0",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "GwTway7Errtj",
+                    "text": "Panel",
+                    "_type": "span",
+                    "marks": [
+                      "2ethSUh6ezUY"
+                    ]
+                  },
+                  {
+                    "_key": "BXSzkDAPkcDs",
+                    "text": " ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "z4vQzYFVsAXK",
+                    "text": "Main track",
+                    "_type": "span",
+                    "marks": [
+                      "0Eiqu6JZLoft"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "2ethSUh6ezUY",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-wzf4e3af": ""
+                    },
+                    "className": "badge"
+                  },
+                  {
+                    "tag": "span",
+                    "_key": "0Eiqu6JZLoft",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-wzf4e3af": ""
+                    },
+                    "className": "event__chip"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_12": {
+            "html": "Kelsey Hart, Mira Tanaka, Lena Fischer",
+            "value": [
+              {
+                "_key": "QIXwfzS6KIaB",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zllIXo4F9zuI",
+                    "text": "Kelsey Hart, Mira Tanaka, Lena Fischer",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_13": {
+            "html": "Main stage",
+            "value": [
+              {
+                "_key": "YelOlvDlFeC8",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yMujiWXOveGN",
+                    "text": "Main stage",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_14": {
+            "html": "Free",
+            "value": [
+              {
+                "_key": "OEJoWFIJcrSY",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "tXkZ2TXpIq8I",
+                    "text": "Free",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_15": {
+            "html": "On sale now",
+            "value": [
+              {
+                "_key": "Bq3idaTXfaV4",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Xjlk7EVu4Dpu",
+                    "text": "On sale now",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading_2": "Two days, one stage, plenty of hallway",
+          "subheading_3": "Registration & breakfast",
+          "subheading_4": "Lunch",
+          "subheading_5": "Panel: When to stop self-hosting",
+          "subheading_6": "Pick your pass",
+          "subheading_7": "Online",
+          "description_2": {
+            "html": "On sale from 1 February 2027",
+            "value": [
+              {
+                "_key": "WtNTMJ3V9XbN",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "JRSe7Xi1cnIy",
+                    "text": "On sale from 1 February 2027",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button_label_2": {
+            "html": "Day 2 · Scale Thu 15 Apr",
+            "value": [
+              {
+                "_key": "cqHumAsE7bJk",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "xwEcQCGytOLy",
+                    "text": "Day 2 · Scale Thu 15 Apr",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        "componentId": "0952dcfa-adbd-497f-89dc-8c60b9d7685e"
+      },
+      "labelSource": "derived"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "id": "24a2ab4d-410e-41db-905a-111fe3948d93",
+  "model": "features-storytelling",
+  "slug": "features-storytelling",
+  "locale": null,
+  "data": {
+    "intro": {
+      "nonRepeatable": {
+        "intro": "Twelve ways to explain what a product does and why it matters, from icon grids to comparison tables.",
+        "eyebrow": "Kit library",
+        "heading": "Features & storytelling"
+      }
+    },
+    "stats-band": {
+      "nonRepeatable": {
+        "sb-num": "11",
+        "heading": "Care that shows up in the numbers.",
+        "sb-meta": "2026 access report · as of 30 June 2026",
+        "sb-label": "Median wait to see a clinician",
+        "sb-num-2": "94",
+        "sb-num-3": "1.2",
+        "sb-num-4": "42",
+        "sb-meta-2": "2026 access report · as of 30 June 2026",
+        "sb-meta-3": "As of 1 September 2026",
+        "sb-meta-4": "As of 1 September 2026",
+        "sb-suffix": "min",
+        "sb-label-2": "Patients who'd recommend us",
+        "sb-label-3": "Visits completed since 2021",
+        "sb-label-4": "States with licensed clinicians",
+        "sb-suffix-2": "%",
+        "sb-suffix-3": "M"
+      }
+    },
+    "tabs-with-media": {
+      "nonRepeatable": {
+        "text": "A daily digest with cash on hand, money owed to you and what's due this week. No logins, no spreadsheets.",
+        "image": {
+          "id": "b94e228a-a7e3-4dce-ab6d-098f29185387",
+          "url": "https://cdn.bettercms.ai/media/b94e228a-a7e3-4dce-ab6d-098f29185387/1000.jpg?v=1",
+          "name": "1000.jpg",
+          "altText": "Daily digest email showing cash on hand and upcoming bills"
+        },
+        "text-2": "Switch clients with one key. Rules you write for one client can be shared with the rest.",
+        "text-3": "Export a year-end pack with every transaction linked to its receipt and every adjustment explained.",
+        "eyebrow": "How teams use Ledgerly",
+        "heading": "One ledger for everyone who touches the money.",
+        "image-2": {
+          "id": "56b5392b-dd83-4f02-b74b-cf73b1e91397",
+          "url": "https://cdn.bettercms.ai/media/56b5392b-dd83-4f02-b74b-cf73b1e91397/1000.jpg?v=1",
+          "name": "1000.jpg",
+          "altText": "Year-end pack export with attached receipts"
+        },
+        "heading-2": "Know your runway before coffee.",
+        "heading-3": "Every client, one reconciliation queue.",
+        "heading-4": "Tax-ready books, with the receipts attached.",
+        "twm-tab-label": "Owners",
+        "partner-program": {
+          "href": "/partners",
+          "label": "Partner program →"
+        },
+        "twm-tab-label-2": "Bookkeepers",
+        "twm-tab-label-3": "Accountants",
+        "twm-tab-summary": "Cash position and runway, every morning.",
+        "twm-tab-summary-2": "Reconcile 20 clients from one inbox.",
+        "twm-tab-summary-3": "Year-end packs without the chase.",
+        "see-the-daily-digest": {
+          "href": "/features/digest",
+          "label": "See the daily digest →"
+        }
+      }
+    },
+    "problem-solution": {
+      "nonRepeatable": {
+        "text": "The average small business owner spends 11 hours a month on books.",
+        "text-2": "Most customers close the month in under two hours.",
+        "text-3": "Without Ledgerly: Matching bank lines to invoices by hand, one by one.",
+        "text-4": "With Ledgerly: 95% of bank lines match themselves overnight.",
+        "text-5": "Without Ledgerly: Chasing clients for payment over awkward emails.",
+        "text-6": "With Ledgerly: Polite reminders go out on schedule, in your voice.",
+        "text-7": "Without Ledgerly: A shoebox of receipts every April.",
+        "text-8": "With Ledgerly: Forward a receipt once; it's filed against the right expense.",
+        "text-9": "Without Ledgerly: Not knowing if you can afford the next hire.",
+        "eyebrow": "Sound familiar?",
+        "heading": "Month-end shouldn't take your whole week.",
+        "text-10": "With Ledgerly: A 90-day cash forecast that updates every morning.",
+        "heading-2": "Without Ledgerly",
+        "heading-3": "With Ledgerly",
+        "ps-metric": "6 hours saved a month",
+        "ps-metric-2": "Paid 9 days sooner",
+        "see-how-it-works": {
+          "href": "/how-it-works",
+          "label": "See how it works →"
+        }
+      }
+    },
+    "feature-icon-grid": {
+      "nonRepeatable": {
+        "text": "Straight onto coals, into a pizza oven or under the broiler. No coatings to burn off.",
+        "intro": "Every Caldera piece is poured, machined and seasoned in Bend, Oregon — then guaranteed for life.",
+        "text-2": "Thin-wall casting gets a 10\" skillet under four pounds without losing heat retention.",
+        "text-3": "Flaxseed and grapeseed oil, baked on in layers. Cook eggs on day one.",
+        "text-4": "Crack it, warp it, lose the handle — we replace it. No receipt needed.",
+        "text-5": "92% of our iron is reclaimed from scrap engine blocks and radiators.",
+        "text-6": "Folding handles and nesting lids fit a 45-litre pack with room for food.",
+        "eyebrow": "Why cast iron",
+        "heading": "Gear that gets better every time you cook.",
+        "heading-2": "Rated to 900°F",
+        "heading-3": "40% lighter",
+        "heading-4": "Pre-seasoned three times",
+        "heading-5": "Lifetime warranty",
+        "heading-6": "Recycled iron",
+        "heading-7": "Packs flat",
+        "how-we-test": {
+          "href": "/journal/heat-ratings",
+          "label": "How we test →"
+        },
+        "compare-cookware": {
+          "href": "/products",
+          "label": "Compare cookware →"
+        },
+        "read-the-warranty": {
+          "href": "/warranty",
+          "label": "Read the warranty →"
+        }
+      }
+    },
+    "integrations-grid": {
+      "nonRepeatable": {
+        "link": "/integrations/chase",
+        "intro": "Connect your bank, payroll, payments and store in a couple of clicks. No CSVs.",
+        "ig-cat": "Banking",
+        "link-2": "/integrations/mercury",
+        "link-3": "/integrations/wells-fargo",
+        "link-4": "/integrations/stripe",
+        "link-5": "/integrations/square",
+        "link-6": "/integrations/paypal",
+        "link-7": "/integrations/gusto",
+        "link-8": "/integrations/adp",
+        "link-9": "/integrations/rippling",
+        "eyebrow": "Integrations",
+        "heading": "Plays well with the tools you already pay for.",
+        "ig-chip": "All",
+        "ig-desc": "Daily bank feeds for business checking and cards.",
+        "ig-logo": "C",
+        "ig-name": "Chase",
+        "link-10": "/integrations/shopify",
+        "link-11": "/integrations/woocommerce",
+        "link-12": "/integrations/etsy",
+        "ig-cat-2": "Banking",
+        "ig-cat-3": "Banking",
+        "ig-cat-4": "Payments",
+        "ig-cat-5": "Payments",
+        "ig-cat-6": "Payments",
+        "ig-cat-7": "Payroll",
+        "ig-cat-8": "Payroll",
+        "ig-cat-9": "Payroll",
+        "ig-cat-10": "Commerce",
+        "ig-cat-11": "Commerce",
+        "ig-cat-12": "Commerce",
+        "ig-chip-2": "Banking",
+        "ig-chip-3": "Payments",
+        "ig-chip-4": "Payroll",
+        "ig-chip-5": "Commerce",
+        "ig-desc-2": "Real-time transactions from every Mercury account.",
+        "ig-desc-3": "Business accounts, credit lines and merchant deposits.",
+        "ig-desc-4": "Payouts split into sales, fees and refunds automatically.",
+        "ig-desc-5": "Point-of-sale takings, tips and card fees by location.",
+        "ig-desc-6": "Invoices paid by PayPal mark themselves as settled.",
+        "ig-desc-7": "Payroll journals posted the day your team gets paid.",
+        "ig-desc-8": "Wages, taxes and benefits mapped to the right accounts.",
+        "ig-desc-9": "Payroll and expense reimbursements in one sync.",
+        "ig-logo-2": "M",
+        "ig-logo-3": "W",
+        "ig-logo-4": "S",
+        "ig-logo-5": "Sq",
+        "ig-logo-6": "P",
+        "ig-logo-7": "G",
+        "ig-logo-8": "A",
+        "ig-logo-9": "R",
+        "ig-name-2": "Mercury",
+        "ig-name-3": "Wells Fargo",
+        "ig-name-4": "Stripe",
+        "ig-name-5": "Square",
+        "ig-name-6": "PayPal",
+        "ig-name-7": "Gusto",
+        "ig-name-8": "ADP",
+        "ig-name-9": "Rippling",
+        "ig-desc-10": "Orders, refunds and payouts reconciled per store.",
+        "ig-desc-11": "Sales tax and shipping income from your WordPress store.",
+        "ig-desc-12": "Listing fees, sales and deposits matched every week.",
+        "ig-logo-10": "Sh",
+        "ig-logo-11": "Wo",
+        "ig-logo-12": "E",
+        "ig-name-10": "Shopify",
+        "ig-name-11": "WooCommerce",
+        "ig-name-12": "Etsy",
+        "browse-all-140-integrations": {
+          "href": "/integrations",
+          "label": "Browse all 140 integrations →"
+        }
+      }
+    },
+    "steps-how-it-works": {
+      "nonRepeatable": {
+        "text": "Tell us what happened and add a photo. No receipt, no proof of purchase.",
+        "text-2": "2 minutes",
+        "text-3": "We email a prepaid label. Drop the box at any UPS store.",
+        "text-4": "Same day",
+        "text-5": "Our foundry team strips, re-machines and reseasons it — or casts you a new one.",
+        "text-6": "10 days",
+        "text-7": "It ships back to you free, seasoned and ready for the next fire.",
+        "text-8": "3–5 days",
+        "eyebrow": "Lifetime exchange",
+        "heading": "Wore it out? Send it home.",
+        "step-num": "01",
+        "heading-2": "Start a claim",
+        "heading-3": "Print the label",
+        "heading-4": "We restore it",
+        "heading-5": "Cook again",
+        "step-num-2": "02",
+        "step-num-3": "03",
+        "step-num-4": "04",
+        "start-a-claim": {
+          "href": "/warranty/claim",
+          "label": "Start a claim →"
+        },
+        "read-the-full-warranty": {
+          "href": "/warranty",
+          "label": "Read the full warranty"
+        }
+      }
+    },
+    "manifesto-pull-quote": {
+      "nonRepeatable": {
+        "span": "Founder, Caldera Cookware",
+        "text": "Buy it once.",
+        "image": {
+          "id": "c6f15714-3140-48fc-92a7-3c09c11d8f54",
+          "url": "https://cdn.bettercms.ai/media/c6f15714-3140-48fc-92a7-3c09c11d8f54/1400.jpg?v=1",
+          "name": "1400.jpg",
+          "altText": "Embers glowing in a fire ring at night"
+        },
+        "strong": "Ana Ruiz",
+        "text-2": "Cook outside more than you scroll.",
+        "text-3": "Fix things before you replace them.",
+        "text-4": "Make it in a place you can visit.",
+        "text-5": "Hand it down with the stains still on it.",
+        "eyebrow": "What we believe",
+        "image-2": {
+          "url": "https://cdn.caldera.co/brand/ana-signature.svg",
+          "altText": "Ana Ruiz's signature"
+        }
+      }
+    },
+    "bento-feature-showcase": {
+      "nonRepeatable": {
+        "link": "https://www.youtube.com/watch?v=ledgerly-reminders",
+        "text": "6 hrs",
+        "image": {
+          "id": "2529b8ff-9a9d-4433-a3fb-d70a943de6c8",
+          "url": "https://cdn.bettercms.ai/media/2529b8ff-9a9d-4433-a3fb-d70a943de6c8/1000.jpg?v=1",
+          "name": "1000.jpg",
+          "altText": "Bank reconciliation screen matching 48 transactions automatically"
+        },
+        "intro": "Ledgerly reconciles bank feeds, chases invoices and drafts your books while you run the business.",
+        "text-2": "Saved per close, on average",
+        "text-3": "Forward a receipt to your inbox address and it lands on the right transaction.",
+        "text-4": "★★★★★",
+        "text-5": "“We stopped paying our bookkeeper overtime in March. That's the whole review.”",
+        "eyebrow": "Product tour",
+        "heading": "Close the month in a day, not a week.",
+        "image-2": {
+          "id": "8dd419d3-6738-496a-a95b-1053dfb95f9a",
+          "url": "https://cdn.bettercms.ai/media/8dd419d3-6738-496a-a95b-1053dfb95f9a/600.jpg?v=1",
+          "name": "600.jpg",
+          "altText": "Invoice reminder email preview"
+        },
+        "image-3": {
+          "id": "9a563fe8-1243-44fa-998b-bf3cdb517417",
+          "url": "https://cdn.bettercms.ai/media/9a563fe8-1243-44fa-998b-bf3cdb517417/600.jpg?v=1",
+          "name": "600.jpg",
+          "altText": "Bakery counter at opening time"
+        },
+        "heading-2": "Receipts by email",
+        "figcaption": "Auto-match 95% of bank lines",
+        "figcaption-2": "Rosa Delgado · Owner, Masa Bakery",
+        "bento-video-title": "Invoice reminders that sound like you (play video, opens YouTube)",
+        "start-a-free-trial": {
+          "href": "/signup",
+          "label": "Start a free trial →"
+        }
+      }
+    },
+    "feature-alternating-rows": {
+      "nonRepeatable": {
+        "item": "3.8 lb for a 10\" skillet",
+        "text": "We pour at 2,600°F into sand moulds we make by hand, then machine the cooking surface smooth. The result is a pan that heats evenly in four minutes and stays hot when the steak goes in.",
+        "image": {
+          "id": "e983ba58-1b75-4811-9bc0-0137f55d140e",
+          "url": "https://cdn.bettercms.ai/media/e983ba58-1b75-4811-9bc0-0137f55d140e/900.jpg?v=1",
+          "name": "900.jpg",
+          "altText": "Molten iron pouring into a sand mould at the Bend foundry"
+        },
+        "item-2": "Machined, glass-smooth surface",
+        "item-3": "Poured and finished in Bend, OR",
+        "item-4": "Folds to 14 × 10 × 1.5 in",
+        "item-5": "Stainless hinges rated for 10,000 cycles",
+        "text-2": "The Cable Fold collapses along two stainless hinges and slides into its own canvas sleeve. Unfolded, it holds four steaks over a fire ring.",
+        "text-3": "Three coats of flaxseed and grapeseed oil, each baked at 500°F. No PFAS, no coatings, nothing to flake off.",
+        "eyebrow": "The pour",
+        "heading": "Engineered at the foundry, proven at the fire.",
+        "image-2": {
+          "id": "82a6bd8d-bdca-4837-827d-b80c7024d590",
+          "url": "https://cdn.bettercms.ai/media/82a6bd8d-bdca-4837-827d-b80c7024d590/900.jpg?v=1",
+          "name": "900.jpg",
+          "altText": "A fried egg sliding off a freshly seasoned skillet"
+        },
+        "eyebrow-2": "The fold",
+        "eyebrow-3": "The seasoning",
+        "heading-2": "Thin walls that still hold heat like a brick.",
+        "heading-3": "A grill that folds to the size of a laptop.",
+        "heading-4": "Non-stick from the first egg.",
+        "shop-the-cable-fold": {
+          "href": "/products/cable-fold",
+          "label": "Shop the Cable Fold →"
+        },
+        "see-the-ridge-skillet": {
+          "href": "/products/ridge-skillet",
+          "label": "See the Ridge Skillet →"
+        }
+      }
+    },
+    "timeline-company-history": {
+      "nonRepeatable": {
+        "text": "Ana Ruiz pours a 10\" skillet in her garage using scrap from a 1978 Ford engine block.",
+        "image": {
+          "id": "4c1875d8-53c3-4357-80d8-fdb847a6084a",
+          "url": "https://cdn.bettercms.ai/media/4c1875d8-53c3-4357-80d8-fdb847a6084a/600.jpg?v=1",
+          "name": "600.jpg",
+          "altText": "Ana Ruiz holding the first Caldera skillet in her garage"
+        },
+        "intro": "From a garage in Bend to a foundry that pours 4,000 pans a week.",
+        "text-2": "2,140 backers fund the first production run of the Ridge Skillet in 31 days.",
+        "text-3": "We move into a 22,000 sq ft foundry on Bend's east side and hire our first twelve casters.",
+        "text-4": "Our first folding grill sells out in nine hours.",
+        "text-5": "We restore our ten-thousandth returned pan — a 2015 skillet that had cooked across four continents.",
+        "eyebrow": "Our story",
+        "heading": "Twelve years of fires, foundries and second chances.",
+        "image-2": {
+          "id": "0ad27705-597c-4b36-9744-bde9d1f2123d",
+          "url": "https://cdn.bettercms.ai/media/0ad27705-597c-4b36-9744-bde9d1f2123d/600.jpg?v=1",
+          "name": "600.jpg",
+          "altText": "The Caldera foundry floor with sand moulds in rows"
+        },
+        "tl-date": "2014",
+        "heading-2": "The first skillet",
+        "heading-3": "The Kickstarter",
+        "heading-4": "Our own foundry",
+        "heading-5": "Cable Fold launches",
+        "heading-6": "Lifetime exchange, 10,000th pan",
+        "tl-date-2": "Spring 2016",
+        "tl-date-3": "2019",
+        "tl-date-4": "14 September 2022",
+        "tl-date-5": "2025"
+      }
+    },
+    "comparison-vs-competitors": {
+      "nonRepeatable": {
+        "th": "Bookkeeping",
+        "item": "Matches bank lines to invoices and bills without manual rules.",
+        "text": "Based on each vendor's public pricing and help pages on 1 September 2026. Tallybook and Sumwise are trademarks of their owners.",
+        "th-2": "Automatic bank reconciliation1",
+        "th-3": "Receipt capture by email",
+        "th-4": "Multi-currency",
+        "th-5": "Team",
+        "th-6": "Users included",
+        "th-7": "Bookkeeper access2",
+        "badge": "Best value",
+        "image": {
+          "url": "https://cdn.ledgerly.com/brand/ledgerly-mark.svg",
+          "altText": "Ledgerly"
+        },
+        "intro": "How Ledgerly stacks up against the two tools most of our customers switched from.",
+        "cvc-no": "—",
+        "item-2": "Invite an outside bookkeeper without paying for a seat.",
+        "text-2": "Last checked 1 September 2026.",
+        "cvc-yes": "✓",
+        "eyebrow": "Compare",
+        "heading": "Built for small teams, priced like it.",
+        "cvc-name": "Ledgerly",
+        "cvc-no-2": "—",
+        "cvc-text": "Partly: rules written by hand",
+        "cvc-price": "$29 / month",
+        "cvc-yes-2": "✓",
+        "cvc-yes-3": "✓",
+        "cvc-yes-4": "✓",
+        "cvc-yes-5": "✓",
+        "cvc-name-2": "Tallybook",
+        "cvc-name-3": "Sumwise",
+        "cvc-text-2": "160 currencies",
+        "cvc-text-3": "Premium plan only",
+        "cvc-text-4": "12 currencies",
+        "cvc-text-5": "Unlimited",
+        "cvc-text-6": "3",
+        "cvc-text-7": "5",
+        "cvc-text-8": "Read-only",
+        "cvc-cap-col": "Capability",
+        "cvc-price-2": "$45 / month",
+        "cvc-price-3": "$38 / month",
+        "visually-hidden": "Ledgerly, Tallybook and Sumwise compared on bookkeeping and team features",
+        "start-free-trial": {
+          "href": "/signup",
+          "label": "Start free trial"
+        },
+        "visually-hidden-2": "Yes",
+        "visually-hidden-3": "Yes",
+        "visually-hidden-4": "Yes",
+        "visually-hidden-5": "Yes",
+        "visually-hidden-6": "No",
+        "visually-hidden-7": "Yes",
+        "visually-hidden-8": "No"
+      }
+    },
+    "accordion-feature-image-swap": {
+      "nonRepeatable": {
+        "span": "A lid that doubles as a skillet",
+        "text": "Flip the lid and it's a 10\" shallow pan with its own handles. Bake bread underneath, fry eggs on top.",
+        "image": {
+          "id": "5119abca-ad04-481c-9f32-aa14926e651d",
+          "url": "https://cdn.bettercms.ai/media/5119abca-ad04-481c-9f32-aa14926e651d/1200.jpg?v=1",
+          "name": "1200.jpg",
+          "altText": "Eggs frying in the inverted Dutch oven lid over coals"
+        },
+        "span-2": "Legs for coals, flat for the stove",
+        "span-3": "A rim that holds 18 briquettes",
+        "span-4": "5.5 quarts, sized for six",
+        "text-2": "Removable feet lift the pot over coals and screw off for induction and gas.",
+        "text-3": "The raised lid rim keeps coals on top for even, oven-like heat — the way chuckwagon cooks did it.",
+        "text-4": "Big enough for a whole chicken, small enough to carry from the car.",
+        "eyebrow": "The Ember Dutch Oven",
+        "heading": "One pot for bread, braises and the whole weekend.",
+        "image-2": {
+          "id": "725738ef-e709-472f-abc4-5122b6ad05a8",
+          "url": "https://cdn.bettercms.ai/media/725738ef-e709-472f-abc4-5122b6ad05a8/1200.jpg?v=1",
+          "name": "1200.jpg",
+          "altText": "Dutch oven standing on its feet over a bed of coals"
+        },
+        "image-3": {
+          "id": "fc9074b6-dd68-4f7d-a51b-18dc12a793a6",
+          "url": "https://cdn.bettercms.ai/media/fc9074b6-dd68-4f7d-a51b-18dc12a793a6/1200.jpg?v=1",
+          "name": "1200.jpg",
+          "altText": "Briquettes arranged on the Dutch oven lid rim"
+        },
+        "image-4": {
+          "id": "4d998c0d-ec81-45ba-b183-f1ae8aae3522",
+          "url": "https://cdn.bettercms.ai/media/4d998c0d-ec81-45ba-b183-f1ae8aae3522/1200.jpg?v=1",
+          "name": "1200.jpg",
+          "altText": "A whole roast chicken in the Dutch oven"
+        },
+        "coal-cooking-guide": {
+          "href": "/journal/coal-cooking",
+          "label": "Coal cooking guide →"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "id": "e3ec307a-ad4b-4463-bdad-265d35a838f1",
+  "slug": "kb-article",
+  "title": "Why is my bank feed missing transactions? · Kit Site",
+  "blocks": [
+    {
+      "id": "8052CjocgUsi17IUB0dGC",
+      "type": "component",
+      "label": "Hero",
+      "props": {
+        "kept": {
+          "button_href": "BUTTON_LOOK_UNMAPPED",
+          "button_label": "BUTTON_LOOK_UNMAPPED",
+          "button_2_href": "BUTTON_LOOK_UNMAPPED",
+          "button_3_href": "BUTTON_LOOK_UNMAPPED",
+          "button_4_href": "BUTTON_LOOK_UNMAPPED",
+          "button_5_href": "BUTTON_LOOK_UNMAPPED",
+          "button_6_href": "BUTTON_LOOK_UNMAPPED",
+          "button_2_label": "BUTTON_LOOK_UNMAPPED",
+          "button_3_label": "BUTTON_LOOK_UNMAPPED",
+          "button_4_label": "BUTTON_LOOK_UNMAPPED",
+          "button_5_label": "BUTTON_LOOK_UNMAPPED",
+          "button_6_label": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|0",
+        "keptAt": {
+          "button_href": "kbarticle-button.href",
+          "button_label": "kbarticle-button.label",
+          "button_2_href": "kbarticle-button-2.href",
+          "button_3_href": "kbarticle-button-3.href",
+          "button_4_href": "kbarticle-button-4.href",
+          "button_5_href": "kbarticle-button-5.href",
+          "button_6_href": "kbarticle-button-6.href",
+          "button_2_label": "kbarticle-button-2.label",
+          "button_3_label": "kbarticle-button-3.label",
+          "button_4_label": "kbarticle-button-4.label",
+          "button_5_label": "kbarticle-button-5.label",
+          "button_6_label": "kbarticle-button-6.label"
+        },
+        "source": {
+          "text": "kbarticle-text",
+          "image": "kbarticle-image",
+          "intro": "kbarticle-intro",
+          "caption": "kbarticle-caption",
+          "headline": "kbarticle-headline",
+          "list_item": "kbarticle-list-item",
+          "paragraph": "kbarticle-paragraph",
+          "aside_label": "kbarticle-aside-label",
+          "list_item_2": "kbarticle-list-item-2",
+          "list_item_3": "kbarticle-list-item-3",
+          "list_item_4": "kbarticle-list-item-4",
+          "paragraph_2": "kbarticle-paragraph-2",
+          "paragraph_3": "kbarticle-paragraph-3",
+          "paragraph_4": "kbarticle-paragraph-4",
+          "paragraph_5": "kbarticle-paragraph-5",
+          "paragraph_6": "kbarticle-paragraph-6",
+          "button_label_2": "kbarticle-button-label"
+        },
+        "overrides": {
+          "text": "Still stuck?",
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/fcb70b0c-16bd-4c0a-bd41-a94df77ff609/1000.jpg?v=1",
+            "altText": "The Connections list with a yellow Reconnect badge on the Chase operating account"
+          },
+          "intro": {
+            "html": "Most gaps are a pending sync or an expired bank login. Reconnect the account and run a 90-day backfill.",
+            "value": [
+              {
+                "_key": "9sJfpJ8n5H1U",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "SdfgZ8cCUBdf",
+                    "text": "Most gaps are a pending sync or an expired bank login. Reconnect the account and run a 90-day backfill.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "caption": "An expired connection shows Reconnect.",
+          "headline": "Why is my bank feed missing transactions?",
+          "list_item": {
+            "html": "Missing transactions",
+            "value": [
+              {
+                "_key": "IRQmp11nneb3",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "vXduyZHGKk6k",
+                    "text": "Missing transactions",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph": {
+            "html": "<p>Reviewed by <strong data-astro-cid-swyczd5r=\"\">Rina Das</strong>, Support lead · <time datetime=\"2026-08-18\" data-astro-cid-swyczd5r=\"\">18 August 2026</time></p>",
+            "value": [
+              {
+                "_key": "fzaEKzqfkMYY",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "NAWpJuMP9w3U",
+                    "text": "Reviewed by ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "tOJ2xeVtS9I6",
+                    "text": "Rina Das",
+                    "_type": "span",
+                    "marks": [
+                      "ymSBqzw4EMSC"
+                    ]
+                  },
+                  {
+                    "_key": "FtfUdfQOYnhC",
+                    "text": ", Support lead · ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "qI2oUtsRSYla",
+                    "text": "18 August 2026",
+                    "_type": "span",
+                    "marks": [
+                      "kgobKeXpgljX"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "strong",
+                    "_key": "ymSBqzw4EMSC",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-swyczd5r": ""
+                    }
+                  },
+                  {
+                    "tag": "time",
+                    "_key": "kgobKeXpgljX",
+                    "_type": "styled",
+                    "attrs": {
+                      "datetime": "2026-08-18",
+                      "data-astro-cid-swyczd5r": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "aside_label": "Related articles",
+          "list_item_2": {
+            "html": "<p>Open <strong>Banking › Connections</strong> and look for a yellow <em>Reconnect</em> badge.</p>",
+            "value": [
+              {
+                "_key": "4SfGgTiU6sfj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "hPyxEvWSSBbz",
+                    "text": "Open ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "lYeLXkDSLTnt",
+                    "text": "Banking › Connections",
+                    "_type": "span",
+                    "marks": [
+                      "strong"
+                    ]
+                  },
+                  {
+                    "_key": "hanIdVoJSc0e",
+                    "text": " and look for a yellow ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "KSyUyqtpWJDd",
+                    "text": "Reconnect",
+                    "_type": "span",
+                    "marks": [
+                      "em"
+                    ]
+                  },
+                  {
+                    "_key": "IBOCueM7xkPv",
+                    "text": " badge.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "list_item_3": {
+            "html": "<p>Click <strong>Reconnect</strong> and sign in to your bank again.</p>",
+            "value": [
+              {
+                "_key": "BlQeUZv9S0oB",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "dPxFyCP2rRg2",
+                    "text": "Click ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "MAMjSxzBRNZe",
+                    "text": "Reconnect",
+                    "_type": "span",
+                    "marks": [
+                      "strong"
+                    ]
+                  },
+                  {
+                    "_key": "HU7Ud8wzDPQR",
+                    "text": " and sign in to your bank again.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "list_item_4": {
+            "html": "<p>Choose <strong>Backfill 90 days</strong>. New lines appear within 15 minutes.</p>",
+            "value": [
+              {
+                "_key": "FpVFRt3AUAga",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "YzobMBks8kiB",
+                    "text": "Choose ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "n4tay2GgMZ3N",
+                    "text": "Backfill 90 days",
+                    "_type": "span",
+                    "marks": [
+                      "strong"
+                    ]
+                  },
+                  {
+                    "_key": "c7vPeI9uh2ba",
+                    "text": ". New lines appear within 15 minutes.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_2": {
+            "html": "Pending transactions",
+            "value": [
+              {
+                "_key": "ZwbxGr8u0tLa",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "2dT8TpzJxp4L",
+                    "text": "Pending transactions",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_3": {
+            "html": "Banks send pending card charges only once they settle, usually 1–3 business days later.",
+            "value": [
+              {
+                "_key": "Ii4ABPGvaASm",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "NXGmeWiKNMFv",
+                    "text": "Banks send pending card charges only once they settle, usually 1–3 business days later.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_4": {
+            "html": "Was this article helpful?",
+            "value": [
+              {
+                "_key": "pyf1mdgwoN4S",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "h5VD625R9XSF",
+                    "text": "Was this article helpful?",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_5": {
+            "html": "Related articles",
+            "value": [
+              {
+                "_key": "SGOLCstBbrKv",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "WIxApRmpdQVD",
+                    "text": "Related articles",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_6": {
+            "html": "Our support team replies within one business day.",
+            "value": [
+              {
+                "_key": "gnr78FWs4orv",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "axIWtkVZ8zv1",
+                    "text": "Our support team replies within one business day.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button_label_2": "No"
+        },
+        "componentId": "6098b3a8-8e39-424c-b926-465e62fddbea"
+      },
+      "labelSource": "derived"
+    }
+  ]
+}

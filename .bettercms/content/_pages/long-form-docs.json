@@ -1,0 +1,1486 @@
+{
+  "id": "60839c47-8e97-493a-bdf8-68fb46f2c2f6",
+  "slug": "long-form-docs",
+  "title": "Long-form & docs · Kit Site",
+  "blocks": [
+    {
+      "id": "VZbxsm-4u8ZpIZhynNxi7",
+      "type": "component",
+      "label": "Hero",
+      "props": {
+        "bandAt": "|main|section|0",
+        "source": {
+          "intro": "intro-intro",
+          "eyebrow": "intro-eyebrow",
+          "headline": "intro-headline"
+        },
+        "overrides": {
+          "intro": {
+            "html": "Articles, documentation and reference content: the blocks that live inside long pages, plus full example entries.",
+            "value": [
+              {
+                "_key": "rLI3fNWhS2OR",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "CF4bseP8u3si",
+                    "text": "Articles, documentation and reference content: the blocks that live inside long pages, plus full example entries.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "eyebrow": "Kit library",
+          "headline": "Long-form & docs"
+        },
+        "componentId": "95cc19ce-870d-4487-9682-2329dbc7b111"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "KsQAgUTr5xII8AbD69FpG",
+      "type": "component",
+      "label": "Features",
+      "props": {
+        "bandAt": "|main|section|1",
+        "source": {
+          "link": "authorbio-link",
+          "image": "authorbio-image",
+          "intro": "authorbio-intro",
+          "items": "authorbio-items",
+          "links": "authorbio-links",
+          "eyebrow": "authorbio-eyebrow",
+          "heading": "authorbio-heading",
+          "paragraph": "authorbio-paragraph",
+          "subheading": "authorbio-subheading"
+        },
+        "overrides": {
+          "link": {
+            "html": "<p>All posts by Priya Nair →</p>",
+            "value": [
+              {
+                "_key": "gcCPXRYjNexX",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "E3mKOX8LzojX",
+                    "text": "All posts by Priya Nair →",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "image": {
+            "url": "https://cdn.bettercms.ai/media/a8df2b87-d67a-471c-9eee-408bca291bc8/320.jpg?v=1",
+            "altText": "Portrait of Priya Nair"
+          },
+          "intro": {
+            "html": "Caldera product engineering",
+            "value": [
+              {
+                "_key": "JynT5DJtQglQ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "UpQ1ha8wnw7R",
+                    "text": "Caldera product engineering",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "items": [
+            {
+              "_key": "m1un8gnlifn4",
+              "date": "24 Sep 2026",
+              "text": "The 30-minute campfire loaf",
+              "link_href": "/journal/30-minute-campfire-loaf"
+            },
+            {
+              "_key": "m24hluvswffh",
+              "date": "12 Aug 2026",
+              "text": "Seasoning cast iron over an open fire",
+              "link_href": "/journal/seasoning-cast-iron-open-fire"
+            },
+            {
+              "_key": "m1rc5sw9xgxv",
+              "date": "3 Jul 2026",
+              "text": "Why dry meat sears better",
+              "link_href": "/journal/why-dry-meat-sears-better"
+            }
+          ],
+          "links": [
+            {
+              "_key": "m1hve8se4766",
+              "button_href": "https://www.instagram.com/priyacooksoutside",
+              "button_label": "Instagram"
+            },
+            {
+              "_key": "m29fsqd198we",
+              "button_href": "https://www.linkedin.com/in/priya-nair-caldera",
+              "button_label": "LinkedIn"
+            },
+            {
+              "_key": "m2fh8dzhvd7w",
+              "button_href": "https://priyanair.cooking",
+              "button_label": "Website"
+            }
+          ],
+          "eyebrow": {
+            "html": "About the author",
+            "value": [
+              {
+                "_key": "hcxkJK0CU1pl",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "LR3xekhwI7Zc",
+                    "text": "About the author",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "heading": "Priya Nair",
+          "paragraph": {
+            "html": "Priya designs and tests every pan Caldera makes, usually over a campfire before it ever sees a lab. She writes about cast iron, fire and the food that comes off it.",
+            "value": [
+              {
+                "_key": "9QZu7iOCDKXh",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "0rPOW7hTDgWr",
+                    "text": "Priya designs and tests every pan Caldera makes, usually over a campfire before it ever sees a lab. She writes about cast iron, fire and the food that comes off it.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading": "Latest from Priya"
+        },
+        "componentId": "82e52e39-7cde-4cea-8e91-26b1290c5658"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "R7jqGdVNv2N32-cJ2av0U",
+      "type": "component",
+      "label": "Feature tabs",
+      "props": {
+        "bandAt": "|main|section|2",
+        "source": {
+          "code": "tabs-code",
+          "intro": "tabs-intro",
+          "label": "tabs-label",
+          "code_2": "tabs-code-2",
+          "code_3": "tabs-code-3",
+          "heading": "tabs-heading",
+          "paragraph": "tabs-paragraph",
+          "button_label": "tabs-button-label",
+          "button_label_2": "tabs-button-label-2",
+          "button_label_3": "tabs-button-label-3",
+          "button_label_4": "tabs-button-label-4",
+          "button_label_5": "tabs-button-label-5"
+        },
+        "overrides": {
+          "code": "curl https://api.ledgerline.com/v2/journal-entries \\  -H \"Authorization: Bearer $LEDGERLINE_KEY\" \\  -H \"Content-Type: application/json\" \\  -d '{    \"date\": \"2026-09-30\",    \"lines\": [      { \"account\": \"6100\", \"debit\": 1250.00 },      { \"account\": \"2000\", \"credit\": 1250.00 }    ]  }'",
+          "intro": {
+            "html": "post-entry.ts",
+            "value": [
+              {
+                "_key": "8Y0Etjmzyb9S",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ZSnOuLHqyYN6",
+                    "text": "post-entry.ts",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "label": "Language",
+          "code_2": "import { Ledgerline } from \"@ledgerline/node\";const ll = new Ledgerline(process.env.LEDGERLINE_KEY!);await ll.journalEntries.create({  date: \"2026-09-30\",  lines: [    { account: \"6100\", debit: 1250 },    { account: \"2000\", credit: 1250 },  ],});",
+          "code_3": "from ledgerline import Ledgerlinell = Ledgerline(os.environ[\"LEDGERLINE_KEY\"])ll.journal_entries.create(    date=\"2026-09-30\",    lines=[        {\"account\": \"6100\", \"debit\": 1250},        {\"account\": \"2000\", \"credit\": 1250},    ],)",
+          "heading": "Post a journal entry",
+          "paragraph": {
+            "html": "post_entry.py",
+            "value": [
+              {
+                "_key": "pHK3IuX30F12",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "EYAwe388WEyh",
+                    "text": "post_entry.py",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "button_label": "cURL",
+          "button_label_2": "Node.js",
+          "button_label_3": "Python",
+          "button_label_4": "Copy",
+          "button_label_5": "Copy code"
+        },
+        "componentId": "f61e4933-5737-441d-b25b-03d50b53ffb7"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "YsH_GFOZUaEh24GULWq6Q",
+      "type": "component",
+      "label": "Cards",
+      "props": {
+        "kept": {
+          "primary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "primary_button_label": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_href": "BUTTON_LOOK_UNMAPPED",
+          "secondary_button_label": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|4",
+        "keptAt": {
+          "primary_button_href": "glossary-primary-button.href",
+          "primary_button_label": "glossary-primary-button.label",
+          "secondary_button_href": "glossary-secondary-button.href",
+          "secondary_button_label": "glossary-secondary-button.label"
+        },
+        "source": {
+          "link": "glossary-link",
+          "intro": "glossary-intro",
+          "label": "glossary-label",
+          "link_2": "glossary-link-2",
+          "link_3": "glossary-link-3",
+          "link_4": "glossary-link-4",
+          "link_5": "glossary-link-5",
+          "link_6": "glossary-link-6",
+          "link_7": "glossary-link-7",
+          "link_8": "glossary-link-8",
+          "link_9": "glossary-link-9",
+          "heading": "glossary-heading",
+          "link_10": "glossary-link-10",
+          "paragraph": "glossary-paragraph",
+          "subheading": "glossary-subheading",
+          "paragraph_2": "glossary-paragraph-2",
+          "paragraph_3": "glossary-paragraph-3",
+          "paragraph_4": "glossary-paragraph-4",
+          "paragraph_5": "glossary-paragraph-5",
+          "paragraph_6": "glossary-paragraph-6",
+          "paragraph_7": "glossary-paragraph-7",
+          "paragraph_8": "glossary-paragraph-8",
+          "paragraph_9": "glossary-paragraph-9",
+          "placeholder": "glossary-placeholder",
+          "paragraph_10": "glossary-paragraph-10",
+          "paragraph_11": "glossary-paragraph-11",
+          "paragraph_12": "glossary-paragraph-12",
+          "subheading_2": "glossary-subheading-2",
+          "subheading_3": "glossary-subheading-3",
+          "subheading_4": "glossary-subheading-4",
+          "subheading_5": "glossary-subheading-5",
+          "navigation_label": "glossary-navigation-label"
+        },
+        "overrides": {
+          "link": "B",
+          "intro": {
+            "html": "The words our cooks use, explained without the jargon.",
+            "value": [
+              {
+                "_key": "drNeYDZvQuXB",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "23Re8k0vUYNE",
+                    "text": "The words our cooks use, explained without the jargon.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "label": "Search terms",
+          "link_2": "C",
+          "link_3": "M",
+          "link_4": "P",
+          "link_5": "S",
+          "link_6": "Bark",
+          "link_7": "Carryover cooking",
+          "link_8": "Maillard reaction",
+          "link_9": "Polymerisation",
+          "heading": "Fire cooking glossary",
+          "link_10": "Stall",
+          "paragraph": {
+            "html": "The dark, crusty outer layer that forms on smoked meat as rub, smoke and rendered fat dry on the surface.",
+            "value": [
+              {
+                "_key": "zwGazOWZ5LpC",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "YtKFazVYZHTW",
+                    "text": "The dark, crusty outer layer that forms on smoked meat as rub, smoke and rendered fat dry on the surface.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading": "B",
+          "paragraph_2": {
+            "html": "<p>See also: <a href=\"#maillard\">Maillard reaction</a>, <a href=\"#stall\">Stall</a></p>",
+            "value": [
+              {
+                "_key": "s7G50y4oG9QO",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "7A7OZjq3rLjg",
+                    "text": "See also: ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "rLBJE6qLOlU6",
+                    "text": "Maillard reaction",
+                    "_type": "span",
+                    "marks": [
+                      "FRCcdPomiiar"
+                    ]
+                  },
+                  {
+                    "_key": "vhEVijM4ICdU",
+                    "text": ", ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "7kbrWzR4vpis",
+                    "text": "Stall",
+                    "_type": "span",
+                    "marks": [
+                      "K6uGHlYLy6gJ"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "FRCcdPomiiar",
+                    "href": "#maillard",
+                    "_type": "link"
+                  },
+                  {
+                    "_key": "K6uGHlYLy6gJ",
+                    "href": "#stall",
+                    "_type": "link"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_3": {
+            "html": "The few degrees food keeps rising after it leaves the heat. Pull a steak 3–5°C before your target.",
+            "value": [
+              {
+                "_key": "0TaTK0J4JeZE",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "2L5Eex1wphG0",
+                    "text": "The few degrees food keeps rising after it leaves the heat. Pull a steak 3–5°C before your target.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_4": {
+            "html": "Also called: carry-over",
+            "value": [
+              {
+                "_key": "P6qPcUuTCBu8",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "bDrtZgea5CmO",
+                    "text": "Also called: carry-over",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_5": {
+            "html": "The browning of proteins and sugars above about 140°C that gives seared food its flavour.",
+            "value": [
+              {
+                "_key": "VdvPotNsktWt",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "c9ptGWXccKo0",
+                    "text": "The browning of proteins and sugars above about 140°C that gives seared food its flavour.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_6": {
+            "html": "Also called: browning, maillard",
+            "value": [
+              {
+                "_key": "YBGwNuw6VKQS",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "6xGRt2EjmVph",
+                    "text": "Also called: browning, maillard",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_7": {
+            "html": "<p>See also: <a href=\"#bark\">Bark</a></p>",
+            "value": [
+              {
+                "_key": "EIoAwY5npGdQ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "41ZLOnslwooo",
+                    "text": "See also: ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "FR1220RfZPkp",
+                    "text": "Bark",
+                    "_type": "span",
+                    "marks": [
+                      "aJCvfzuzZTWp"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "aJCvfzuzZTWp",
+                    "href": "#bark",
+                    "_type": "link"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_8": {
+            "html": "What happens when a thin coat of oil is heated past its smoke point and bonds into the hard, slick layer we call seasoning.",
+            "value": [
+              {
+                "_key": "TUYNjbBs1otI",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "NMQ6nspKJnNZ",
+                    "text": "What happens when a thin coat of oil is heated past its smoke point and bonds into the hard, slick layer we call seasoning.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_9": {
+            "html": "Also called: seasoning layer, polymerization",
+            "value": [
+              {
+                "_key": "9e3BGxO4wMw4",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "K7Uxocc3idtD",
+                    "text": "Also called: seasoning layer, polymerization",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "placeholder": "Try “stall” or “browning”",
+          "paragraph_10": {
+            "html": "The long plateau around 65–75°C when a large cut stops rising because evaporation cools its surface.",
+            "value": [
+              {
+                "_key": "QpYOp6mQOc2H",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "5IPuuxP8A0jv",
+                    "text": "The long plateau around 65–75°C when a large cut stops rising because evaporation cools its surface.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_11": {
+            "html": "Also called: the stall, plateau",
+            "value": [
+              {
+                "_key": "5YhkNx63e7I6",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "0fC2GpWoiQXX",
+                    "text": "Also called: the stall, plateau",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "paragraph_12": {
+            "html": "<p>See also: <a href=\"#bark\">Bark</a></p>",
+            "value": [
+              {
+                "_key": "FgnMfykCa9VF",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "eDr3uhkYWMzn",
+                    "text": "See also: ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "48pElhAiyAR0",
+                    "text": "Bark",
+                    "_type": "span",
+                    "marks": [
+                      "YkhEyYqaJ8jG"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "_key": "YkhEyYqaJ8jG",
+                    "href": "#bark",
+                    "_type": "link"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "subheading_2": "C",
+          "subheading_3": "M",
+          "subheading_4": "P",
+          "subheading_5": "S",
+          "navigation_label": "Jump to letter"
+        },
+        "componentId": "16561efb-3522-4bb0-9b49-0054267d3584"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "l61_SrYCtc0XmOnI6hqTW",
+      "type": "component",
+      "label": "FAQ",
+      "props": {
+        "kept": {
+          "button_href": "BUTTON_LOOK_UNMAPPED",
+          "button_label": "BUTTON_LOOK_UNMAPPED",
+          "button_3_href": "BUTTON_LOOK_UNMAPPED",
+          "button_3_label": "BUTTON_LOOK_UNMAPPED",
+          "button_3_href_style": "BUTTON_LOOK_UNMAPPED"
+        },
+        "bandAt": "|main|section|6",
+        "keptAt": {
+          "button_href": "faq-button.href",
+          "button_label": "faq-button.label",
+          "button_3_href": "faq-button-3.href",
+          "button_3_label": "faq-button-3.label",
+          "button_3_href_style": "faq-button-3.label"
+        },
+        "source": {
+          "body": "faq-body",
+          "intro": "faq-intro",
+          "label": "faq-label",
+          "answer": "faq-answer",
+          "heading": "faq-heading",
+          "answer_2": "faq-answer-2",
+          "answer_3": "faq-answer-3",
+          "answer_4": "faq-answer-4",
+          "answer_5": "faq-answer-5",
+          "answer_6": "faq-answer-6",
+          "answer_7": "faq-answer-7",
+          "answer_8": "faq-answer-8",
+          "answer_9": "faq-answer-9",
+          "question": "faq-question",
+          "answer_10": "faq-answer-10",
+          "answer_11": "faq-answer-11",
+          "answer_12": "faq-answer-12",
+          "answer_13": "faq-answer-13",
+          "answer_14": "faq-answer-14",
+          "link_href": "faq-link-href",
+          "question_2": "faq-question-2",
+          "question_3": "faq-question-3",
+          "question_4": "faq-question-4",
+          "question_5": "faq-question-5",
+          "question_6": "faq-question-6"
+        },
+        "overrides": {
+          "body": {
+            "html": "<p class=\"l-title\">1.2 Auditing an existing brand</p><p class=\"l-title\"><span class=\"visually-hidden\" data-astro-cid-dnnlwjba=\"\">Type: </span>Reading · 20 min</p><p class=\"l-title\">Before you design anything, inventory what&#x27;s already out there: every logo lock-up, colour, typeface and template in use.</p><ul class=\"resources\"><li><a href=\"https://docs.google.com/spreadsheets/d/1kestrel-audit-template/copy\" target=\"_blank\" rel=\"noopener noreferrer\">Audit spreadsheet ↗</a></li></ul>",
+            "value": [
+              {
+                "_key": "AOTzFZdgcoI1",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "B6KkBz6CFSCA",
+                    "text": "1.2 Auditing an existing brand",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              },
+              {
+                "_key": "RJHHD3Vpj3qs",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "BmAWsIdN3Vmw",
+                    "text": "Type: ",
+                    "_type": "span",
+                    "marks": [
+                      "UDIvLnFduzK3"
+                    ]
+                  },
+                  {
+                    "_key": "j9EY7zeqit7M",
+                    "text": "Reading · 20 min",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "UDIvLnFduzK3",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              },
+              {
+                "_key": "9yyTK4ziDFxQ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4Ucf50BUfq0H",
+                    "text": "Before you design anything, inventory what's already out there: every logo lock-up, colour, typeface and template in use.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              },
+              {
+                "_key": "47PzjHxFkHFA",
+                "_type": "block",
+                "level": 1,
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "GDmOez6knLnN",
+                    "text": "Audit spreadsheet ↗",
+                    "_type": "span",
+                    "marks": [
+                      "e024ayICfFgi"
+                    ]
+                  }
+                ],
+                "listItem": "bullet",
+                "markDefs": [
+                  {
+                    "_key": "e024ayICfFgi",
+                    "href": "https://docs.google.com/spreadsheets/d/1kestrel-audit-template/copy",
+                    "_type": "link",
+                    "target": "_blank"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "intro": {
+            "html": "2 modules · 6 lessons · 3 h 36 min",
+            "value": [
+              {
+                "_key": "Jp9KqT23DzWO",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "2R7W3dZvR2kd",
+                    "text": "2 modules · 6 lessons · 3 h 36 min",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "label": "Enrolled students only",
+          "answer": {
+            "html": "Read a brief, audit an existing identity and write a positioning line the system can grow from.",
+            "value": [
+              {
+                "_key": "uPz59ZCR6Mpl",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "qkjYyLW63sxF",
+                    "text": "Read a brief, audit an existing identity and write a positioning line the system can grow from.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "heading": "What you'll learn",
+          "answer_2": {
+            "html": "<p>1.1 What an identity system actually is <span class=\"badge\" data-astro-cid-dnnlwjba=\"\">Free preview</span></p>",
+            "value": [
+              {
+                "_key": "ivNLy6ixa3aL",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "JIcWJenJ1u9R",
+                    "text": "1.1 What an identity system actually is ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "UbuxGMnTZSq8",
+                    "text": "Free preview",
+                    "_type": "span",
+                    "marks": [
+                      "wJR0lNfzpTmD"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "wJR0lNfzpTmD",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "badge"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_3": {
+            "html": "<p><span class=\"visually-hidden\" data-astro-cid-dnnlwjba=\"\">Type: </span>Video · 12 min · Captions</p>",
+            "value": [
+              {
+                "_key": "8Xa9a8PHWpsT",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "8Pymc4HzQKtS",
+                    "text": "Type: ",
+                    "_type": "span",
+                    "marks": [
+                      "rAMu2aCUUdAg"
+                    ]
+                  },
+                  {
+                    "_key": "6oGOMKxBriNU",
+                    "text": "Video · 12 min · Captions",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "rAMu2aCUUdAg",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_4": {
+            "html": "<p>Slides (PDF) <span class=\"size\" data-astro-cid-dnnlwjba=\"\">4 MB</span></p>",
+            "value": [
+              {
+                "_key": "GvvndXlnKNGJ",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "0tsgJevTM07G",
+                    "text": "Slides (PDF) ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "XQbjNoeeF9UB",
+                    "text": "4 MB",
+                    "_type": "span",
+                    "marks": [
+                      "UmIxa2B2F7NT"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "UmIxa2B2F7NT",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "size"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_5": {
+            "html": "1.3 Check your understanding",
+            "value": [
+              {
+                "_key": "UV7L1Jtf3OlI",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "bYRCBQRxRngP",
+                    "text": "1.3 Check your understanding",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_6": {
+            "html": "<p><span class=\"visually-hidden\" data-astro-cid-dnnlwjba=\"\">Type: </span>Quiz · 8 min</p>",
+            "value": [
+              {
+                "_key": "L1HxusiVwd9Z",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "1TC5rmiIOUG7",
+                    "text": "Type: ",
+                    "_type": "span",
+                    "marks": [
+                      "W8bqe1Mf1HAK"
+                    ]
+                  },
+                  {
+                    "_key": "IPMVP6szEz6J",
+                    "text": "Quiz · 8 min",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "W8bqe1Mf1HAK",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_7": {
+            "html": "Build a logo suite, pair typefaces with a reason, and make a colour system that passes contrast.",
+            "value": [
+              {
+                "_key": "1zGgsBUcVFWz",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "mTdAVMZi2V1a",
+                    "text": "Build a logo suite, pair typefaces with a reason, and make a colour system that passes contrast.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_8": {
+            "html": "2.1 Designing a flexible logo suite",
+            "value": [
+              {
+                "_key": "ax0jDy9aCaSk",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "r2APGXJ1mhIa",
+                    "text": "2.1 Designing a flexible logo suite",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_9": {
+            "html": "<p><span class=\"visually-hidden\" data-astro-cid-dnnlwjba=\"\">Type: </span>Video · 26 min</p>",
+            "value": [
+              {
+                "_key": "8u45sXNwcpD1",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "cMicCvRkBgOs",
+                    "text": "Type: ",
+                    "_type": "span",
+                    "marks": [
+                      "GgaEC2fD3f4M"
+                    ]
+                  },
+                  {
+                    "_key": "TLK7WSMfRoxL",
+                    "text": "Video · 26 min",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "GgaEC2fD3f4M",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "question": "01",
+          "answer_10": {
+            "html": "2.2 Critique with Ana Kovač",
+            "value": [
+              {
+                "_key": "EL5NsDzVe0Xj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "JgX53YCPVcOc",
+                    "text": "2.2 Critique with Ana Kovač",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_11": {
+            "html": "<p><span class=\"visually-hidden\" data-astro-cid-dnnlwjba=\"\">Type: </span>Live session · 60 min · <time datetime=\"2026-11-12T17:00:00+00:00\" data-astro-cid-dnnlwjba=\"\">12 Nov 2026, 17:00 London</time></p>",
+            "value": [
+              {
+                "_key": "SRhzqTDrpLnr",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "yauRnWyq3rBA",
+                    "text": "Type: ",
+                    "_type": "span",
+                    "marks": [
+                      "GSGOGTjtuABg"
+                    ]
+                  },
+                  {
+                    "_key": "QIjTJa3c0IzL",
+                    "text": "Live session · 60 min · ",
+                    "_type": "span",
+                    "marks": []
+                  },
+                  {
+                    "_key": "KZbT8hQ5DFI1",
+                    "text": "12 Nov 2026, 17:00 London",
+                    "_type": "span",
+                    "marks": [
+                      "AbQciOwRlJc1"
+                    ]
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "GSGOGTjtuABg",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "visually-hidden"
+                  },
+                  {
+                    "tag": "time",
+                    "_key": "AbQciOwRlJc1",
+                    "_type": "styled",
+                    "attrs": {
+                      "datetime": "2026-11-12T17:00:00+00:00",
+                      "data-astro-cid-dnnlwjba": ""
+                    }
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_12": {
+            "html": "2.3 Assignment: a three-colour system",
+            "value": [
+              {
+                "_key": "W4mTl8QagqXP",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "cS8esPNPNuRN",
+                    "text": "2.3 Assignment: a three-colour system",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_13": {
+            "html": "<p><span class=\"visually-hidden\" data-astro-cid-dnnlwjba=\"\">Type: </span>Assignment · 90 min</p>",
+            "value": [
+              {
+                "_key": "FzwVPTSPNo2J",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "7HlTuWFXI1yg",
+                    "text": "Type: ",
+                    "_type": "span",
+                    "marks": [
+                      "OCc0peIgkO9j"
+                    ]
+                  },
+                  {
+                    "_key": "bqf3dylSeqb7",
+                    "text": "Assignment · 90 min",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": [
+                  {
+                    "tag": "span",
+                    "_key": "OCc0peIgkO9j",
+                    "_type": "styled",
+                    "attrs": {
+                      "data-astro-cid-dnnlwjba": ""
+                    },
+                    "className": "visually-hidden"
+                  }
+                ]
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "answer_14": {
+            "html": "Build primary, secondary and neutral ramps. Every text pairing must reach 4.5:1.",
+            "value": [
+              {
+                "_key": "Q295nHoxmfTF",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "6NnFk91GysuJ",
+                    "text": "Build primary, secondary and neutral ramps. Every text pairing must reach 4.5:1.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "link_href": "https://kestrel.academy/media/bis-1-1-slides.pdf",
+          "question_2": "Foundations of identity",
+          "question_3": "3 lessons · 40 min",
+          "question_4": "02",
+          "question_5": "Marks, type and colour",
+          "question_6": "3 lessons · 2 h 56 min · Unlocks after module 1"
+        },
+        "componentId": "60794341-3727-4a07-9a64-4f08c53f7d09"
+      },
+      "labelSource": "derived"
+    },
+    {
+      "id": "uXlp06UTpCOv-fDAkp5SM",
+      "type": "component",
+      "label": "Cards · Full Example Pages",
+      "props": {
+        "bandAt": "|main|section|7",
+        "source": {
+          "intro": "cards-intro",
+          "items": "cards-items",
+          "eyebrow": "cards-eyebrow",
+          "heading": "cards-heading"
+        },
+        "overrides": {
+          "intro": {
+            "html": "Each of these is a complete entry or page, so it gets its own URL.",
+            "value": [
+              {
+                "_key": "zxmI5efFIkjf",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "cfNrLQ7j81ZW",
+                    "text": "Each of these is a complete entry or page, so it gets its own URL.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "items": [
+            {
+              "_key": "m4gbklhrnlo",
+              "text": "Blog post",
+              "title": "The 30-minute campfire loaf",
+              "link_href": "/long-form-docs/rich-blog-post/",
+              "description": {
+                "html": "A rich article with takeaways, tables, callouts, video, pull quotes, toggles and footnotes.",
+                "value": [
+                  {
+                    "_key": "fMUif6uCiPvY",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "FITVQGXBz6Ol",
+                        "text": "A rich article with takeaways, tables, callouts, video, pull quotes, toggles and footnotes.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m1j67jpowhp",
+              "text": "Docs page",
+              "title": "Close several entities at once",
+              "link_href": "/long-form-docs/docs-page/",
+              "description": {
+                "html": "A docs article with sidebar nav, table of contents, beta notice, code tabs and a pager.",
+                "value": [
+                  {
+                    "_key": "1io5To5WseKB",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "S9vkCB4aMVhU",
+                        "text": "A docs article with sidebar nav, table of contents, beta notice, code tabs and a pager.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "meou1mip3ip",
+              "text": "Knowledge base",
+              "title": "Why is my bank feed missing transactions?",
+              "link_href": "/long-form-docs/kb-article/",
+              "description": {
+                "html": "A help article with numbered steps and a &quot;Was this helpful?&quot; widget.",
+                "value": [
+                  {
+                    "_key": "RkiuIzCPwjvM",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "49eyI2XOfY1Y",
+                        "text": "A help article with numbered steps and a \"Was this helpful?\" widget.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m18lrjy4s2lk",
+              "text": "Recipe",
+              "title": "Cast-iron skillet cornbread",
+              "link_href": "/long-form-docs/recipe/",
+              "description": {
+                "html": "Ingredient groups, steps with timers, nutrition and Recipe structured data.",
+                "value": [
+                  {
+                    "_key": "UJMNoKBQmH6j",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "uCG8WfgxpUVb",
+                        "text": "Ingredient groups, steps with timers, nutrition and Recipe structured data.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m10anis9xdhn",
+              "text": "Policy page",
+              "title": "Warranty & returns",
+              "link_href": "/long-form-docs/legal-policy/",
+              "description": {
+                "html": "Numbered sections and clauses with plain-English summaries and a version history.",
+                "value": [
+                  {
+                    "_key": "TEGa4FjWhHT3",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "6JuSF4XNd5Ge",
+                        "text": "Numbered sections and clauses with plain-English summaries and a version history.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m19z6usctf0x",
+              "text": "Case study",
+              "title": "How Northbeam closes its books in 3 days",
+              "link_href": "/long-form-docs/case-study/",
+              "description": {
+                "html": "Customer facts, headline metrics, challenge, solution, results and a quote.",
+                "value": [
+                  {
+                    "_key": "2bfPTJoUIPuK",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "ShdTTPcrHKnf",
+                        "text": "Customer facts, headline metrics, challenge, solution, results and a quote.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m1kpxf4bsk5j",
+              "text": "Podcast episode",
+              "title": "Cooking at 3,000 metres",
+              "link_href": "/long-form-docs/podcast-episode/",
+              "description": {
+                "html": "Audio player, show notes, clickable chapters, guests and a transcript.",
+                "value": [
+                  {
+                    "_key": "yrkN6eL7iJK6",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "kZ9RmKCeCGyG",
+                        "text": "Audio player, show notes, clickable chapters, guests and a transcript.",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            }
+          ],
+          "eyebrow": "Entries and pages",
+          "heading": "Full example pages"
+        },
+        "componentId": "85449fe4-9c76-4d17-9f81-b19f72bdacab"
+      },
+      "labelSource": "derived"
+    }
+  ]
+}

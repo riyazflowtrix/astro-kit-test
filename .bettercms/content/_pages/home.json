@@ -1,0 +1,763 @@
+{
+  "id": "5e226e42-6127-4b3b-9055-80846e59b76a",
+  "slug": "home",
+  "title": "All sections · Kit Site",
+  "blocks": [
+    {
+      "id": "tHjfzdIFSIHketIE2SMUq",
+      "type": "component",
+      "label": "Hero",
+      "props": {
+        "bandAt": "|main|section|0",
+        "source": {
+          "intro": "cards-intro",
+          "items": "cards-items",
+          "eyebrow": "cards-eyebrow",
+          "headline": "cards-headline"
+        },
+        "overrides": {
+          "intro": {
+            "html": "Every section from the BetterCMS Kit, built as plain Astro with sample content. Open a category to see its sections.",
+            "value": [
+              {
+                "_key": "koPQY3yoSddy",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "zGJOt6ec8QeG",
+                    "text": "Every section from the BetterCMS Kit, built as plain Astro with sample content. Open a category to see its sections.",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          },
+          "items": [
+            {
+              "_key": "m14scwmhq3xf",
+              "list": [
+                {
+                  "_key": "mc4mkxl9w5s",
+                  "value": "Simple navbar with CTA"
+                },
+                {
+                  "_key": "mjjf7eyyqdc",
+                  "value": "Header with announcement + utility row"
+                },
+                {
+                  "_key": "miwp3p96qmq",
+                  "value": "Mega menu with featured cards + promo slot"
+                },
+                {
+                  "_key": "m23ucfvdkrvp",
+                  "value": "Docs sidebar navigation"
+                },
+                {
+                  "_key": "m1a0qqf2b8c2",
+                  "value": "E-commerce header"
+                },
+                {
+                  "_key": "m1s1lycexrfm",
+                  "value": "and 8 more"
+                }
+              ],
+              "title": "Navigation & chrome",
+              "link_href": "/navigation-chrome/",
+              "description": {
+                "html": "13 sections",
+                "value": [
+                  {
+                    "_key": "phZaoXTAxBWf",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "nHO8tKZzJvm0",
+                        "text": "13 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m1mfiq9ou0ml",
+              "list": [
+                {
+                  "_key": "m1txyhxpjich",
+                  "value": "Split hero with media switch"
+                },
+                {
+                  "_key": "mx1bh2dj6uv",
+                  "value": "Centered hero with gradient + screenshot"
+                },
+                {
+                  "_key": "m2e4h1kvtf7d",
+                  "value": "Full-bleed video hero with captions"
+                },
+                {
+                  "_key": "mjx4r0vj94z",
+                  "value": "Slider hero"
+                },
+                {
+                  "_key": "m1rvgoybwvk4",
+                  "value": "Product hero with variant picker"
+                },
+                {
+                  "_key": "m1fdb4c7csnw",
+                  "value": "and 8 more"
+                }
+              ],
+              "title": "Heroes",
+              "link_href": "/heroes/",
+              "description": {
+                "html": "13 sections",
+                "value": [
+                  {
+                    "_key": "BsC8LiN6Tdm0",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "Vu47xUs5DAfn",
+                        "text": "13 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m2a2ifo8s6zm",
+              "list": [
+                {
+                  "_key": "m10uqujk5fzt",
+                  "value": "Icon feature grid"
+                },
+                {
+                  "_key": "m292jt2c18q",
+                  "value": "Alternating feature rows"
+                },
+                {
+                  "_key": "mp7h08ebyfg",
+                  "value": "Feature bento (responsive spans)"
+                },
+                {
+                  "_key": "m1r9jn917wp7",
+                  "value": "Steps / how it works"
+                },
+                {
+                  "_key": "men9nuypkpm",
+                  "value": "Timeline / company history"
+                },
+                {
+                  "_key": "mlw3usdb867",
+                  "value": "and 7 more"
+                }
+              ],
+              "title": "Features & storytelling",
+              "link_href": "/features-storytelling/",
+              "description": {
+                "html": "12 sections",
+                "value": [
+                  {
+                    "_key": "WMkzrQ1Ydgxj",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "4IeqMQwJTYyq",
+                        "text": "12 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m26yvi1vyvuq",
+              "list": [
+                {
+                  "_key": "m1720agmapj6",
+                  "value": "Testimonial grid"
+                },
+                {
+                  "_key": "mjqgdbs0cwn",
+                  "value": "Video testimonial slider"
+                },
+                {
+                  "_key": "m2wljn05yeg",
+                  "value": "Wall of love"
+                },
+                {
+                  "_key": "m1r2nhggpzd8",
+                  "value": "Case study cards"
+                },
+                {
+                  "_key": "mfpy0tyglv7",
+                  "value": "Logo cloud"
+                },
+                {
+                  "_key": "m1clip057kch",
+                  "value": "and 3 more"
+                }
+              ],
+              "title": "Social proof",
+              "link_href": "/social-proof/",
+              "description": {
+                "html": "8 sections",
+                "value": [
+                  {
+                    "_key": "KEKSu3VFNImP",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "01p1uJ9TLzPr",
+                        "text": "8 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "mbbppo63hgu",
+              "list": [
+                {
+                  "_key": "m8bafy5rngi",
+                  "value": "Team grid"
+                },
+                {
+                  "_key": "m1p0hk2vi1y5",
+                  "value": "Leadership with bios"
+                },
+                {
+                  "_key": "mhq8kmz5dn9",
+                  "value": "Values & culture"
+                },
+                {
+                  "_key": "m9ph1cqxwdm",
+                  "value": "Careers list"
+                },
+                {
+                  "_key": "mvx3pf6xisg",
+                  "value": "Job posting"
+                },
+                {
+                  "_key": "mpji2zty066",
+                  "value": "and 2 more"
+                }
+              ],
+              "title": "Company & people",
+              "link_href": "/company-people/",
+              "description": {
+                "html": "7 sections",
+                "value": [
+                  {
+                    "_key": "GEB1vyoYYSWe",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "6OJP22F1wPqJ",
+                        "text": "7 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m1vh4mt7mcxa",
+              "list": [
+                {
+                  "_key": "me9ch4qby55",
+                  "value": "Product grid (query)"
+                },
+                {
+                  "_key": "m15usdfedvij",
+                  "value": "Product detail page"
+                },
+                {
+                  "_key": "mnzondnu3s1",
+                  "value": "Featured product spotlight"
+                },
+                {
+                  "_key": "m1fs0mbzfm3b",
+                  "value": "Collection header + filters"
+                },
+                {
+                  "_key": "mjlf148jkt3",
+                  "value": "Bundle builder (choose N)"
+                },
+                {
+                  "_key": "m4t0lw7mjzt",
+                  "value": "and 6 more"
+                }
+              ],
+              "title": "Commerce",
+              "link_href": "/commerce/",
+              "description": {
+                "html": "11 sections",
+                "value": [
+                  {
+                    "_key": "A91hhnCBTpAC",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "DXLU88zng0TJ",
+                        "text": "11 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "mv0xnt17pws",
+              "list": [
+                {
+                  "_key": "mcarmtc7czk",
+                  "value": "Plans with monthly / yearly switch"
+                },
+                {
+                  "_key": "m256333isoo5",
+                  "value": "Usage-based price calculator"
+                },
+                {
+                  "_key": "mrdys2fbxna",
+                  "value": "Full feature comparison matrix"
+                },
+                {
+                  "_key": "m1jxvtg8dxgu",
+                  "value": "Single plan with add-ons"
+                },
+                {
+                  "_key": "m2dt2cq29fl1",
+                  "value": "Enterprise contact card"
+                },
+                {
+                  "_key": "m7pg1sn9zbb",
+                  "value": "and 2 more"
+                }
+              ],
+              "title": "Pricing & plans",
+              "link_href": "/pricing-plans/",
+              "description": {
+                "html": "7 sections",
+                "value": [
+                  {
+                    "_key": "jiR72BDfIDpB",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "rhcjsV0TLCvN",
+                        "text": "7 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m175tvpykweh",
+              "list": [
+                {
+                  "_key": "m29wr9a1gc2o",
+                  "value": "Blog index"
+                },
+                {
+                  "_key": "m1ez9mxiaa6w",
+                  "value": "Category filter bar"
+                },
+                {
+                  "_key": "mtskx3hd51p",
+                  "value": "Related posts"
+                },
+                {
+                  "_key": "m1252dir9jen",
+                  "value": "Resource library"
+                },
+                {
+                  "_key": "mj3seg9ne6l",
+                  "value": "Podcast episode list"
+                },
+                {
+                  "_key": "mha7qvxbdwz",
+                  "value": "and 3 more"
+                }
+              ],
+              "title": "Listings & feeds",
+              "link_href": "/listings-feeds/",
+              "description": {
+                "html": "8 sections",
+                "value": [
+                  {
+                    "_key": "uqSD4tb1xQqx",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "jnMqDh6blw89",
+                        "text": "8 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m9f2zaqr6r6",
+              "list": [
+                {
+                  "_key": "m19z3rzujlpd",
+                  "value": "CTA band"
+                },
+                {
+                  "_key": "m2ccj0xundn8",
+                  "value": "Newsletter sign-up with consent"
+                },
+                {
+                  "_key": "m25napjtkubi",
+                  "value": "Lead capture form + success state"
+                },
+                {
+                  "_key": "m1n29mszzuyf",
+                  "value": "Multi-step form"
+                },
+                {
+                  "_key": "m2ck5yu9kfyc",
+                  "value": "Booking / reservations embed"
+                },
+                {
+                  "_key": "m1li9x7d6et2",
+                  "value": "and 5 more"
+                }
+              ],
+              "title": "Conversion & forms",
+              "link_href": "/conversion-forms/",
+              "description": {
+                "html": "10 sections",
+                "value": [
+                  {
+                    "_key": "E1uUQYn9wMBz",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "z2ci5x9Du8PK",
+                        "text": "10 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "mr4jhbngbki",
+              "list": [
+                {
+                  "_key": "mzxcwzzq5nl",
+                  "value": "Spec table"
+                },
+                {
+                  "_key": "m14h4cqzcydn",
+                  "value": "Table"
+                },
+                {
+                  "_key": "md7lfepano1",
+                  "value": "Chart with annotations"
+                },
+                {
+                  "_key": "mldveyx9t8n",
+                  "value": "ROI calculator"
+                },
+                {
+                  "_key": "m16katnwgz1b",
+                  "value": "Product configurator"
+                },
+                {
+                  "_key": "mhyllonv8y4",
+                  "value": "and 6 more"
+                }
+              ],
+              "title": "Data & interactive",
+              "link_href": "/data-interactive/",
+              "description": {
+                "html": "11 sections",
+                "value": [
+                  {
+                    "_key": "9KNnnAuW89qk",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "IuCEcmC4pjxb",
+                        "text": "11 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m1o858z0sstx",
+              "list": [
+                {
+                  "_key": "m273lj7nlk85",
+                  "value": "Events list"
+                },
+                {
+                  "_key": "mr6yg97jam3",
+                  "value": "Event detail (conference)"
+                },
+                {
+                  "_key": "m21t76tcrxp1",
+                  "value": "Webinar registration"
+                },
+                {
+                  "_key": "mz0zjrnpz2y",
+                  "value": "Locations directory"
+                },
+                {
+                  "_key": "mz5r31rnmbr",
+                  "value": "Restaurant menu"
+                },
+                {
+                  "_key": "m13kk8d62y82",
+                  "value": "and 1 more"
+                }
+              ],
+              "title": "Events & places",
+              "link_href": "/events-places/",
+              "description": {
+                "html": "6 sections",
+                "value": [
+                  {
+                    "_key": "n5tQq45Pg8XE",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "sbkOEnrMX72h",
+                        "text": "6 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m142li01fi62",
+              "list": [
+                {
+                  "_key": "m1a3iwd7j4ft",
+                  "value": "Rich blog post"
+                },
+                {
+                  "_key": "md2mlu3yo66",
+                  "value": "Author bio"
+                },
+                {
+                  "_key": "m1bbmyc4qrjw",
+                  "value": "Docs page"
+                },
+                {
+                  "_key": "me9h6xks3yn",
+                  "value": "Code tabs"
+                },
+                {
+                  "_key": "m1butvahqnzk",
+                  "value": "Knowledge-base article"
+                },
+                {
+                  "_key": "mqlrhta2k4c",
+                  "value": "and 6 more"
+                }
+              ],
+              "title": "Long-form & docs",
+              "link_href": "/long-form-docs/",
+              "description": {
+                "html": "11 sections",
+                "value": [
+                  {
+                    "_key": "Sq67YudUjHa3",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "DWQQkzlDFHMV",
+                        "text": "11 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m294n9tzpghu",
+              "list": [
+                {
+                  "_key": "mhntoqr1d8q",
+                  "value": "Masonry gallery"
+                },
+                {
+                  "_key": "mh3gpfg4cpl",
+                  "value": "Gallery with category filters"
+                },
+                {
+                  "_key": "m1bgxwbrg14k",
+                  "value": "Video section (YouTube · Vimeo · hosted)"
+                },
+                {
+                  "_key": "mq5f58ozce9",
+                  "value": "Before / after slider"
+                },
+                {
+                  "_key": "m24ubfhzslzs",
+                  "value": "Image with hotspots (shop the look)"
+                },
+                {
+                  "_key": "moy84c9aa6f",
+                  "value": "and 4 more"
+                }
+              ],
+              "title": "Media & galleries",
+              "link_href": "/media-galleries/",
+              "description": {
+                "html": "9 sections",
+                "value": [
+                  {
+                    "_key": "0kuE0m9yLdC7",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "ztiRObFdtsn5",
+                        "text": "9 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            },
+            {
+              "_key": "m20mwrie5ui5",
+              "list": [
+                {
+                  "_key": "m1awzrz7avt9",
+                  "value": "Page builder, six levels deep"
+                },
+                {
+                  "_key": "md8dhdfmqwo",
+                  "value": "Any-block module list"
+                },
+                {
+                  "_key": "m18hct890cgd",
+                  "value": "Conditional source matrix"
+                },
+                {
+                  "_key": "m1i8bgjhbuef",
+                  "value": "Global block with per-page overrides"
+                },
+                {
+                  "_key": "mjzkz21t2wy",
+                  "value": "Localized section with RTL"
+                },
+                {
+                  "_key": "m141bljqlqy2",
+                  "value": "and 11 more"
+                }
+              ],
+              "title": "Advanced patterns",
+              "link_href": "/advanced-patterns/",
+              "description": {
+                "html": "16 sections",
+                "value": [
+                  {
+                    "_key": "yk61qFoxBpVH",
+                    "_type": "block",
+                    "style": "normal",
+                    "children": [
+                      {
+                        "_key": "Lu37TxFFBiZU",
+                        "text": "16 sections",
+                        "_type": "span",
+                        "marks": []
+                      }
+                    ],
+                    "markDefs": []
+                  }
+                ],
+                "format": "portable-text-1"
+              }
+            }
+          ],
+          "eyebrow": "Kit library",
+          "headline": "142 sections in 14 categories"
+        },
+        "componentId": "71596b7f-28b0-4c0c-898a-d0df9e2a7479"
+      },
+      "labelSource": "derived"
+    }
+  ]
+}

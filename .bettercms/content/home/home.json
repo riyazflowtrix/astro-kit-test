@@ -1,0 +1,510 @@
+{
+  "id": "b08c7de2-26a1-4510-b044-c8724794fe3f",
+  "model": "home",
+  "slug": "home",
+  "locale": null,
+  "data": {
+    "cards-intro": {
+      "html": "Every section from the BetterCMS Kit, built as plain Astro with sample content. Open a category to see its sections.",
+      "value": [
+        {
+          "_key": "koPQY3yoSddy",
+          "_type": "block",
+          "style": "normal",
+          "children": [
+            {
+              "_key": "zGJOt6ec8QeG",
+              "text": "Every section from the BetterCMS Kit, built as plain Astro with sample content. Open a category to see its sections.",
+              "_type": "span",
+              "marks": []
+            }
+          ],
+          "markDefs": []
+        }
+      ],
+      "format": "portable-text-1"
+    },
+    "cards-items": {
+      "repeatable": [
+        {
+          "_id": "CsdezWfbuQ",
+          "_key": "m14scwmhq3xf",
+          "list": [
+            "Simple navbar with CTA",
+            "Header with announcement + utility row",
+            "Mega menu with featured cards + promo slot",
+            "Docs sidebar navigation",
+            "E-commerce header",
+            "and 8 more"
+          ],
+          "title": "Navigation & chrome",
+          "link-href": "/navigation-chrome/",
+          "description": {
+            "html": "13 sections",
+            "value": [
+              {
+                "_key": "phZaoXTAxBWf",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "nHO8tKZzJvm0",
+                    "text": "13 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "cS1R2mu5_h",
+          "_key": "m1mfiq9ou0ml",
+          "list": [
+            "Split hero with media switch",
+            "Centered hero with gradient + screenshot",
+            "Full-bleed video hero with captions",
+            "Slider hero",
+            "Product hero with variant picker",
+            "and 8 more"
+          ],
+          "title": "Heroes",
+          "link-href": "/heroes/",
+          "description": {
+            "html": "13 sections",
+            "value": [
+              {
+                "_key": "BsC8LiN6Tdm0",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Vu47xUs5DAfn",
+                    "text": "13 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "aDkdOADrI0",
+          "_key": "m2a2ifo8s6zm",
+          "list": [
+            "Icon feature grid",
+            "Alternating feature rows",
+            "Feature bento (responsive spans)",
+            "Steps / how it works",
+            "Timeline / company history",
+            "and 7 more"
+          ],
+          "title": "Features & storytelling",
+          "link-href": "/features-storytelling/",
+          "description": {
+            "html": "12 sections",
+            "value": [
+              {
+                "_key": "WMkzrQ1Ydgxj",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "4IeqMQwJTYyq",
+                    "text": "12 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "s62MtbKO0L",
+          "_key": "m26yvi1vyvuq",
+          "list": [
+            "Testimonial grid",
+            "Video testimonial slider",
+            "Wall of love",
+            "Case study cards",
+            "Logo cloud",
+            "and 3 more"
+          ],
+          "title": "Social proof",
+          "link-href": "/social-proof/",
+          "description": {
+            "html": "8 sections",
+            "value": [
+              {
+                "_key": "KEKSu3VFNImP",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "01p1uJ9TLzPr",
+                    "text": "8 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "wvWf7xBy8n",
+          "_key": "mbbppo63hgu",
+          "list": [
+            "Team grid",
+            "Leadership with bios",
+            "Values & culture",
+            "Careers list",
+            "Job posting",
+            "and 2 more"
+          ],
+          "title": "Company & people",
+          "link-href": "/company-people/",
+          "description": {
+            "html": "7 sections",
+            "value": [
+              {
+                "_key": "GEB1vyoYYSWe",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "6OJP22F1wPqJ",
+                    "text": "7 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "uew6UlOAQU",
+          "_key": "m1vh4mt7mcxa",
+          "list": [
+            "Product grid (query)",
+            "Product detail page",
+            "Featured product spotlight",
+            "Collection header + filters",
+            "Bundle builder (choose N)",
+            "and 6 more"
+          ],
+          "title": "Commerce",
+          "link-href": "/commerce/",
+          "description": {
+            "html": "11 sections",
+            "value": [
+              {
+                "_key": "A91hhnCBTpAC",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "DXLU88zng0TJ",
+                    "text": "11 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "-mqy37ywz2",
+          "_key": "mv0xnt17pws",
+          "list": [
+            "Plans with monthly / yearly switch",
+            "Usage-based price calculator",
+            "Full feature comparison matrix",
+            "Single plan with add-ons",
+            "Enterprise contact card",
+            "and 2 more"
+          ],
+          "title": "Pricing & plans",
+          "link-href": "/pricing-plans/",
+          "description": {
+            "html": "7 sections",
+            "value": [
+              {
+                "_key": "jiR72BDfIDpB",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "rhcjsV0TLCvN",
+                    "text": "7 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "9DtjSLpw8O",
+          "_key": "m175tvpykweh",
+          "list": [
+            "Blog index",
+            "Category filter bar",
+            "Related posts",
+            "Resource library",
+            "Podcast episode list",
+            "and 3 more"
+          ],
+          "title": "Listings & feeds",
+          "link-href": "/listings-feeds/",
+          "description": {
+            "html": "8 sections",
+            "value": [
+              {
+                "_key": "uqSD4tb1xQqx",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "jnMqDh6blw89",
+                    "text": "8 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "UaSv63pKIy",
+          "_key": "m9f2zaqr6r6",
+          "list": [
+            "CTA band",
+            "Newsletter sign-up with consent",
+            "Lead capture form + success state",
+            "Multi-step form",
+            "Booking / reservations embed",
+            "and 5 more"
+          ],
+          "title": "Conversion & forms",
+          "link-href": "/conversion-forms/",
+          "description": {
+            "html": "10 sections",
+            "value": [
+              {
+                "_key": "E1uUQYn9wMBz",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "z2ci5x9Du8PK",
+                    "text": "10 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "ll6WT45NxM",
+          "_key": "mr4jhbngbki",
+          "list": [
+            "Spec table",
+            "Table",
+            "Chart with annotations",
+            "ROI calculator",
+            "Product configurator",
+            "and 6 more"
+          ],
+          "title": "Data & interactive",
+          "link-href": "/data-interactive/",
+          "description": {
+            "html": "11 sections",
+            "value": [
+              {
+                "_key": "9KNnnAuW89qk",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "IuCEcmC4pjxb",
+                    "text": "11 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "P7f6UHTRII",
+          "_key": "m1o858z0sstx",
+          "list": [
+            "Events list",
+            "Event detail (conference)",
+            "Webinar registration",
+            "Locations directory",
+            "Restaurant menu",
+            "and 1 more"
+          ],
+          "title": "Events & places",
+          "link-href": "/events-places/",
+          "description": {
+            "html": "6 sections",
+            "value": [
+              {
+                "_key": "n5tQq45Pg8XE",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "sbkOEnrMX72h",
+                    "text": "6 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "-gLOXGEOn6",
+          "_key": "m142li01fi62",
+          "list": [
+            "Rich blog post",
+            "Author bio",
+            "Docs page",
+            "Code tabs",
+            "Knowledge-base article",
+            "and 6 more"
+          ],
+          "title": "Long-form & docs",
+          "link-href": "/long-form-docs/",
+          "description": {
+            "html": "11 sections",
+            "value": [
+              {
+                "_key": "Sq67YudUjHa3",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "DWQQkzlDFHMV",
+                    "text": "11 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "yNyv4ygl4L",
+          "_key": "m294n9tzpghu",
+          "list": [
+            "Masonry gallery",
+            "Gallery with category filters",
+            "Video section (YouTube · Vimeo · hosted)",
+            "Before / after slider",
+            "Image with hotspots (shop the look)",
+            "and 4 more"
+          ],
+          "title": "Media & galleries",
+          "link-href": "/media-galleries/",
+          "description": {
+            "html": "9 sections",
+            "value": [
+              {
+                "_key": "0kuE0m9yLdC7",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "ztiRObFdtsn5",
+                    "text": "9 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        },
+        {
+          "_id": "DGzLAIqIa9",
+          "_key": "m20mwrie5ui5",
+          "list": [
+            "Page builder, six levels deep",
+            "Any-block module list",
+            "Conditional source matrix",
+            "Global block with per-page overrides",
+            "Localized section with RTL",
+            "and 11 more"
+          ],
+          "title": "Advanced patterns",
+          "link-href": "/advanced-patterns/",
+          "description": {
+            "html": "16 sections",
+            "value": [
+              {
+                "_key": "yk61qFoxBpVH",
+                "_type": "block",
+                "style": "normal",
+                "children": [
+                  {
+                    "_key": "Lu37TxFFBiZU",
+                    "text": "16 sections",
+                    "_type": "span",
+                    "marks": []
+                  }
+                ],
+                "markDefs": []
+              }
+            ],
+            "format": "portable-text-1"
+          }
+        }
+      ]
+    },
+    "cards-eyebrow": "Kit library",
+    "cards-headline": "142 sections in 14 categories"
+  }
+}
